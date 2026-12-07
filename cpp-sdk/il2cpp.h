@@ -1388,17 +1388,17 @@ struct __c;
 struct __c__DisplayClass615_0;
 struct __c__DisplayClass734_0;
 struct _InitNewModeBattle_d__734;
-struct __c__DisplayClass3165_0;
-struct __c__DisplayClass3166_0;
-struct __c__DisplayClass3172_0;
 struct __c__DisplayClass3178_0;
-struct __c__DisplayClass3180_0;
-struct __c__DisplayClass3190_0;
-struct __c__DisplayClass3190_1;
-struct __c__DisplayClass3190_2;
+struct __c__DisplayClass3179_0;
+struct __c__DisplayClass3185_0;
+struct __c__DisplayClass3191_0;
 struct __c__DisplayClass3193_0;
-struct __c__DisplayClass3193_1;
-struct __c__DisplayClass4714_0;
+struct __c__DisplayClass3203_0;
+struct __c__DisplayClass3203_1;
+struct __c__DisplayClass3203_2;
+struct __c__DisplayClass3206_0;
+struct __c__DisplayClass3206_1;
+struct __c__DisplayClass4727_0;
 struct ThemeParkConfig;
 struct AAbilityMaxValues;
 struct AAdaptiveBullet;
@@ -4568,243 +4568,243 @@ struct __c__DisplayClass39_0;
 struct __c__DisplayClass50_0;
 struct __c;
 struct __c__DisplayClass111_0;
-struct __c__DisplayClass169_0;
-struct __c__DisplayClass205_0;
-struct __c__DisplayClass206_0;
-struct __c__DisplayClass207_0;
-struct __c__DisplayClass208_0;
-struct __c__DisplayClass209_0;
-struct __c__DisplayClass209_1;
-struct __c__DisplayClass210_0;
-struct __c__DisplayClass246_0;
-struct _CoWWW_d__247;
-struct __c__DisplayClass248_0;
-struct _CoWWWPost_d__249;
-struct __c__DisplayClass250_0;
-struct __c__DisplayClass251_0;
-struct __c__DisplayClass253_0;
-struct __c__DisplayClass253_1;
-struct _HttpDownloadTetEnum_d__253;
-struct __c__DisplayClass258_0;
-struct __c__DisplayClass258_1;
-struct __c__DisplayClass259_0;
-struct __c__DisplayClass260_0;
-struct __c__DisplayClass261_0;
-struct _CoFacebookThumbnailCallback_d__261;
-struct __c__DisplayClass262_0;
-struct __c__DisplayClass265_0;
-struct __c__DisplayClass266_0;
-struct __c__DisplayClass267_0;
-struct __c__DisplayClass268_0;
-struct __c__DisplayClass269_0;
-struct __c__DisplayClass273_0;
+struct __c__DisplayClass197_0;
+struct __c__DisplayClass233_0;
+struct __c__DisplayClass234_0;
+struct __c__DisplayClass235_0;
+struct __c__DisplayClass236_0;
+struct __c__DisplayClass237_0;
+struct __c__DisplayClass237_1;
+struct __c__DisplayClass238_0;
 struct __c__DisplayClass274_0;
+struct _CoWWW_d__275;
 struct __c__DisplayClass276_0;
-struct __c__DisplayClass277_0;
+struct _CoWWWPost_d__277;
 struct __c__DisplayClass278_0;
-struct __c__DisplayClass379_0;
-struct __c__DisplayClass382_0;
-struct __c__DisplayClass430_0;
-struct __c__DisplayClass457_0;
+struct __c__DisplayClass279_0;
+struct __c__DisplayClass281_0;
+struct __c__DisplayClass281_1;
+struct _HttpDownloadTetEnum_d__281;
+struct __c__DisplayClass286_0;
+struct __c__DisplayClass286_1;
+struct __c__DisplayClass287_0;
+struct __c__DisplayClass288_0;
+struct __c__DisplayClass289_0;
+struct _CoFacebookThumbnailCallback_d__289;
+struct __c__DisplayClass290_0;
+struct __c__DisplayClass293_0;
+struct __c__DisplayClass294_0;
+struct __c__DisplayClass295_0;
+struct __c__DisplayClass296_0;
+struct __c__DisplayClass297_0;
+struct __c__DisplayClass301_0;
+struct __c__DisplayClass302_0;
+struct __c__DisplayClass304_0;
+struct __c__DisplayClass305_0;
+struct __c__DisplayClass306_0;
+struct __c__DisplayClass407_0;
+struct __c__DisplayClass410_0;
 struct __c__DisplayClass458_0;
-struct __c__DisplayClass459_0;
-struct __c__DisplayClass460_0;
-struct __c__DisplayClass461_0;
-struct __c__DisplayClass462_0;
-struct __c__DisplayClass463_0;
-struct __c__DisplayClass466_0;
-struct __c__DisplayClass467_0;
-struct __c__DisplayClass468_0;
-struct __c__DisplayClass469_0;
-struct __c__DisplayClass470_0;
-struct __c__DisplayClass471_0;
-struct __c__DisplayClass472_0;
-struct __c__DisplayClass473_0;
-struct __c__DisplayClass474_0;
-struct __c__DisplayClass475_0;
-struct __c__DisplayClass476_0;
-struct __c__DisplayClass477_0;
-struct __c__DisplayClass478_0;
-struct __c__DisplayClass479_0;
-struct __c__DisplayClass482_0;
-struct __c__DisplayClass483_0;
-struct __c__DisplayClass484_0;
+struct __c__DisplayClass485_0;
+struct __c__DisplayClass486_0;
+struct __c__DisplayClass487_0;
 struct __c__DisplayClass488_0;
 struct __c__DisplayClass489_0;
-struct __SetLongPressEventListener_g__LongPressCoroutine_1_d;
 struct __c__DisplayClass490_0;
 struct __c__DisplayClass491_0;
-struct __c__DisplayClass492_0;
+struct __c__DisplayClass494_0;
+struct __c__DisplayClass495_0;
 struct __c__DisplayClass496_0;
+struct __c__DisplayClass497_0;
+struct __c__DisplayClass498_0;
+struct __c__DisplayClass499_0;
+struct __c__DisplayClass500_0;
+struct __c__DisplayClass501_0;
 struct __c__DisplayClass502_0;
+struct __c__DisplayClass503_0;
 struct __c__DisplayClass504_0;
+struct __c__DisplayClass505_0;
 struct __c__DisplayClass506_0;
-struct __c__DisplayClass509_0;
+struct __c__DisplayClass507_0;
 struct __c__DisplayClass510_0;
 struct __c__DisplayClass511_0;
 struct __c__DisplayClass512_0;
-struct __c__DisplayClass513_0;
-struct __c__DisplayClass515_0;
+struct __c__DisplayClass516_0;
 struct __c__DisplayClass517_0;
+struct __SetLongPressEventListener_g__LongPressCoroutine_1_d;
+struct __c__DisplayClass518_0;
 struct __c__DisplayClass519_0;
-struct __c__DisplayClass521_0;
-struct __c__DisplayClass523_0;
-struct __c__DisplayClass526_0;
-struct __c__DisplayClass527_0;
-struct __c__DisplayClass531_0;
-struct __c__DisplayClass533_0;
-struct __c__DisplayClass535_0;
+struct __c__DisplayClass520_0;
+struct __c__DisplayClass524_0;
+struct __c__DisplayClass530_0;
+struct __c__DisplayClass532_0;
+struct __c__DisplayClass534_0;
+struct __c__DisplayClass537_0;
+struct __c__DisplayClass538_0;
+struct __c__DisplayClass539_0;
+struct __c__DisplayClass540_0;
+struct __c__DisplayClass541_0;
+struct __c__DisplayClass543_0;
 struct __c__DisplayClass545_0;
 struct __c__DisplayClass547_0;
 struct __c__DisplayClass549_0;
+struct __c__DisplayClass551_0;
+struct __c__DisplayClass554_0;
+struct __c__DisplayClass555_0;
+struct __c__DisplayClass559_0;
+struct __c__DisplayClass561_0;
+struct __c__DisplayClass563_0;
+struct __c__DisplayClass573_0;
+struct __c__DisplayClass575_0;
 struct __c__DisplayClass577_0;
-struct __c__DisplayClass582_0;
-struct __c__DisplayClass583_0;
-struct __c__DisplayClass584_0;
-struct __c__DisplayClass586_0;
-struct __c__DisplayClass587_0;
-struct __c__DisplayClass588_0;
-struct __c__DisplayClass589_0;
-struct __c__DisplayClass590_0;
-struct __c__DisplayClass591_0;
+struct __c__DisplayClass605_0;
+struct __c__DisplayClass610_0;
+struct __c__DisplayClass611_0;
+struct __c__DisplayClass612_0;
+struct __c__DisplayClass614_0;
+struct __c__DisplayClass615_0;
+struct __c__DisplayClass616_0;
+struct __c__DisplayClass617_0;
 struct __c__DisplayClass618_0;
 struct __c__DisplayClass619_0;
-struct __c__DisplayClass620_0;
-struct __c__DisplayClass621_0;
-struct __c__DisplayClass622_0;
-struct __c__DisplayClass637_0;
-struct __c__DisplayClass638_0;
-struct __c__DisplayClass640_0;
-struct __c__DisplayClass685_0;
-struct __c__DisplayClass767_0;
-struct __c__DisplayClass767_1;
-struct __c__DisplayClass773_0;
-struct _CorCheckNewbieHeroResExist_d__792;
-struct _SetSliderTimeWithCallback_d__802;
-struct _SetSliderTime_d__804;
-struct _ChangeMatAsh_d__806;
-struct _ChangeMatAshForSecretShop_d__808;
-struct _GetPing_d__816;
-struct _GetCreatePing_d__823;
-struct _GetNationRacePing_d__827;
-struct _CheckCitizensLeaguePing_d__830;
-struct _CheckLeaguePing_d__834;
-struct __c__DisplayClass849_0;
-struct _Pudding_d__875;
-struct _RoadProPudding_d__877;
-struct __c__DisplayClass890_0;
-struct __c__DisplayClass892_0;
-struct _UpdateUploadProcess_d__894;
-struct _UpdateUploadStates_d__896;
-struct __c__DisplayClass934_0;
-struct __c__DisplayClass946_0;
-struct __c__DisplayClass946_1;
-struct __c__DisplayClass949_0;
-struct __c__DisplayClass950_0;
-struct __c__DisplayClass953_0;
-struct __c__DisplayClass954_0;
-struct __c__DisplayClass956_0;
-struct __c__DisplayClass957_0;
-struct __c__DisplayClass958_0;
-struct __c__DisplayClass959_0;
-struct __c__DisplayClass960_0;
-struct _GetGameProxyPing_d__1070;
-struct __c__DisplayClass1096_0;
-struct __c__DisplayClass1104_0;
-struct __c__DisplayClass1107_0;
-struct __c__DisplayClass1108_0;
-struct __c__DisplayClass1112_0;
-struct __c__DisplayClass1113_0;
-struct __c__DisplayClass1116_0;
-struct __c__DisplayClass1117_0;
-struct _WaitForUISoundEnd_d__1122;
-struct __c__DisplayClass1125_0;
-struct __c__DisplayClass1126_0;
-struct __c__DisplayClass1131_0;
-struct __c__DisplayClass1133_0;
-struct _CoReport_d__1144;
-struct __c__DisplayClass1147_0;
-struct __c__DisplayClass1147_1;
-struct __c__DisplayClass1165_0;
-struct _CoSetTexture_d__1205;
-struct __c__DisplayClass1214_0;
-struct __c__DisplayClass1215_0;
-struct __c__DisplayClass1222_0;
+struct __c__DisplayClass646_0;
+struct __c__DisplayClass647_0;
+struct __c__DisplayClass648_0;
+struct __c__DisplayClass649_0;
+struct __c__DisplayClass650_0;
+struct __c__DisplayClass665_0;
+struct __c__DisplayClass666_0;
+struct __c__DisplayClass668_0;
+struct __c__DisplayClass713_0;
+struct __c__DisplayClass795_0;
+struct __c__DisplayClass795_1;
+struct __c__DisplayClass801_0;
+struct _CorCheckNewbieHeroResExist_d__820;
+struct _SetSliderTimeWithCallback_d__830;
+struct _SetSliderTime_d__832;
+struct _ChangeMatAsh_d__834;
+struct _ChangeMatAshForSecretShop_d__836;
+struct _GetPing_d__844;
+struct _GetCreatePing_d__851;
+struct _GetNationRacePing_d__855;
+struct _CheckCitizensLeaguePing_d__858;
+struct _CheckLeaguePing_d__862;
+struct __c__DisplayClass877_0;
+struct _Pudding_d__903;
+struct _RoadProPudding_d__905;
+struct __c__DisplayClass918_0;
+struct __c__DisplayClass920_0;
+struct _UpdateUploadProcess_d__922;
+struct _UpdateUploadStates_d__924;
+struct __c__DisplayClass962_0;
+struct __c__DisplayClass974_0;
+struct __c__DisplayClass974_1;
+struct __c__DisplayClass977_0;
+struct __c__DisplayClass978_0;
+struct __c__DisplayClass981_0;
+struct __c__DisplayClass982_0;
+struct __c__DisplayClass984_0;
+struct __c__DisplayClass985_0;
+struct __c__DisplayClass986_0;
+struct __c__DisplayClass987_0;
+struct __c__DisplayClass988_0;
+struct _GetGameProxyPing_d__1098;
+struct __c__DisplayClass1124_0;
+struct __c__DisplayClass1132_0;
+struct __c__DisplayClass1135_0;
+struct __c__DisplayClass1136_0;
+struct __c__DisplayClass1140_0;
+struct __c__DisplayClass1141_0;
+struct __c__DisplayClass1144_0;
+struct __c__DisplayClass1145_0;
+struct _WaitForUISoundEnd_d__1150;
+struct __c__DisplayClass1153_0;
+struct __c__DisplayClass1154_0;
+struct __c__DisplayClass1159_0;
+struct __c__DisplayClass1161_0;
+struct _CoReport_d__1172;
+struct __c__DisplayClass1175_0;
+struct __c__DisplayClass1175_1;
+struct __c__DisplayClass1193_0;
+struct _CoSetTexture_d__1233;
+struct __c__DisplayClass1242_0;
+struct __c__DisplayClass1243_0;
 struct __c__DisplayClass1250_0;
-struct __c__DisplayClass1251_0;
-struct __c__DisplayClass1254_0;
-struct _DoShock_d__1267;
-struct __c__DisplayClass1281_0;
-struct __c__DisplayClass1283_0;
-struct __c__DisplayClass1296_0;
-struct __c__DisplayClass1297_0;
-struct __c__DisplayClass1298_0;
-struct __c__DisplayClass1302_0;
-struct __c__DisplayClass1305_0;
-struct _DownloadAlphaVideoTimeoutCoroutine_d__1308;
-struct __c__DisplayClass1317_0;
-struct __c__DisplayClass1318_0;
-struct __c__DisplayClass1353_0;
-struct __c__DisplayClass1355_0;
-struct __c__DisplayClass1370_0;
-struct __c__DisplayClass1371_0;
-struct __c__DisplayClass1372_0;
-struct __c__DisplayClass1374_0;
-struct __c__DisplayClass1375_0;
-struct __c__DisplayClass1376_0;
-struct __c__DisplayClass1377_0;
-struct __c__DisplayClass1390_0;
+struct __c__DisplayClass1278_0;
+struct __c__DisplayClass1279_0;
+struct __c__DisplayClass1282_0;
+struct _DoShock_d__1295;
+struct __c__DisplayClass1309_0;
+struct __c__DisplayClass1311_0;
+struct __c__DisplayClass1324_0;
+struct __c__DisplayClass1325_0;
+struct __c__DisplayClass1326_0;
+struct __c__DisplayClass1330_0;
+struct __c__DisplayClass1333_0;
+struct _DownloadAlphaVideoTimeoutCoroutine_d__1336;
+struct __c__DisplayClass1345_0;
+struct __c__DisplayClass1346_0;
+struct __c__DisplayClass1381_0;
+struct __c__DisplayClass1383_0;
+struct __c__DisplayClass1398_0;
+struct __c__DisplayClass1399_0;
+struct __c__DisplayClass1400_0;
+struct __c__DisplayClass1402_0;
+struct __c__DisplayClass1403_0;
 struct __c__DisplayClass1404_0;
-struct __c__DisplayClass1419_0;
-struct __c__DisplayClass1427_0;
-struct __c__DisplayClass1429_0;
-struct __c__DisplayClass1499_0;
-struct __c__DisplayClass1500_0;
-struct __c__DisplayClass1501_0;
-struct __c__DisplayClass1520_0;
-struct __c__DisplayClass1526_0;
-struct _PlaySkinVoiceSelectDelay_d__1548;
-struct __c__DisplayClass1564_0;
-struct __c__DisplayClass1564_1;
-struct __c__DisplayClass1566_0;
-struct __c__DisplayClass1568_0;
-struct __c__DisplayClass1573_0;
-struct __c__DisplayClass1581_0;
-struct __c__DisplayClass1603_0;
-struct __c__DisplayClass1612_0;
-struct __c__DisplayClass1613_0;
-struct __c__DisplayClass1614_0;
-struct __c__DisplayClass1615_0;
-struct __c__DisplayClass1617_0;
-struct __c__DisplayClass1619_0;
-struct __c__DisplayClass1624_0;
-struct __c__DisplayClass1625_0;
-struct __c__DisplayClass1627_0;
-struct __c__DisplayClass1644_0;
-struct __c__DisplayClass1644_1;
-struct __c__DisplayClass1646_0;
-struct __c__DisplayClass1646_1;
-struct __c__DisplayClass1650_0;
+struct __c__DisplayClass1405_0;
+struct __c__DisplayClass1418_0;
+struct __c__DisplayClass1432_0;
+struct __c__DisplayClass1447_0;
+struct __c__DisplayClass1455_0;
+struct __c__DisplayClass1457_0;
+struct __c__DisplayClass1527_0;
+struct __c__DisplayClass1528_0;
+struct __c__DisplayClass1529_0;
+struct __c__DisplayClass1548_0;
+struct __c__DisplayClass1554_0;
+struct _PlaySkinVoiceSelectDelay_d__1576;
+struct __c__DisplayClass1592_0;
+struct __c__DisplayClass1592_1;
+struct __c__DisplayClass1594_0;
+struct __c__DisplayClass1596_0;
+struct __c__DisplayClass1601_0;
+struct __c__DisplayClass1609_0;
+struct __c__DisplayClass1631_0;
+struct __c__DisplayClass1640_0;
+struct __c__DisplayClass1641_0;
+struct __c__DisplayClass1642_0;
+struct __c__DisplayClass1643_0;
+struct __c__DisplayClass1645_0;
+struct __c__DisplayClass1647_0;
+struct __c__DisplayClass1652_0;
+struct __c__DisplayClass1653_0;
+struct __c__DisplayClass1655_0;
+struct __c__DisplayClass1672_0;
+struct __c__DisplayClass1672_1;
+struct __c__DisplayClass1674_0;
+struct __c__DisplayClass1674_1;
+struct __c__DisplayClass1678_0;
 struct __PlayFloatingVideo_g__DoDelayCloseVideo_2_d;
-struct __c__DisplayClass1686_0;
-struct __c__DisplayClass1687_0;
-struct __c__DisplayClass1695_0;
-struct __c__DisplayClass1713_0;
-struct __c__DisplayClass1726_0;
-struct _RoomLinkPost_d__1765;
-struct __c__DisplayClass1776_0;
-struct __c__DisplayClass1793_0;
-struct __c__DisplayClass1817_0;
+struct __c__DisplayClass1714_0;
+struct __c__DisplayClass1715_0;
+struct __c__DisplayClass1723_0;
+struct __c__DisplayClass1741_0;
+struct __c__DisplayClass1754_0;
+struct _RoomLinkPost_d__1793;
+struct __c__DisplayClass1804_0;
 struct __c__DisplayClass1821_0;
-struct _CoDelayCallLua_d__1861;
-struct _CoDoTweenLua_d__1863;
-struct __c__DisplayClass1869_0;
-struct __c__DisplayClass1879_0;
-struct __c__DisplayClass1880_0;
-struct __c__DisplayClass1903_0;
-struct __c__DisplayClass1939_0;
-struct __c__DisplayClass1974_0;
-struct __c__DisplayClass1977_0;
+struct __c__DisplayClass1845_0;
+struct __c__DisplayClass1849_0;
+struct _CoDelayCallLua_d__1889;
+struct _CoDoTweenLua_d__1891;
+struct __c__DisplayClass1897_0;
+struct __c__DisplayClass1907_0;
+struct __c__DisplayClass1908_0;
+struct __c__DisplayClass1931_0;
+struct __c__DisplayClass1967_0;
+struct __c__DisplayClass2002_0;
+struct __c__DisplayClass2005_0;
 struct enMatchTypeId;
 struct Mgr;
 struct _checkNetInfoPing_d__36;
@@ -5212,7 +5212,7 @@ struct RoadGuideData;
 struct RoadGuideNodeData;
 struct RoadGuideNodePosData;
 struct RoadGuideCompNew;
-struct _YieldStart_d__74;
+struct _YieldStart_d__76;
 struct RoadGuideCompNew_Muf;
 struct RobortTest;
 struct RobotSceneGuide;
@@ -5453,37 +5453,37 @@ struct eUserType;
 struct EUserLiveType;
 struct VoiceManager;
 struct IVoiceManagerBridge;
-struct __c__DisplayClass67_0;
-struct __c__DisplayClass68_0;
-struct _CheckLeaveChannel_d__69;
-struct __c__DisplayClass72_0;
-struct __c__DisplayClass73_0;
-struct _EditorTestJoinChannel_d__74;
-struct _EditorTestLeaveAllChannel_d__75;
-struct __c__DisplayClass76_0;
-struct __c__DisplayClass78_0;
-struct __c__DisplayClass82_0;
-struct _CheckVoiceBannedList_d__85;
+struct __c__DisplayClass70_0;
+struct __c__DisplayClass71_0;
+struct _CheckLeaveChannel_d__76;
+struct __c__DisplayClass80_0;
+struct __c__DisplayClass81_0;
+struct _EditorTestJoinChannel_d__82;
+struct _EditorTestLeaveAllChannel_d__83;
+struct __c__DisplayClass84_0;
+struct __c__DisplayClass86_0;
 struct __c__DisplayClass90_0;
-struct __c__DisplayClass125_0;
-struct __c__DisplayClass131_0;
+struct _CheckVoiceBannedList_d__94;
+struct __c__DisplayClass101_0;
+struct __c__DisplayClass136_0;
 struct __c__DisplayClass142_0;
-struct __c__DisplayClass144_0;
-struct __c__DisplayClass144_1;
+struct __c__DisplayClass155_0;
+struct __c__DisplayClass157_0;
+struct __c__DisplayClass157_1;
 struct __c;
-struct _AutoHideTips_d__147;
-struct __c__DisplayClass148_0;
-struct __c__DisplayClass183_0;
-struct __c__DisplayClass183_1;
-struct __c__DisplayClass184_0;
-struct __c__DisplayClass184_1;
-struct __c__DisplayClass185_0;
-struct __c__DisplayClass187_0;
-struct __c__DisplayClass192_0;
+struct _AutoHideTips_d__160;
+struct __c__DisplayClass161_0;
 struct __c__DisplayClass196_0;
+struct __c__DisplayClass196_1;
 struct __c__DisplayClass197_0;
+struct __c__DisplayClass197_1;
 struct __c__DisplayClass198_0;
-struct __c__DisplayClass199_0;
+struct __c__DisplayClass200_0;
+struct __c__DisplayClass205_0;
+struct __c__DisplayClass209_0;
+struct __c__DisplayClass210_0;
+struct __c__DisplayClass211_0;
+struct __c__DisplayClass212_0;
 struct HeroOutlinePost;
 struct PSOCollectionWarmUpManager;
 struct ShaderData;
@@ -5854,46 +5854,47 @@ struct UISceneLoading;
 struct DestroyAssetFrom;
 struct _DelayLoadScene_d__50;
 struct UIBattleLoading;
-struct _DelayStartLoading_d__45;
-struct _PreAnimDelayCloseIE_d__49;
-struct _AutoPlayAITipsSound_d__68;
-struct _TipsRollTextReset_d__75;
-struct _AddNameRollText_d__77;
-struct __c__DisplayClass81_0;
-struct __c__DisplayClass81_1;
+struct _DelayStartLoading_d__46;
+struct _PreAnimDelayCloseIE_d__50;
+struct _AutoPlayAITipsSound_d__69;
+struct _TipsRollTextReset_d__76;
+struct _AddNameRollText_d__78;
+struct __c__DisplayClass82_0;
+struct __c__DisplayClass82_1;
 struct __c;
-struct __c__DisplayClass89_0;
-struct __c__DisplayClass96_0;
+struct __c__DisplayClass90_0;
 struct __c__DisplayClass97_0;
-struct __c__DisplayClass97_1;
-struct _IEOptimizationChooseHeroOrRankHero1_d__208;
-struct _IEOptimizationChooseHeroOrRankHero2_d__211;
-struct _CheckTeamIcon_d__252;
-struct _CoPlayTween_d__257;
-struct __c__DisplayClass273_0;
-struct __c__DisplayClass281_0;
-struct __c__DisplayClass300_0;
-struct __c__DisplayClass300_1;
-struct __c__DisplayClass300_2;
-struct __c__DisplayClass300_3;
-struct __c__DisplayClass300_4;
-struct __c__DisplayClass300_5;
-struct __c__DisplayClass314_0;
-struct __c__DisplayClass314_1;
-struct __c__DisplayClass324_0;
-struct __c__DisplayClass324_1;
-struct __c__DisplayClass324_2;
-struct __c__DisplayClass333_0;
-struct __c__DisplayClass336_0;
-struct __c__DisplayClass345_0;
-struct __c__DisplayClass345_1;
-struct __c__DisplayClass349_0;
-struct __c__DisplayClass356_0;
-struct _CardDisOrderEffectLoop_d__356;
-struct _DayBreakLoopChangeBackgroud_d__358;
-struct _DelayHideEffect_d__362;
-struct __c__DisplayClass414_0;
-struct __c__DisplayClass436_0;
+struct __c__DisplayClass98_0;
+struct __c__DisplayClass98_1;
+struct _IEOptimizationChooseHeroOrRankHero1_d__209;
+struct _IEOptimizationChooseHeroOrRankHero2_d__212;
+struct _CheckTeamIcon_d__253;
+struct _CoPlayTween_d__258;
+struct __c__DisplayClass274_0;
+struct __c__DisplayClass282_0;
+struct __c__DisplayClass301_0;
+struct __c__DisplayClass301_1;
+struct __c__DisplayClass301_2;
+struct __c__DisplayClass301_3;
+struct __c__DisplayClass301_4;
+struct __c__DisplayClass301_5;
+struct __c__DisplayClass315_0;
+struct __c__DisplayClass315_1;
+struct __c__DisplayClass325_0;
+struct __c__DisplayClass325_1;
+struct __c__DisplayClass325_2;
+struct __c__DisplayClass334_0;
+struct __c__DisplayClass337_0;
+struct __c__DisplayClass346_0;
+struct __c__DisplayClass346_1;
+struct __c__DisplayClass350_0;
+struct __c__DisplayClass357_0;
+struct _CardDisOrderEffectLoop_d__357;
+struct _DayBreakLoopChangeBackgroud_d__359;
+struct _DelayHideEffect_d__363;
+struct __c__DisplayClass415_0;
+struct __c__DisplayClass437_0;
+struct __c__DisplayClass449_0;
 struct BattleTabAlex;
 struct DataModifier;
 struct ModifyInfo;
@@ -6044,28 +6045,28 @@ struct eBattleMatchStep;
 struct BattleMatchStepReport;
 struct GameReceiveMessage;
 struct SBattleServerProxyItem;
-struct __c__DisplayClass79_0;
-struct __c__DisplayClass87_0;
-struct _bigReconnecting_d__100;
-struct _PingBattleConnectReport_d__106;
+struct __c__DisplayClass89_0;
+struct __c__DisplayClass97_0;
+struct _bigReconnecting_d__110;
+struct _PingBattleConnectReport_d__116;
 struct __c;
-struct __c__DisplayClass272_0;
-struct _OnWaitForResLoadingDone_d__272;
-struct _AccountGetAccountSCChecking_d__275;
-struct __c__DisplayClass283_0;
-struct __c__DisplayClass300_0;
-struct _CoCheckInstall2019Apk_d__300;
-struct __c__DisplayClass365_0;
-struct _RefreshBagSecond_d__434;
-struct _ShowSeanResetUI_d__499;
-struct _ShowMCSeanResetUI_d__500;
-struct _ShowSurvivalSeanResetUI_d__501;
-struct __c__DisplayClass507_0;
-struct _DelayDealActs_d__533;
-struct _DelayRoleShopInit_d__550;
-struct _PingMtrActiveData_d__696;
-struct _DelayActiveCardAwardAr_d__711;
-struct __c__DisplayClass728_0;
+struct __c__DisplayClass282_0;
+struct _OnWaitForResLoadingDone_d__282;
+struct _AccountGetAccountSCChecking_d__285;
+struct __c__DisplayClass293_0;
+struct __c__DisplayClass310_0;
+struct _CoCheckInstall2019Apk_d__310;
+struct __c__DisplayClass375_0;
+struct _RefreshBagSecond_d__444;
+struct _ShowSeanResetUI_d__509;
+struct _ShowMCSeanResetUI_d__510;
+struct _ShowSurvivalSeanResetUI_d__511;
+struct __c__DisplayClass517_0;
+struct _DelayDealActs_d__543;
+struct _DelayRoleShopInit_d__560;
+struct _PingMtrActiveData_d__706;
+struct _DelayActiveCardAwardAr_d__721;
+struct __c__DisplayClass738_0;
 struct SimulateWeakNetComp;
 struct AstartPathMobaMonoBehaviour;
 struct AdrenoStatistics;
@@ -6230,7 +6231,7 @@ struct RoomChatInfo;
 struct RoomChatType;
 struct HistroyChatRecord;
 struct __c;
-struct _DelayAddChatInfo_d__66;
+struct _DelayAddChatInfo_d__69;
 struct UIBattleChatInfo;
 struct MixEmojiListElement;
 struct MixEmojiDisc;
@@ -6250,7 +6251,7 @@ struct UIBattleSendChat;
 struct SendChatChannel;
 struct SwitchChannelMode;
 struct ComboboxItem;
-struct __c__DisplayClass22_0;
+struct __c__DisplayClass24_0;
 struct SkinAnimationButton;
 struct GraffitiButton;
 struct HistroyChatItem;
@@ -6455,9 +6456,10 @@ struct CombState;
 struct SkillItem;
 struct UIGuide_Battle;
 struct GuideVoice;
+struct PlayedGuideVoice;
 struct GuideVoiceQueue;
-struct _FindGuideObjLoop_d__67;
-struct _OnShowClickGoOn_d__115;
+struct _FindGuideObjLoop_d__69;
+struct _OnShowClickGoOn_d__120;
 struct __c;
 struct UIGuide_BattleInfo;
 struct RootGoActive;
@@ -9620,37 +9622,37 @@ struct __c__DisplayClass42_0;
 struct _InvokeAlphaVideoStartNextFrame_d__44;
 struct __c__DisplayClass45_0;
 struct __c__DisplayClass45_1;
-struct __c__DisplayClass211_0;
-struct __c__DisplayClass230_0;
-struct _StartShowHolyStatue_d__236;
-struct __c__DisplayClass253_0;
-struct __c__DisplayClass255_0;
+struct __c__DisplayClass212_0;
+struct __c__DisplayClass231_0;
+struct _StartShowHolyStatue_d__237;
+struct __c__DisplayClass254_0;
+struct __c__DisplayClass256_0;
 struct __c;
-struct _CaptureCamera_d__255;
-struct _CoOnCreateLiveWallpaperCompleted_d__256;
-struct __c__DisplayClass309_0;
-struct __c__DisplayClass313_0;
-struct __c__DisplayClass313_1;
-struct __c__DisplayClass324_0;
-struct __c__DisplayClass324_1;
-struct __c__DisplayClass340_0;
-struct _DelayRefreshHeroTable_d__350;
-struct _ReportHeroAnimShow_d__351;
-struct _StopCvTween_d__406;
-struct _WaitAnimAndHideSpriteGood_d__448;
-struct __c__DisplayClass511_0;
-struct __c__DisplayClass530_0;
-struct _DelayShowTopSkinCard_d__546;
-struct _DelayShowFullScreenEffect_d__549;
-struct __c__DisplayClass592_0;
-struct __c__DisplayClass594_0;
-struct __c__DisplayClass601_0;
-struct __c__DisplayClass603_0;
-struct __c__DisplayClass625_0;
-struct _DelayPlayAudioCor_d__627;
-struct __c__DisplayClass644_0;
-struct _PlayTeachVideoAnim_d__663;
-struct __c__DisplayClass665_0;
+struct _CaptureCamera_d__256;
+struct _CoOnCreateLiveWallpaperCompleted_d__257;
+struct __c__DisplayClass310_0;
+struct __c__DisplayClass314_0;
+struct __c__DisplayClass314_1;
+struct __c__DisplayClass325_0;
+struct __c__DisplayClass325_1;
+struct __c__DisplayClass341_0;
+struct _DelayRefreshHeroTable_d__351;
+struct _ReportHeroAnimShow_d__352;
+struct _StopCvTween_d__407;
+struct _WaitAnimAndHideSpriteGood_d__449;
+struct __c__DisplayClass512_0;
+struct __c__DisplayClass531_0;
+struct _DelayShowTopSkinCard_d__547;
+struct _DelayShowFullScreenEffect_d__550;
+struct __c__DisplayClass593_0;
+struct __c__DisplayClass595_0;
+struct __c__DisplayClass602_0;
+struct __c__DisplayClass604_0;
+struct __c__DisplayClass626_0;
+struct _DelayPlayAudioCor_d__628;
+struct __c__DisplayClass645_0;
+struct _PlayTeachVideoAnim_d__664;
+struct __c__DisplayClass666_0;
 struct HeroVideoContainer;
 struct __c__DisplayClass4_0;
 struct __c__DisplayClass6_0;
@@ -9665,14 +9667,21 @@ struct HeroVideoPlayerBridge;
 struct BGRT;
 struct CoroutineCustomControl;
 struct __WaitForSeconds_d__12;
+struct TeachVideoPushOp;
+struct TeachVideoPushReport;
+struct UIIntroVideo;
+struct UIIntroduceVideo;
+struct PlayUiState;
+struct UIIntroduceVideoSmall;
 struct UIVideo;
 struct VideoEvent;
 struct VideoState;
-struct __c__DisplayClass69_0;
-struct __c__DisplayClass79_0;
-struct __c__DisplayClass86_0;
-struct __c__DisplayClass96_0;
+struct __c__DisplayClass73_0;
+struct __c__DisplayClass85_0;
+struct __c__DisplayClass93_0;
+struct __c__DisplayClass106_0;
 struct UIVideoPlayer;
+struct __c__DisplayClass11_0;
 struct CustomPerf;
 struct __c__DisplayClass41_0;
 struct _UploadPerfDataIE_d__41;
@@ -10417,6 +10426,10 @@ struct CData_Taptap_Element;
 struct CData_Taptap;
 struct CData_TaskNew_Element;
 struct CData_TaskNew;
+struct CData_TeachVideoPush_Element;
+struct CData_TeachVideoPush;
+struct CData_TeachVideoTagText_Element;
+struct CData_TeachVideoTagText;
 struct CData_TeamHead_Element;
 struct CData_TeamHead;
 struct CData_TeamupGroupHead_Element;
@@ -11013,6 +11026,7 @@ struct _CoOnUIMgrInitOKPreResume_d__59;
 struct _CoOnUIMgrInitOKSimplePart11_d__60;
 struct _CoOnUIMgrInitOKSimplePart1_d__62;
 struct _CoOnUIMgrInitOKSimplePart2_d__63;
+struct TeachingPushVideoData;
 struct pingClass;
 struct MCHeroReportData;
 struct MCRelationReportData;
@@ -11760,6 +11774,7 @@ struct __c__DisplayClass13_0;
 struct PostEffectsBase;
 struct ReflectionMirror;
 struct ReflectAxis;
+struct eTeachingPushSceneType;
 struct GameNetworkMessageStack;
 struct SdpPackErrorReport;
 struct _UpdateUploadProcess_d__11;
@@ -11874,12 +11889,12 @@ struct __c__DisplayClass17_0;
 struct __c__DisplayClass18_0;
 struct GameRTCML;
 struct RoomInfo;
-struct __c__DisplayClass16_0;
 struct ChannelStateInfo;
 struct GetTimeSinceStartFunc;
 struct __c__DisplayClass15_0;
+struct __c__DisplayClass19_0;
 struct __c__DisplayClass20_0;
-struct __c__DisplayClass21_0;
+struct _WaitLeaveAllChannelTimeout_d__54;
 struct GooglePC;
 struct OnGenericMotion;
 struct OnActionSCROLL;
@@ -11912,8 +11927,8 @@ struct _CoRefreshInventory_d__117;
 struct __c__DisplayClass119_0;
 struct __c__DisplayClass122_0;
 struct __c__DisplayClass128_0;
-struct _LaterRefreshIAPInfo_d__144;
-struct _CDelayToShowTip_d__148;
+struct _LaterRefreshIAPInfo_d__151;
+struct _CDelayToShowTip_d__156;
 struct ActivityResult;
 struct AppUpdateInfo;
 struct AppUpdateType;
@@ -12444,6 +12459,7 @@ struct __c__DisplayClass122_0;
 struct __c__DisplayClass122_1;
 struct ChatBgCornerEffLayer;
 struct ChatViewType;
+struct ChatLobbyChannelState;
 struct ChatNormalFilter;
 struct ChatMsg;
 struct ChatData;
@@ -12520,9 +12536,9 @@ struct ChooseHeroBaseComp;
 struct ChooseHeroCloneComp;
 struct ChooseHeroComp;
 struct _DoHideTeachVideo_d__65;
-struct __c__DisplayClass72_0;
-struct __c__DisplayClass133_0;
-struct __c__DisplayClass133_1;
+struct __c__DisplayClass74_0;
+struct __c__DisplayClass135_0;
+struct __c__DisplayClass135_1;
 struct ChooseHeroCompMgr;
 struct ChooseHeroDayBreakComp;
 struct ChooseHeroDeathRacingComp;
@@ -12621,59 +12637,60 @@ struct UIChooseHero;
 struct SendMsgType;
 struct ViewType;
 struct SkinTagType;
-struct _FakeTeamChat_d__231;
-struct _FrameCheckModelRes_d__236;
-struct _DisorderWarmSelect_d__242;
-struct _RandomAISelect_d__244;
-struct _NormalWarmSelect_d__249;
-struct _AIChooseHero2_d__252;
-struct _AIChat_d__269;
-struct _AutoChooseSelfHero_d__276;
-struct _ChooseHeroForAutoRobot_d__277;
-struct _ChooseHeroForAutoRobot_d__278;
-struct __c__DisplayClass294_0;
-struct _CloseMatchUI_d__300;
-struct _RunCompleteCor_d__306;
-struct _CheckAutoOpenNewChooseLanCor_d__313;
+struct _FakeTeamChat_d__242;
+struct _FrameCheckModelRes_d__247;
+struct _DisorderWarmSelect_d__253;
+struct _RandomAISelect_d__255;
+struct _NormalWarmSelect_d__260;
+struct _AIChooseHero2_d__263;
+struct _AIChat_d__280;
+struct _AutoChooseSelfHero_d__287;
+struct _ChooseHeroForAutoRobot_d__288;
+struct _ChooseHeroForAutoRobot_d__289;
+struct __c__DisplayClass305_0;
+struct _CloseMatchUI_d__311;
+struct _RunCompleteCor_d__317;
+struct _CheckAutoOpenNewChooseLanCor_d__324;
 struct __c;
-struct _DelayShowBpEffect_d__321;
-struct _bMainThreadLuaResume_d__322;
-struct _GmServerChooseHero_d__331;
-struct _GetContestPingServer_d__336;
-struct _TryShowFakeTeamRecommandHeroGuideArrowCor_d__470;
-struct _RoadProficiencyAutoSelectHero_d__493;
-struct __c__DisplayClass497_0;
-struct _DelayRepositionSkinGrid_d__499;
-struct __c__DisplayClass570_0;
-struct _ShowPrepareState_d__574;
-struct __c__DisplayClass581_0;
-struct __c__DisplayClass582_0;
-struct __c__DisplayClass583_0;
-struct __c__DisplayClass599_0;
-struct __c__DisplayClass599_1;
-struct __c__DisplayClass618_0;
-struct __c__DisplayClass618_1;
-struct __c__DisplayClass623_0;
-struct __c__DisplayClass634_0;
-struct _ProtectAniDisApperer_d__673;
-struct _ProtectAniApperer_d__674;
-struct __c__DisplayClass728_0;
-struct _DelayShowGuideArrow_d__745;
-struct _DelayCheckCommandHeroGuideArrow_d__752;
-struct _DelayCheckGuideArrow_d__756;
-struct __c__DisplayClass774_0;
-struct _ShowNewRoadRepeatWeakGuide_d__779;
-struct _ShowStudyHeroGuide_d__797;
-struct __c__DisplayClass805_0;
-struct __c__DisplayClass810_0;
-struct _ShowShareSkinEffectCoroutine_d__810;
-struct _CoShowThankShareSkinTip_d__815;
-struct _CoDisplayShareSkinTip_d__819;
-struct _TryShowRoadBlanceHeroInfoWeakGuideStep1_d__821;
-struct _TryShowRoadBlanceHeroInfoWeakGuideStep2_d__822;
-struct _Choose_AllNew_UpDown_d__827;
-struct _TryShowNewUIExpandGuide_d__828;
-struct _DelayPlayAudioCor_d__840;
+struct _DelayShowBpEffect_d__332;
+struct _bMainThreadLuaResume_d__333;
+struct _GmServerChooseHero_d__342;
+struct _GetContestPingServer_d__347;
+struct _WaitTeachingPushThenRefreshTipVideo_d__461;
+struct _TryShowFakeTeamRecommandHeroGuideArrowCor_d__490;
+struct _RoadProficiencyAutoSelectHero_d__513;
+struct __c__DisplayClass517_0;
+struct _DelayRepositionSkinGrid_d__519;
+struct __c__DisplayClass590_0;
+struct _ShowPrepareState_d__594;
+struct __c__DisplayClass601_0;
+struct __c__DisplayClass602_0;
+struct __c__DisplayClass603_0;
+struct __c__DisplayClass619_0;
+struct __c__DisplayClass619_1;
+struct __c__DisplayClass638_0;
+struct __c__DisplayClass638_1;
+struct __c__DisplayClass643_0;
+struct __c__DisplayClass654_0;
+struct _ProtectAniDisApperer_d__693;
+struct _ProtectAniApperer_d__694;
+struct __c__DisplayClass748_0;
+struct _DelayShowGuideArrow_d__765;
+struct _DelayCheckCommandHeroGuideArrow_d__772;
+struct _DelayCheckGuideArrow_d__776;
+struct __c__DisplayClass794_0;
+struct _ShowNewRoadRepeatWeakGuide_d__799;
+struct _ShowStudyHeroGuide_d__817;
+struct __c__DisplayClass825_0;
+struct __c__DisplayClass830_0;
+struct _ShowShareSkinEffectCoroutine_d__830;
+struct _CoShowThankShareSkinTip_d__835;
+struct _CoDisplayShareSkinTip_d__839;
+struct _TryShowRoadBlanceHeroInfoWeakGuideStep1_d__841;
+struct _TryShowRoadBlanceHeroInfoWeakGuideStep2_d__842;
+struct _Choose_AllNew_UpDown_d__847;
+struct _TryShowNewUIExpandGuide_d__848;
+struct _DelayPlayAudioCor_d__860;
 struct UIChooseHeroCarnivalComp;
 struct UIChooseHeroCommonComp;
 struct UIChooseHeroCustomMapEditorComp;
@@ -12762,15 +12779,15 @@ struct _ShowAutoSkillTips_d__47;
 struct __c__DisplayClass49_0;
 struct __c__DisplayClass57_0;
 struct __c__DisplayClass66_0;
-struct __c__DisplayClass76_0;
-struct __c__DisplayClass102_0;
-struct __c__DisplayClass111_0;
-struct __c__DisplayClass111_1;
-struct __c__DisplayClass111_2;
-struct __c__DisplayClass111_3;
+struct __c__DisplayClass77_0;
+struct __c__DisplayClass103_0;
 struct __c__DisplayClass112_0;
-struct __c__DisplayClass137_0;
+struct __c__DisplayClass112_1;
+struct __c__DisplayClass112_2;
+struct __c__DisplayClass112_3;
+struct __c__DisplayClass113_0;
 struct __c__DisplayClass138_0;
+struct __c__DisplayClass139_0;
 struct BanShow;
 struct __c__DisplayClass21_0;
 struct __c__DisplayClass23_0;
@@ -12780,55 +12797,56 @@ struct __c;
 struct ChangeShow;
 struct ProtoSaveMgr;
 struct SdpSaveData;
-struct __c__DisplayClass138_0;
-struct __c__DisplayClass140_0;
-struct __c__DisplayClass141_0;
 struct __c__DisplayClass146_0;
-struct __c__DisplayClass151_0;
-struct _HideFristSelect_d__165;
-struct _CloseMatchUI_d__174;
-struct _ClosePlayMatchigAni_d__176;
-struct __c__DisplayClass193_0;
+struct __c__DisplayClass148_0;
+struct __c__DisplayClass149_0;
+struct __c__DisplayClass154_0;
+struct __c__DisplayClass159_0;
+struct _HideFristSelect_d__173;
+struct _CloseMatchUI_d__182;
+struct _ClosePlayMatchigAni_d__184;
+struct __c__DisplayClass201_0;
 struct __c;
-struct _DelayShowBpEffect_d__200;
-struct _bMainThreadLuaResume_d__201;
-struct _UpdateSeasonalRotationGameplayAnimation_d__211;
-struct _ActiveUIShowCor_d__225;
-struct _PlayHeroNameSound_d__264;
-struct __CoDelayAIShortcutsSend_d__276;
-struct __c__DisplayClass281_0;
-struct _ActiveChooseLanCor_d__315;
-struct _CloseLaneCoroutine_d__319;
-struct _ToBanTogetherCoroutine_d__320;
-struct _PlayBanTogetherToPickEffect_d__323;
-struct _DelayCloseLane_d__336;
-struct _RefreshEnemyBanInfo_d__341;
-struct __c__DisplayClass409_0;
-struct __c__DisplayClass415_0;
-struct __c__DisplayClass424_0;
-struct __c__DisplayClass437_0;
-struct __c__DisplayClass437_1;
-struct __c__DisplayClass448_0;
-struct __c__DisplayClass454_0;
-struct __c__DisplayClass472_0;
-struct __c__DisplayClass472_1;
-struct __c__DisplayClass476_0;
-struct _RobotAutoBan_d__498;
-struct _ShowBanningEnumEX_d__500;
-struct _ShowBanningEnum_d__501;
-struct _ShowTogetherBanningEnum_d__503;
-struct _RobotAutoPick_d__509;
-struct _ShowTogetherPickingEnum_d__512;
-struct _ShowPickingEnumEx_d__514;
-struct _ShowPickingEnum_d__515;
-struct __c__DisplayClass521_0;
-struct _ShowChangeHeroEnum_d__528;
-struct _WaitCustomEnd_d__563;
-struct _AutoBanHero_d__564;
-struct _AutoPickSelfHero_d__565;
-struct __c__DisplayClass597_0;
-struct _CoShowThankShareSkinTip_d__619;
-struct _CoDisplayShareSkinTip_d__624;
+struct _DelayShowBpEffect_d__208;
+struct _bMainThreadLuaResume_d__209;
+struct _UpdateSeasonalRotationGameplayAnimation_d__219;
+struct _ActiveUIShowCor_d__233;
+struct _PlayHeroNameSound_d__272;
+struct __CoDelayAIShortcutsSend_d__284;
+struct __c__DisplayClass289_0;
+struct _ActiveChooseLanCor_d__323;
+struct _CloseLaneCoroutine_d__327;
+struct _ToBanTogetherCoroutine_d__328;
+struct _PlayBanTogetherToPickEffect_d__331;
+struct _DelayCloseLane_d__344;
+struct _RefreshEnemyBanInfo_d__349;
+struct __c__DisplayClass417_0;
+struct __c__DisplayClass423_0;
+struct __c__DisplayClass432_0;
+struct __c__DisplayClass445_0;
+struct __c__DisplayClass445_1;
+struct __c__DisplayClass456_0;
+struct __c__DisplayClass462_0;
+struct __c__DisplayClass480_0;
+struct __c__DisplayClass480_1;
+struct __c__DisplayClass484_0;
+struct _RobotAutoBan_d__506;
+struct _ShowBanningEnumEX_d__508;
+struct _ShowBanningEnum_d__509;
+struct _ShowTogetherBanningEnum_d__511;
+struct _RobotAutoPick_d__517;
+struct _ShowTogetherPickingEnum_d__520;
+struct _ShowPickingEnumEx_d__522;
+struct _ShowPickingEnum_d__523;
+struct __c__DisplayClass529_0;
+struct _ShowChangeHeroEnum_d__536;
+struct _WaitCustomEnd_d__571;
+struct _AutoBanHero_d__572;
+struct _AutoPickSelfHero_d__573;
+struct __c__DisplayClass605_0;
+struct _CoShowThankShareSkinTip_d__627;
+struct _CoDisplayShareSkinTip_d__632;
+struct _WaitTeachingPushThenRefreshTipVideo_d__637;
 struct AIChooseType;
 struct PlayerHeadShowType;
 struct ChooseState;
@@ -13451,6 +13469,8 @@ struct _DelayPlayAudioCor_d__371;
 struct GetHeroSkinCountShow;
 struct UIHeroInformationCloseCompt;
 struct UpdateWidget;
+struct UIHeroInformationTeachingPushComp;
+struct _WaitRecommendThenApply_d__9;
 struct UIHeroSetting;
 struct UIHeroTowerAward;
 struct __c__DisplayClass19_0;
@@ -14040,6 +14060,8 @@ struct UI_HeroRankItem_ArenaUI;
 struct UI_HeroSettingUI;
 struct UI_HeroTowerAwardUI;
 struct UI_HolyBgUI;
+struct UI_IntroduceVideo_Small_addUI;
+struct UI_IntroduceVideo_addUI;
 struct UI_ItemSellUI;
 struct UI_ItemUseUI;
 struct UI_JuhuaUI;
@@ -14476,8 +14498,9 @@ struct ToggledFullscreenDelegate;
 struct ProgressChangedDelegate;
 struct JavascriptDelegate;
 struct OreintationChangedDelegate;
-struct __c__DisplayClass131_0;
+struct __c__DisplayClass132_0;
 struct com_onevcat_uniwebview3_UniWebViewInterface;
+struct __c__DisplayClass69_0;
 struct com_onevcat_uniwebview3_UniWebViewAndroidStaticListener;
 struct __c;
 struct com_onevcat_uniwebview3_UniWebViewHelper;
@@ -16762,6 +16785,9 @@ struct MTTDProto_ENCmdRoleTargetInfoType;
 struct MTTDProto_EnumSwitchGetType;
 struct MTTDProto_EOfflinePushId;
 struct MTTDProto_ChuochuoUseScene;
+struct MTTDProto_TeachingPushClickTargetRole;
+struct MTTDProto_TeachingPushPickingHeroState;
+struct MTTDProto_TeachingPushNetworkType;
 struct MTTDProto_Cmd_Net_UpdateMNetConfig_CS;
 struct MTTDProto_Cmd_Net_UpdateMNetConfig_SC;
 struct MTTDProto_Cmd_PostLoadingDone_CS;
@@ -17313,6 +17339,11 @@ struct MTTDProto_SettleRecomTrackInfo;
 struct MTTDProto_Cmd_Friend_SettleRecom_SC;
 struct MTTDProto_Cmd_Friend_SettleRecomStatus_SC;
 struct MTTDProto_Cmd_Room_SettleRecomTeam_SC;
+struct MTTDProto_TeachingPushClientCommonCtx;
+struct MTTDProto_TeachingPushPickClientCtx;
+struct MTTDProto_TeachingPushHeroAcquireClientCtx;
+struct MTTDProto_Cmd_TeachingPush_Trigger_CS;
+struct MTTDProto_Cmd_TeachingPush_Trigger_SC;
 struct MTTDProto_EYoungDisabledFunc;
 struct MTTDProto_CmdId_GameEx;
 struct MTTDProto_Cmd_Role_SetModeVersion_CS;
@@ -17505,6 +17536,7 @@ struct MTTDProto_Cmd_Notify_YoungDisabledFuncInfo;
 struct MTTDProto_Cmd_Notify_Survive2026BattleEnd;
 struct MTTDProto_Cmd_Notify_NewbieActReward;
 struct MTTDProto_Cmd_Notify_YoungPlayControl;
+struct MTTDProto_Cmd_Notify_TeachingPush_Recommend;
 struct MTTDProto_CmdId_Team;
 struct MTTDProto_Cmd_Team_SendChat_CS;
 struct MTTDProto_Cmd_Team_GetSocialGFPId_CS;
@@ -44772,6 +44804,8 @@ struct SystemData : public Il2CppObject {
     void* m_iTraceRoutInterMax; // Offset: UNKNOWN (object)
     void* _dicChannelFunctionPersist; // Offset: UNKNOWN (object)
     void* _youngPlayControlReason; // Offset: UNKNOWN (object)
+    void* _lobbyChatChannelState; // Offset: UNKNOWN (object)
+    void* _lobbyChatRegCountryHit; // Offset: UNKNOWN (object)
     void* m_bChargeHelpShow; // Offset: UNKNOWN (object)
     void* m_bChargeMoreHelpShow; // Offset: UNKNOWN (object)
     void* s_bIsResCheckEnable; // Offset: UNKNOWN (object)
@@ -46031,6 +46065,7 @@ struct RoomData : public Il2CppObject {
     void* bAutoReadySelect; // Offset: UNKNOWN (object)
     void* _sName; // Offset: UNKNOWN (object)
     void* bRobot; // Offset: UNKNOWN (object)
+    void* isYoung; // Offset: UNKNOWN (object)
     void* heroid; // Offset: UNKNOWN (object)
     void* heroskin; // Offset: UNKNOWN (object)
     void* headID; // Offset: UNKNOWN (object)
@@ -46681,11 +46716,11 @@ struct BattleJankOptFlag : public Il2CppObject {
 struct __c : public Il2CppObject {
     void* __9; // Offset: UNKNOWN (object)
     void* __9__574_0; // Offset: UNKNOWN (object)
-    void* __9__3170_0; // Offset: UNKNOWN (object)
-    void* __9__3176_0; // Offset: UNKNOWN (object)
-    void* __9__3184_0; // Offset: UNKNOWN (object)
-    void* __9__3190_0; // Offset: UNKNOWN (object)
-    void* __9__4076_0; // Offset: UNKNOWN (object)
+    void* __9__3183_0; // Offset: UNKNOWN (object)
+    void* __9__3189_0; // Offset: UNKNOWN (object)
+    void* __9__3197_0; // Offset: UNKNOWN (object)
+    void* __9__3203_0; // Offset: UNKNOWN (object)
+    void* __9__4089_0; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
@@ -46717,14 +46752,14 @@ struct _InitNewModeBattle_d__734 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass3165_0 : public Il2CppObject {
+struct __c__DisplayClass3178_0 : public Il2CppObject {
     void* checkList; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass3166_0 : public Il2CppObject {
+struct __c__DisplayClass3179_0 : public Il2CppObject {
     void* fixSuccessCount; // Offset: UNKNOWN (object)
     void* totalCount; // Offset: UNKNOWN (object)
     void* __9__0; // Offset: UNKNOWN (object)
@@ -46733,7 +46768,7 @@ struct __c__DisplayClass3166_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass3172_0 : public Il2CppObject {
+struct __c__DisplayClass3185_0 : public Il2CppObject {
     void* task; // Offset: UNKNOWN (object)
     void* gameVersion; // Offset: UNKNOWN (object)
     void* loadCallback; // Offset: UNKNOWN (object)
@@ -46742,7 +46777,7 @@ struct __c__DisplayClass3172_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass3178_0 : public Il2CppObject {
+struct __c__DisplayClass3191_0 : public Il2CppObject {
     void* callback; // Offset: UNKNOWN (object)
     void* data; // Offset: UNKNOWN (object)
     void* task; // Offset: UNKNOWN (object)
@@ -46753,35 +46788,35 @@ struct __c__DisplayClass3178_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass3180_0 : public Il2CppObject {
-    void* checkFailedDataList; // Offset: UNKNOWN (object)
-};
-#pragma pack(pop)
-
-
-#pragma pack(push, 1)
-struct __c__DisplayClass3190_0 : public Il2CppObject {
-    void* checkFailedDataList; // Offset: UNKNOWN (object)
-};
-#pragma pack(pop)
-
-
-#pragma pack(push, 1)
-struct __c__DisplayClass3190_1 : public Il2CppObject {
-    void* keyValuePair; // Offset: UNKNOWN (object)
-};
-#pragma pack(pop)
-
-
-#pragma pack(push, 1)
-struct __c__DisplayClass3190_2 : public Il2CppObject {
-    void* keyValuePair; // Offset: UNKNOWN (object)
-};
-#pragma pack(pop)
-
-
-#pragma pack(push, 1)
 struct __c__DisplayClass3193_0 : public Il2CppObject {
+    void* checkFailedDataList; // Offset: UNKNOWN (object)
+};
+#pragma pack(pop)
+
+
+#pragma pack(push, 1)
+struct __c__DisplayClass3203_0 : public Il2CppObject {
+    void* checkFailedDataList; // Offset: UNKNOWN (object)
+};
+#pragma pack(pop)
+
+
+#pragma pack(push, 1)
+struct __c__DisplayClass3203_1 : public Il2CppObject {
+    void* keyValuePair; // Offset: UNKNOWN (object)
+};
+#pragma pack(pop)
+
+
+#pragma pack(push, 1)
+struct __c__DisplayClass3203_2 : public Il2CppObject {
+    void* keyValuePair; // Offset: UNKNOWN (object)
+};
+#pragma pack(pop)
+
+
+#pragma pack(push, 1)
+struct __c__DisplayClass3206_0 : public Il2CppObject {
     void* fileName; // Offset: UNKNOWN (object)
     void* success; // Offset: UNKNOWN (object)
     void* msg; // Offset: UNKNOWN (object)
@@ -46790,7 +46825,7 @@ struct __c__DisplayClass3193_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass3193_1 : public Il2CppObject {
+struct __c__DisplayClass3206_1 : public Il2CppObject {
     void* action; // Offset: UNKNOWN (object)
     void* CS___8__locals1; // Offset: UNKNOWN (object)
 };
@@ -46798,7 +46833,7 @@ struct __c__DisplayClass3193_1 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass4714_0 : public Il2CppObject {
+struct __c__DisplayClass4727_0 : public Il2CppObject {
     void* skinId; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
@@ -82418,6 +82453,7 @@ struct ShowFightData : public Il2CppObject {
     void* m_clickSettingCount; // Offset: UNKNOWN (object)
     void* m_lowBatteryEffectTime; // Offset: UNKNOWN (object)
     void* m_lowBatteryTipTime; // Offset: UNKNOWN (object)
+    void* invalidTime; // Offset: UNKNOWN (object)
     void* m_playerPraiseCount; // Offset: UNKNOWN (object)
     void* m_iSelfOpenPlayerInfoTimes; // Offset: UNKNOWN (object)
     void* m_PreBuyEquips; // Offset: UNKNOWN (object)
@@ -86099,6 +86135,7 @@ struct ShowBattleControl : public Il2CppObject {
     void* m_iGuideCoachPathLineType; // Offset: UNKNOWN (object)
     void* m_iGuideCoachLineHideDis; // Offset: UNKNOWN (object)
     void* m_iGuideCoachCheckErrorReport; // Offset: UNKNOWN (object)
+    void* m_iGuideCoachDisableRoadGuide; // Offset: UNKNOWN (object)
     void* m_iFixTrainReliveTimeErr; // Offset: UNKNOWN (object)
     void* m_ExtLowModeRefactor; // Offset: UNKNOWN (object)
     void* m_frozenIndicatorSkillIntervalTime; // Offset: UNKNOWN (object)
@@ -93554,6 +93591,8 @@ struct Enum_PrefabName : public Il2CppObject {
     void* UI_Collection_RankingListItem; // Offset: UNKNOWN (object)
     void* UI_BattleUISetup_GMPublicNew; // Offset: UNKNOWN (object)
     void* UI_GeneralGuide; // Offset: UNKNOWN (object)
+    void* UI_IntroduceVideo_Small_add; // Offset: UNKNOWN (object)
+    void* UI_IntroduceVideo_add; // Offset: UNKNOWN (object)
     void* UI_OVERSEA_END_INDEX; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
@@ -94134,6 +94173,8 @@ struct FrameID : public Il2CppObject {
     void* Frame_BattleUISetup; // Offset: UNKNOWN (object)
     void* FRAME_GeneralGuide; // Offset: UNKNOWN (object)
     void* FRAME_UIBuffNewSurvivalMode; // Offset: UNKNOWN (object)
+    void* FRAME_IntroduceVideo_Small_add; // Offset: UNKNOWN (object)
+    void* FRAME_IntroduceVideo_add; // Offset: UNKNOWN (object)
     void* UI_OVERSEA_END_INDEX; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
@@ -94635,6 +94676,17 @@ struct LuaHelper : public Il2CppObject {
     void* beChangeShaderInBattle; // Offset: UNKNOWN (object)
     void* mEmblemPage; // Offset: UNKNOWN (object)
     void* m_DictKVTypeCache; // Offset: UNKNOWN (object)
+    void* bTeachingLoadingCSFlag; // Offset: UNKNOWN (object)
+    void* m_UIChoose_VIDEO_OFFSET_X; // Offset: UNKNOWN (object)
+    void* TeachingPushTipWaitTimeout; // Offset: UNKNOWN (object)
+    void* testPushMode; // Offset: UNKNOWN (object)
+    void* m_iClickDownLoadMsgID; // Offset: UNKNOWN (object)
+    void* m_iClickDownLoadBoxMsgID; // Offset: UNKNOWN (object)
+    void* m_iClickDownLoadTitleMsgID; // Offset: UNKNOWN (object)
+    void* m_iDeviceTypeDownLoadMsgID; // Offset: UNKNOWN (object)
+    void* m_iIncDownloadAllMsgID; // Offset: UNKNOWN (object)
+    void* m_iVideoLoadingTipMsgID; // Offset: UNKNOWN (object)
+    void* TEACHING_PUSH_DATA_SET; // Offset: UNKNOWN (object)
     void* s_EnumTypeCache; // Offset: UNKNOWN (object)
     void* s_EnumTypeCacheInited; // Offset: UNKNOWN (object)
     void* beOpenGetEnumOpti; // Offset: UNKNOWN (object)
@@ -94819,17 +94871,17 @@ struct __c__DisplayClass50_0 : public Il2CppObject {
 struct __c : public Il2CppObject {
     void* __9; // Offset: UNKNOWN (object)
     void* __9__69_0; // Offset: UNKNOWN (object)
-    void* __9__1095_0; // Offset: UNKNOWN (object)
-    void* __9__1370_1; // Offset: UNKNOWN (object)
-    void* __9__1733_0; // Offset: UNKNOWN (object)
-    void* __9__1733_1; // Offset: UNKNOWN (object)
-    void* __9__1806_0; // Offset: UNKNOWN (object)
-    void* __9__1869_0; // Offset: UNKNOWN (object)
-    void* __9__1876_0; // Offset: UNKNOWN (object)
-    void* __9__1877_0; // Offset: UNKNOWN (object)
-    void* __9__1939_1; // Offset: UNKNOWN (object)
-    void* __9__1940_0; // Offset: UNKNOWN (object)
-    void* __9__1946_0; // Offset: UNKNOWN (object)
+    void* __9__1123_0; // Offset: UNKNOWN (object)
+    void* __9__1398_1; // Offset: UNKNOWN (object)
+    void* __9__1761_0; // Offset: UNKNOWN (object)
+    void* __9__1761_1; // Offset: UNKNOWN (object)
+    void* __9__1834_0; // Offset: UNKNOWN (object)
+    void* __9__1897_0; // Offset: UNKNOWN (object)
+    void* __9__1904_0; // Offset: UNKNOWN (object)
+    void* __9__1905_0; // Offset: UNKNOWN (object)
+    void* __9__1967_1; // Offset: UNKNOWN (object)
+    void* __9__1968_0; // Offset: UNKNOWN (object)
+    void* __9__1974_0; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
@@ -94842,7 +94894,7 @@ struct __c__DisplayClass111_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass169_0 : public Il2CppObject {
+struct __c__DisplayClass197_0 : public Il2CppObject {
     void* bnk; // Offset: UNKNOWN (object)
     void* eventName; // Offset: UNKNOWN (object)
 };
@@ -94850,14 +94902,14 @@ struct __c__DisplayClass169_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass205_0 : public Il2CppObject {
+struct __c__DisplayClass233_0 : public Il2CppObject {
     void* obj; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass206_0 : public Il2CppObject {
+struct __c__DisplayClass234_0 : public Il2CppObject {
     void* anim; // Offset: UNKNOWN (object)
     void* stopBefore; // Offset: UNKNOWN (object)
     void* aniName; // Offset: UNKNOWN (object)
@@ -94866,7 +94918,7 @@ struct __c__DisplayClass206_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass207_0 : public Il2CppObject {
+struct __c__DisplayClass235_0 : public Il2CppObject {
     void* parentObj; // Offset: UNKNOWN (object)
     void* rendQ; // Offset: UNKNOWN (object)
     void* effectName; // Offset: UNKNOWN (object)
@@ -94875,7 +94927,7 @@ struct __c__DisplayClass207_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass208_0 : public Il2CppObject {
+struct __c__DisplayClass236_0 : public Il2CppObject {
     void* go; // Offset: UNKNOWN (object)
     void* panelIndex; // Offset: UNKNOWN (object)
 };
@@ -94883,14 +94935,14 @@ struct __c__DisplayClass208_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass209_0 : public Il2CppObject {
+struct __c__DisplayClass237_0 : public Il2CppObject {
     void* panelIndex; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass209_1 : public Il2CppObject {
+struct __c__DisplayClass237_1 : public Il2CppObject {
     void* time; // Offset: UNKNOWN (object)
     void* CS___8__locals1; // Offset: UNKNOWN (object)
 };
@@ -94898,21 +94950,21 @@ struct __c__DisplayClass209_1 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass210_0 : public Il2CppObject {
+struct __c__DisplayClass238_0 : public Il2CppObject {
     void* panelIndex; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass246_0 : public Il2CppObject {
+struct __c__DisplayClass274_0 : public Il2CppObject {
     void* callback; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
 
 #pragma pack(push, 1)
-struct _CoWWW_d__247 : public Il2CppObject {
+struct _CoWWW_d__275 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
     void* url; // Offset: UNKNOWN (object)
@@ -94923,14 +94975,14 @@ struct _CoWWW_d__247 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass248_0 : public Il2CppObject {
+struct __c__DisplayClass276_0 : public Il2CppObject {
     void* callback; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
 
 #pragma pack(push, 1)
-struct _CoWWWPost_d__249 : public Il2CppObject {
+struct _CoWWWPost_d__277 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
     void* url; // Offset: UNKNOWN (object)
@@ -94942,7 +94994,7 @@ struct _CoWWWPost_d__249 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass250_0 : public Il2CppObject {
+struct __c__DisplayClass278_0 : public Il2CppObject {
     void* completedCallback; // Offset: UNKNOWN (object)
     void* progressCallback; // Offset: UNKNOWN (object)
 };
@@ -94950,7 +95002,7 @@ struct __c__DisplayClass250_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass251_0 : public Il2CppObject {
+struct __c__DisplayClass279_0 : public Il2CppObject {
     void* completedCallback; // Offset: UNKNOWN (object)
     void* progressCallback; // Offset: UNKNOWN (object)
 };
@@ -94958,7 +95010,7 @@ struct __c__DisplayClass251_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass253_0 : public Il2CppObject {
+struct __c__DisplayClass281_0 : public Il2CppObject {
     void* progressCallback; // Offset: UNKNOWN (object)
     void* __9__1; // Offset: UNKNOWN (object)
 };
@@ -94966,7 +95018,7 @@ struct __c__DisplayClass253_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass253_1 : public Il2CppObject {
+struct __c__DisplayClass281_1 : public Il2CppObject {
     void* downloadCompleted; // Offset: UNKNOWN (object)
     void* downloadSuccess; // Offset: UNKNOWN (object)
     void* downloadTryNext; // Offset: UNKNOWN (object)
@@ -94977,7 +95029,7 @@ struct __c__DisplayClass253_1 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct _HttpDownloadTetEnum_d__253 : public Il2CppObject {
+struct _HttpDownloadTetEnum_d__281 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
     void* progressCallback; // Offset: UNKNOWN (object)
@@ -94998,14 +95050,14 @@ struct _HttpDownloadTetEnum_d__253 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass258_0 : public Il2CppObject {
+struct __c__DisplayClass286_0 : public Il2CppObject {
     void* result; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass258_1 : public Il2CppObject {
+struct __c__DisplayClass286_1 : public Il2CppObject {
     void* target; // Offset: UNKNOWN (object)
     void* CS___8__locals1; // Offset: UNKNOWN (object)
 };
@@ -95013,7 +95065,7 @@ struct __c__DisplayClass258_1 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass259_0 : public Il2CppObject {
+struct __c__DisplayClass287_0 : public Il2CppObject {
     void* completedCallback; // Offset: UNKNOWN (object)
     void* progressCallback; // Offset: UNKNOWN (object)
 };
@@ -95021,14 +95073,14 @@ struct __c__DisplayClass259_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass260_0 : public Il2CppObject {
+struct __c__DisplayClass288_0 : public Il2CppObject {
     void* callback; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass261_0 : public Il2CppObject {
+struct __c__DisplayClass289_0 : public Il2CppObject {
     void* thumbnailURL; // Offset: UNKNOWN (object)
     void* error; // Offset: UNKNOWN (object)
 };
@@ -95036,7 +95088,7 @@ struct __c__DisplayClass261_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct _CoFacebookThumbnailCallback_d__261 : public Il2CppObject {
+struct _CoFacebookThumbnailCallback_d__289 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
     void* url; // Offset: UNKNOWN (object)
@@ -95047,14 +95099,14 @@ struct _CoFacebookThumbnailCallback_d__261 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass262_0 : public Il2CppObject {
+struct __c__DisplayClass290_0 : public Il2CppObject {
     void* callback; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass265_0 : public Il2CppObject {
+struct __c__DisplayClass293_0 : public Il2CppObject {
     void* confirmCallback; // Offset: UNKNOWN (object)
     void* cancelCallback; // Offset: UNKNOWN (object)
 };
@@ -95062,7 +95114,7 @@ struct __c__DisplayClass265_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass266_0 : public Il2CppObject {
+struct __c__DisplayClass294_0 : public Il2CppObject {
     void* confirmCallback; // Offset: UNKNOWN (object)
     void* cancelCallback; // Offset: UNKNOWN (object)
 };
@@ -95070,7 +95122,7 @@ struct __c__DisplayClass266_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass267_0 : public Il2CppObject {
+struct __c__DisplayClass295_0 : public Il2CppObject {
     void* confirmBack; // Offset: UNKNOWN (object)
     void* cancelBack; // Offset: UNKNOWN (object)
 };
@@ -95078,7 +95130,7 @@ struct __c__DisplayClass267_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass268_0 : public Il2CppObject {
+struct __c__DisplayClass296_0 : public Il2CppObject {
     void* confirmCallback; // Offset: UNKNOWN (object)
     void* cancelCallback; // Offset: UNKNOWN (object)
     void* checkboxCallback; // Offset: UNKNOWN (object)
@@ -95087,7 +95139,7 @@ struct __c__DisplayClass268_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass269_0 : public Il2CppObject {
+struct __c__DisplayClass297_0 : public Il2CppObject {
     void* confirmCallback; // Offset: UNKNOWN (object)
     void* cancelCallback; // Offset: UNKNOWN (object)
 };
@@ -95095,14 +95147,14 @@ struct __c__DisplayClass269_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass273_0 : public Il2CppObject {
+struct __c__DisplayClass301_0 : public Il2CppObject {
     void* callback; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass274_0 : public Il2CppObject {
+struct __c__DisplayClass302_0 : public Il2CppObject {
     void* requestHandler; // Offset: UNKNOWN (object)
     void* rationaleHandler; // Offset: UNKNOWN (object)
 };
@@ -95110,42 +95162,42 @@ struct __c__DisplayClass274_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass276_0 : public Il2CppObject {
+struct __c__DisplayClass304_0 : public Il2CppObject {
     void* jwdcallback; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass277_0 : public Il2CppObject {
+struct __c__DisplayClass305_0 : public Il2CppObject {
     void* jwdcallback; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass278_0 : public Il2CppObject {
+struct __c__DisplayClass306_0 : public Il2CppObject {
     void* callback; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass379_0 : public Il2CppObject {
+struct __c__DisplayClass407_0 : public Il2CppObject {
     void* callback; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass382_0 : public Il2CppObject {
+struct __c__DisplayClass410_0 : public Il2CppObject {
     void* func; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass430_0 : public Il2CppObject {
+struct __c__DisplayClass458_0 : public Il2CppObject {
     void* successCallback; // Offset: UNKNOWN (object)
     void* sound; // Offset: UNKNOWN (object)
 };
@@ -95153,112 +95205,112 @@ struct __c__DisplayClass430_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass457_0 : public Il2CppObject {
+struct __c__DisplayClass485_0 : public Il2CppObject {
     void* luaFuncs; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass458_0 : public Il2CppObject {
+struct __c__DisplayClass486_0 : public Il2CppObject {
     void* luaFuncs; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass459_0 : public Il2CppObject {
+struct __c__DisplayClass487_0 : public Il2CppObject {
     void* luaFuncs; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass460_0 : public Il2CppObject {
+struct __c__DisplayClass488_0 : public Il2CppObject {
     void* luaFuncs; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass461_0 : public Il2CppObject {
+struct __c__DisplayClass489_0 : public Il2CppObject {
     void* func; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass462_0 : public Il2CppObject {
+struct __c__DisplayClass490_0 : public Il2CppObject {
     void* callback; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass463_0 : public Il2CppObject {
+struct __c__DisplayClass491_0 : public Il2CppObject {
     void* callback; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass466_0 : public Il2CppObject {
+struct __c__DisplayClass494_0 : public Il2CppObject {
     void* luaFuncs; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass467_0 : public Il2CppObject {
+struct __c__DisplayClass495_0 : public Il2CppObject {
     void* luaFuncs; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass468_0 : public Il2CppObject {
+struct __c__DisplayClass496_0 : public Il2CppObject {
     void* luaFuncs; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass469_0 : public Il2CppObject {
+struct __c__DisplayClass497_0 : public Il2CppObject {
     void* luaFuncs; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass470_0 : public Il2CppObject {
+struct __c__DisplayClass498_0 : public Il2CppObject {
     void* luaFuncs; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass471_0 : public Il2CppObject {
+struct __c__DisplayClass499_0 : public Il2CppObject {
     void* luaFuncs; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass472_0 : public Il2CppObject {
+struct __c__DisplayClass500_0 : public Il2CppObject {
     void* luaFuncs; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass473_0 : public Il2CppObject {
+struct __c__DisplayClass501_0 : public Il2CppObject {
     void* luaFuncs; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass474_0 : public Il2CppObject {
+struct __c__DisplayClass502_0 : public Il2CppObject {
     void* luaFuncs; // Offset: UNKNOWN (object)
     void* autoDispose; // Offset: UNKNOWN (object)
 };
@@ -95266,42 +95318,42 @@ struct __c__DisplayClass474_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass475_0 : public Il2CppObject {
+struct __c__DisplayClass503_0 : public Il2CppObject {
     void* luaFuncs; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass476_0 : public Il2CppObject {
+struct __c__DisplayClass504_0 : public Il2CppObject {
     void* luaFuncs; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass477_0 : public Il2CppObject {
+struct __c__DisplayClass505_0 : public Il2CppObject {
     void* luaFuncs; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass478_0 : public Il2CppObject {
+struct __c__DisplayClass506_0 : public Il2CppObject {
     void* luaFuncs; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass479_0 : public Il2CppObject {
+struct __c__DisplayClass507_0 : public Il2CppObject {
     void* luaFuncs; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass482_0 : public Il2CppObject {
+struct __c__DisplayClass510_0 : public Il2CppObject {
     void* luafuc; // Offset: UNKNOWN (object)
     void* selfObj; // Offset: UNKNOWN (object)
 };
@@ -95309,7 +95361,7 @@ struct __c__DisplayClass482_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass483_0 : public Il2CppObject {
+struct __c__DisplayClass511_0 : public Il2CppObject {
     void* luafuc; // Offset: UNKNOWN (object)
     void* selfObj; // Offset: UNKNOWN (object)
 };
@@ -95317,7 +95369,7 @@ struct __c__DisplayClass483_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass484_0 : public Il2CppObject {
+struct __c__DisplayClass512_0 : public Il2CppObject {
     void* luafuc; // Offset: UNKNOWN (object)
     void* selfObj; // Offset: UNKNOWN (object)
 };
@@ -95325,7 +95377,7 @@ struct __c__DisplayClass484_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass488_0 : public Il2CppObject {
+struct __c__DisplayClass516_0 : public Il2CppObject {
     void* luafuc; // Offset: UNKNOWN (object)
     void* selfObj; // Offset: UNKNOWN (object)
 };
@@ -95333,7 +95385,7 @@ struct __c__DisplayClass488_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass489_0 : public Il2CppObject {
+struct __c__DisplayClass517_0 : public Il2CppObject {
     void* isPressing; // Offset: UNKNOWN (object)
     void* longPressTriggered; // Offset: UNKNOWN (object)
     void* longPressCoroutine; // Offset: UNKNOWN (object)
@@ -95356,109 +95408,7 @@ struct __SetLongPressEventListener_g__LongPressCoroutine_1_d : public Il2CppObje
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass490_0 : public Il2CppObject {
-    void* luafuc; // Offset: UNKNOWN (object)
-    void* objectHandler; // Offset: UNKNOWN (object)
-};
-#pragma pack(pop)
-
-
-#pragma pack(push, 1)
-struct __c__DisplayClass491_0 : public Il2CppObject {
-    void* func; // Offset: UNKNOWN (object)
-};
-#pragma pack(pop)
-
-
-#pragma pack(push, 1)
-struct __c__DisplayClass492_0 : public Il2CppObject {
-    void* luafuc; // Offset: UNKNOWN (object)
-};
-#pragma pack(pop)
-
-
-#pragma pack(push, 1)
-struct __c__DisplayClass496_0 : public Il2CppObject {
-    void* luafuc; // Offset: UNKNOWN (object)
-    void* objectHandler; // Offset: UNKNOWN (object)
-};
-#pragma pack(pop)
-
-
-#pragma pack(push, 1)
-struct __c__DisplayClass502_0 : public Il2CppObject {
-    void* func; // Offset: UNKNOWN (object)
-};
-#pragma pack(pop)
-
-
-#pragma pack(push, 1)
-struct __c__DisplayClass504_0 : public Il2CppObject {
-    void* luafuc; // Offset: UNKNOWN (object)
-    void* objectHandler; // Offset: UNKNOWN (object)
-    void* go; // Offset: UNKNOWN (object)
-};
-#pragma pack(pop)
-
-
-#pragma pack(push, 1)
-struct __c__DisplayClass506_0 : public Il2CppObject {
-    void* func; // Offset: UNKNOWN (object)
-    void* go; // Offset: UNKNOWN (object)
-};
-#pragma pack(pop)
-
-
-#pragma pack(push, 1)
-struct __c__DisplayClass509_0 : public Il2CppObject {
-    void* luafuc; // Offset: UNKNOWN (object)
-    void* objectHandler; // Offset: UNKNOWN (object)
-};
-#pragma pack(pop)
-
-
-#pragma pack(push, 1)
-struct __c__DisplayClass510_0 : public Il2CppObject {
-    void* luafuc; // Offset: UNKNOWN (object)
-    void* objectHandler; // Offset: UNKNOWN (object)
-};
-#pragma pack(pop)
-
-
-#pragma pack(push, 1)
-struct __c__DisplayClass511_0 : public Il2CppObject {
-    void* luafuc; // Offset: UNKNOWN (object)
-    void* objectHandler; // Offset: UNKNOWN (object)
-};
-#pragma pack(pop)
-
-
-#pragma pack(push, 1)
-struct __c__DisplayClass512_0 : public Il2CppObject {
-    void* luafuc; // Offset: UNKNOWN (object)
-    void* objectHandler; // Offset: UNKNOWN (object)
-};
-#pragma pack(pop)
-
-
-#pragma pack(push, 1)
-struct __c__DisplayClass513_0 : public Il2CppObject {
-    void* luafuc; // Offset: UNKNOWN (object)
-    void* objectHandler; // Offset: UNKNOWN (object)
-};
-#pragma pack(pop)
-
-
-#pragma pack(push, 1)
-struct __c__DisplayClass515_0 : public Il2CppObject {
-    void* luafuc; // Offset: UNKNOWN (object)
-    void* objectHandler; // Offset: UNKNOWN (object)
-};
-#pragma pack(pop)
-
-
-#pragma pack(push, 1)
-struct __c__DisplayClass517_0 : public Il2CppObject {
+struct __c__DisplayClass518_0 : public Il2CppObject {
     void* luafuc; // Offset: UNKNOWN (object)
     void* objectHandler; // Offset: UNKNOWN (object)
 };
@@ -95467,6 +95417,20 @@ struct __c__DisplayClass517_0 : public Il2CppObject {
 
 #pragma pack(push, 1)
 struct __c__DisplayClass519_0 : public Il2CppObject {
+    void* func; // Offset: UNKNOWN (object)
+};
+#pragma pack(pop)
+
+
+#pragma pack(push, 1)
+struct __c__DisplayClass520_0 : public Il2CppObject {
+    void* luafuc; // Offset: UNKNOWN (object)
+};
+#pragma pack(pop)
+
+
+#pragma pack(push, 1)
+struct __c__DisplayClass524_0 : public Il2CppObject {
     void* luafuc; // Offset: UNKNOWN (object)
     void* objectHandler; // Offset: UNKNOWN (object)
 };
@@ -95474,7 +95438,31 @@ struct __c__DisplayClass519_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass521_0 : public Il2CppObject {
+struct __c__DisplayClass530_0 : public Il2CppObject {
+    void* func; // Offset: UNKNOWN (object)
+};
+#pragma pack(pop)
+
+
+#pragma pack(push, 1)
+struct __c__DisplayClass532_0 : public Il2CppObject {
+    void* luafuc; // Offset: UNKNOWN (object)
+    void* objectHandler; // Offset: UNKNOWN (object)
+    void* go; // Offset: UNKNOWN (object)
+};
+#pragma pack(pop)
+
+
+#pragma pack(push, 1)
+struct __c__DisplayClass534_0 : public Il2CppObject {
+    void* func; // Offset: UNKNOWN (object)
+    void* go; // Offset: UNKNOWN (object)
+};
+#pragma pack(pop)
+
+
+#pragma pack(push, 1)
+struct __c__DisplayClass537_0 : public Il2CppObject {
     void* luafuc; // Offset: UNKNOWN (object)
     void* objectHandler; // Offset: UNKNOWN (object)
 };
@@ -95482,7 +95470,7 @@ struct __c__DisplayClass521_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass523_0 : public Il2CppObject {
+struct __c__DisplayClass538_0 : public Il2CppObject {
     void* luafuc; // Offset: UNKNOWN (object)
     void* objectHandler; // Offset: UNKNOWN (object)
 };
@@ -95490,47 +95478,111 @@ struct __c__DisplayClass523_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass526_0 : public Il2CppObject {
-    void* luaObject; // Offset: UNKNOWN (object)
-    void* luaFunc; // Offset: UNKNOWN (object)
-    void* uiProgressBar; // Offset: UNKNOWN (object)
+struct __c__DisplayClass539_0 : public Il2CppObject {
+    void* luafuc; // Offset: UNKNOWN (object)
+    void* objectHandler; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass527_0 : public Il2CppObject {
-    void* callback; // Offset: UNKNOWN (object)
-    void* uiProgressBar; // Offset: UNKNOWN (object)
+struct __c__DisplayClass540_0 : public Il2CppObject {
+    void* luafuc; // Offset: UNKNOWN (object)
+    void* objectHandler; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass531_0 : public Il2CppObject {
-    void* callback; // Offset: UNKNOWN (object)
+struct __c__DisplayClass541_0 : public Il2CppObject {
+    void* luafuc; // Offset: UNKNOWN (object)
+    void* objectHandler; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass533_0 : public Il2CppObject {
-    void* luaObject; // Offset: UNKNOWN (object)
-    void* luaFunc; // Offset: UNKNOWN (object)
-};
-#pragma pack(pop)
-
-
-#pragma pack(push, 1)
-struct __c__DisplayClass535_0 : public Il2CppObject {
-    void* luaObject; // Offset: UNKNOWN (object)
-    void* luaFunc; // Offset: UNKNOWN (object)
+struct __c__DisplayClass543_0 : public Il2CppObject {
+    void* luafuc; // Offset: UNKNOWN (object)
+    void* objectHandler; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
 
 #pragma pack(push, 1)
 struct __c__DisplayClass545_0 : public Il2CppObject {
+    void* luafuc; // Offset: UNKNOWN (object)
+    void* objectHandler; // Offset: UNKNOWN (object)
+};
+#pragma pack(pop)
+
+
+#pragma pack(push, 1)
+struct __c__DisplayClass547_0 : public Il2CppObject {
+    void* luafuc; // Offset: UNKNOWN (object)
+    void* objectHandler; // Offset: UNKNOWN (object)
+};
+#pragma pack(pop)
+
+
+#pragma pack(push, 1)
+struct __c__DisplayClass549_0 : public Il2CppObject {
+    void* luafuc; // Offset: UNKNOWN (object)
+    void* objectHandler; // Offset: UNKNOWN (object)
+};
+#pragma pack(pop)
+
+
+#pragma pack(push, 1)
+struct __c__DisplayClass551_0 : public Il2CppObject {
+    void* luafuc; // Offset: UNKNOWN (object)
+    void* objectHandler; // Offset: UNKNOWN (object)
+};
+#pragma pack(pop)
+
+
+#pragma pack(push, 1)
+struct __c__DisplayClass554_0 : public Il2CppObject {
+    void* luaObject; // Offset: UNKNOWN (object)
+    void* luaFunc; // Offset: UNKNOWN (object)
+    void* uiProgressBar; // Offset: UNKNOWN (object)
+};
+#pragma pack(pop)
+
+
+#pragma pack(push, 1)
+struct __c__DisplayClass555_0 : public Il2CppObject {
+    void* callback; // Offset: UNKNOWN (object)
+    void* uiProgressBar; // Offset: UNKNOWN (object)
+};
+#pragma pack(pop)
+
+
+#pragma pack(push, 1)
+struct __c__DisplayClass559_0 : public Il2CppObject {
+    void* callback; // Offset: UNKNOWN (object)
+};
+#pragma pack(pop)
+
+
+#pragma pack(push, 1)
+struct __c__DisplayClass561_0 : public Il2CppObject {
+    void* luaObject; // Offset: UNKNOWN (object)
+    void* luaFunc; // Offset: UNKNOWN (object)
+};
+#pragma pack(pop)
+
+
+#pragma pack(push, 1)
+struct __c__DisplayClass563_0 : public Il2CppObject {
+    void* luaObject; // Offset: UNKNOWN (object)
+    void* luaFunc; // Offset: UNKNOWN (object)
+};
+#pragma pack(pop)
+
+
+#pragma pack(push, 1)
+struct __c__DisplayClass573_0 : public Il2CppObject {
     void* luafunc; // Offset: UNKNOWN (object)
     void* uiCenterOnChild; // Offset: UNKNOWN (object)
     void* objectHandler; // Offset: UNKNOWN (object)
@@ -95539,15 +95591,7 @@ struct __c__DisplayClass545_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass547_0 : public Il2CppObject {
-    void* luafunc; // Offset: UNKNOWN (object)
-    void* objectHandler; // Offset: UNKNOWN (object)
-};
-#pragma pack(pop)
-
-
-#pragma pack(push, 1)
-struct __c__DisplayClass549_0 : public Il2CppObject {
+struct __c__DisplayClass575_0 : public Il2CppObject {
     void* luafunc; // Offset: UNKNOWN (object)
     void* objectHandler; // Offset: UNKNOWN (object)
 };
@@ -95556,6 +95600,14 @@ struct __c__DisplayClass549_0 : public Il2CppObject {
 
 #pragma pack(push, 1)
 struct __c__DisplayClass577_0 : public Il2CppObject {
+    void* luafunc; // Offset: UNKNOWN (object)
+    void* objectHandler; // Offset: UNKNOWN (object)
+};
+#pragma pack(pop)
+
+
+#pragma pack(push, 1)
+struct __c__DisplayClass605_0 : public Il2CppObject {
     void* luaFunc; // Offset: UNKNOWN (object)
     void* luaObject; // Offset: UNKNOWN (object)
 };
@@ -95563,7 +95615,7 @@ struct __c__DisplayClass577_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass582_0 : public Il2CppObject {
+struct __c__DisplayClass610_0 : public Il2CppObject {
     void* luaFunc; // Offset: UNKNOWN (object)
     void* luaObject; // Offset: UNKNOWN (object)
 };
@@ -95571,7 +95623,7 @@ struct __c__DisplayClass582_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass583_0 : public Il2CppObject {
+struct __c__DisplayClass611_0 : public Il2CppObject {
     void* luaFunc; // Offset: UNKNOWN (object)
     void* luaObject; // Offset: UNKNOWN (object)
 };
@@ -95579,7 +95631,7 @@ struct __c__DisplayClass583_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass584_0 : public Il2CppObject {
+struct __c__DisplayClass612_0 : public Il2CppObject {
     void* luaFunc; // Offset: UNKNOWN (object)
     void* luaObject; // Offset: UNKNOWN (object)
 };
@@ -95587,7 +95639,7 @@ struct __c__DisplayClass584_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass586_0 : public Il2CppObject {
+struct __c__DisplayClass614_0 : public Il2CppObject {
     void* luaFunc; // Offset: UNKNOWN (object)
     void* luaObject; // Offset: UNKNOWN (object)
 };
@@ -95595,7 +95647,7 @@ struct __c__DisplayClass586_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass587_0 : public Il2CppObject {
+struct __c__DisplayClass615_0 : public Il2CppObject {
     void* luaFunc; // Offset: UNKNOWN (object)
     void* luaObject; // Offset: UNKNOWN (object)
 };
@@ -95603,7 +95655,7 @@ struct __c__DisplayClass587_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass588_0 : public Il2CppObject {
+struct __c__DisplayClass616_0 : public Il2CppObject {
     void* luaFunc; // Offset: UNKNOWN (object)
     void* luaObject; // Offset: UNKNOWN (object)
 };
@@ -95611,23 +95663,7 @@ struct __c__DisplayClass588_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass589_0 : public Il2CppObject {
-    void* luaFunc; // Offset: UNKNOWN (object)
-    void* luaObject; // Offset: UNKNOWN (object)
-};
-#pragma pack(pop)
-
-
-#pragma pack(push, 1)
-struct __c__DisplayClass590_0 : public Il2CppObject {
-    void* luaFunc; // Offset: UNKNOWN (object)
-    void* luaObject; // Offset: UNKNOWN (object)
-};
-#pragma pack(pop)
-
-
-#pragma pack(push, 1)
-struct __c__DisplayClass591_0 : public Il2CppObject {
+struct __c__DisplayClass617_0 : public Il2CppObject {
     void* luaFunc; // Offset: UNKNOWN (object)
     void* luaObject; // Offset: UNKNOWN (object)
 };
@@ -95636,7 +95672,8 @@ struct __c__DisplayClass591_0 : public Il2CppObject {
 
 #pragma pack(push, 1)
 struct __c__DisplayClass618_0 : public Il2CppObject {
-    void* callback; // Offset: UNKNOWN (object)
+    void* luaFunc; // Offset: UNKNOWN (object)
+    void* luaObject; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
@@ -95650,14 +95687,29 @@ struct __c__DisplayClass619_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass620_0 : public Il2CppObject {
+struct __c__DisplayClass646_0 : public Il2CppObject {
     void* callback; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass621_0 : public Il2CppObject {
+struct __c__DisplayClass647_0 : public Il2CppObject {
+    void* luaFunc; // Offset: UNKNOWN (object)
+    void* luaObject; // Offset: UNKNOWN (object)
+};
+#pragma pack(pop)
+
+
+#pragma pack(push, 1)
+struct __c__DisplayClass648_0 : public Il2CppObject {
+    void* callback; // Offset: UNKNOWN (object)
+};
+#pragma pack(pop)
+
+
+#pragma pack(push, 1)
+struct __c__DisplayClass649_0 : public Il2CppObject {
     void* luaFunc; // Offset: UNKNOWN (object)
     void* luaObject; // Offset: UNKNOWN (object)
     void* luaFunc2; // Offset: UNKNOWN (object)
@@ -95666,56 +95718,56 @@ struct __c__DisplayClass621_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass622_0 : public Il2CppObject {
+struct __c__DisplayClass650_0 : public Il2CppObject {
     void* callback; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass637_0 : public Il2CppObject {
+struct __c__DisplayClass665_0 : public Il2CppObject {
     void* callback; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass638_0 : public Il2CppObject {
+struct __c__DisplayClass666_0 : public Il2CppObject {
     void* callback; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass640_0 : public Il2CppObject {
+struct __c__DisplayClass668_0 : public Il2CppObject {
     void* callback; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass685_0 : public Il2CppObject {
+struct __c__DisplayClass713_0 : public Il2CppObject {
     void* successCallback; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass767_0 : public Il2CppObject {
+struct __c__DisplayClass795_0 : public Il2CppObject {
     void* tex; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass767_1 : public Il2CppObject {
+struct __c__DisplayClass795_1 : public Il2CppObject {
     void* mr; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass773_0 : public Il2CppObject {
+struct __c__DisplayClass801_0 : public Il2CppObject {
     void* func1; // Offset: UNKNOWN (object)
     void* func2; // Offset: UNKNOWN (object)
 };
@@ -95723,7 +95775,7 @@ struct __c__DisplayClass773_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct _CorCheckNewbieHeroResExist_d__792 : public Il2CppObject {
+struct _CorCheckNewbieHeroResExist_d__820 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
     void* _tableEnumerator_5__2; // Offset: UNKNOWN (object)
@@ -95732,7 +95784,7 @@ struct _CorCheckNewbieHeroResExist_d__792 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct _SetSliderTimeWithCallback_d__802 : public Il2CppObject {
+struct _SetSliderTimeWithCallback_d__830 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
     void* go; // Offset: UNKNOWN (object)
@@ -95753,7 +95805,7 @@ struct _SetSliderTimeWithCallback_d__802 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct _SetSliderTime_d__804 : public Il2CppObject {
+struct _SetSliderTime_d__832 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
     void* go; // Offset: UNKNOWN (object)
@@ -95772,7 +95824,7 @@ struct _SetSliderTime_d__804 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct _ChangeMatAsh_d__806 : public Il2CppObject {
+struct _ChangeMatAsh_d__834 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
     void* mr; // Offset: UNKNOWN (object)
@@ -95783,7 +95835,7 @@ struct _ChangeMatAsh_d__806 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct _ChangeMatAshForSecretShop_d__808 : public Il2CppObject {
+struct _ChangeMatAshForSecretShop_d__836 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
     void* inTime; // Offset: UNKNOWN (object)
@@ -95795,7 +95847,7 @@ struct _ChangeMatAshForSecretShop_d__808 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct _GetPing_d__816 : public Il2CppObject {
+struct _GetPing_d__844 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
     void* pingID; // Offset: UNKNOWN (object)
@@ -95807,7 +95859,7 @@ struct _GetPing_d__816 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct _GetCreatePing_d__823 : public Il2CppObject {
+struct _GetCreatePing_d__851 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
     void* groupList; // Offset: UNKNOWN (object)
@@ -95817,7 +95869,7 @@ struct _GetCreatePing_d__823 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct _GetNationRacePing_d__827 : public Il2CppObject {
+struct _GetNationRacePing_d__855 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
     void* groupList; // Offset: UNKNOWN (object)
@@ -95830,7 +95882,7 @@ struct _GetNationRacePing_d__827 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct _CheckCitizensLeaguePing_d__830 : public Il2CppObject {
+struct _CheckCitizensLeaguePing_d__858 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
     void* groupList; // Offset: UNKNOWN (object)
@@ -95843,7 +95895,7 @@ struct _CheckCitizensLeaguePing_d__830 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct _CheckLeaguePing_d__834 : public Il2CppObject {
+struct _CheckLeaguePing_d__862 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
     void* groupList; // Offset: UNKNOWN (object)
@@ -95858,7 +95910,7 @@ struct _CheckLeaguePing_d__834 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass849_0 : public Il2CppObject {
+struct __c__DisplayClass877_0 : public Il2CppObject {
     void* luaCallBack; // Offset: UNKNOWN (object)
     void* objectHandler; // Offset: UNKNOWN (object)
 };
@@ -95866,7 +95918,7 @@ struct __c__DisplayClass849_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct _Pudding_d__875 : public Il2CppObject {
+struct _Pudding_d__903 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
     void* rateList; // Offset: UNKNOWN (object)
@@ -95879,7 +95931,7 @@ struct _Pudding_d__875 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct _RoadProPudding_d__877 : public Il2CppObject {
+struct _RoadProPudding_d__905 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
     void* rateList; // Offset: UNKNOWN (object)
@@ -95890,21 +95942,21 @@ struct _RoadProPudding_d__877 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass890_0 : public Il2CppObject {
+struct __c__DisplayClass918_0 : public Il2CppObject {
     void* callback; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass892_0 : public Il2CppObject {
+struct __c__DisplayClass920_0 : public Il2CppObject {
     void* bSilence; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
 
 #pragma pack(push, 1)
-struct _UpdateUploadProcess_d__894 : public Il2CppObject {
+struct _UpdateUploadProcess_d__922 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
 };
@@ -95912,7 +95964,7 @@ struct _UpdateUploadProcess_d__894 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct _UpdateUploadStates_d__896 : public Il2CppObject {
+struct _UpdateUploadStates_d__924 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
 };
@@ -95920,7 +95972,7 @@ struct _UpdateUploadStates_d__896 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass934_0 : public Il2CppObject {
+struct __c__DisplayClass962_0 : public Il2CppObject {
     void* callback; // Offset: UNKNOWN (object)
     void* msgCallback; // Offset: UNKNOWN (object)
 };
@@ -95928,7 +95980,7 @@ struct __c__DisplayClass934_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass946_0 : public Il2CppObject {
+struct __c__DisplayClass974_0 : public Il2CppObject {
     void* func; // Offset: UNKNOWN (object)
     void* table; // Offset: UNKNOWN (object)
     void* callback; // Offset: UNKNOWN (object)
@@ -95937,28 +95989,28 @@ struct __c__DisplayClass946_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass946_1 : public Il2CppObject {
+struct __c__DisplayClass974_1 : public Il2CppObject {
     void* _onLoginCallback; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass949_0 : public Il2CppObject {
+struct __c__DisplayClass977_0 : public Il2CppObject {
     void* func; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass950_0 : public Il2CppObject {
+struct __c__DisplayClass978_0 : public Il2CppObject {
     void* callBack; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass953_0 : public Il2CppObject {
+struct __c__DisplayClass981_0 : public Il2CppObject {
     void* successFunc; // Offset: UNKNOWN (object)
     void* failBack; // Offset: UNKNOWN (object)
 };
@@ -95966,7 +96018,7 @@ struct __c__DisplayClass953_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass954_0 : public Il2CppObject {
+struct __c__DisplayClass982_0 : public Il2CppObject {
     void* successFunc; // Offset: UNKNOWN (object)
     void* failBack; // Offset: UNKNOWN (object)
 };
@@ -95974,42 +96026,42 @@ struct __c__DisplayClass954_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass956_0 : public Il2CppObject {
+struct __c__DisplayClass984_0 : public Il2CppObject {
     void* func; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass957_0 : public Il2CppObject {
+struct __c__DisplayClass985_0 : public Il2CppObject {
     void* func; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass958_0 : public Il2CppObject {
+struct __c__DisplayClass986_0 : public Il2CppObject {
     void* func; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass959_0 : public Il2CppObject {
+struct __c__DisplayClass987_0 : public Il2CppObject {
     void* func; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass960_0 : public Il2CppObject {
+struct __c__DisplayClass988_0 : public Il2CppObject {
     void* func; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
 
 #pragma pack(push, 1)
-struct _GetGameProxyPing_d__1070 : public Il2CppObject {
+struct _GetGameProxyPing_d__1098 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
     void* callback; // Offset: UNKNOWN (object)
@@ -96019,7 +96071,7 @@ struct _GetGameProxyPing_d__1070 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass1096_0 : public Il2CppObject {
+struct __c__DisplayClass1124_0 : public Il2CppObject {
     void* action; // Offset: UNKNOWN (object)
     void* handleSetSpeak; // Offset: UNKNOWN (object)
     void* handleMicrophone; // Offset: UNKNOWN (object)
@@ -96028,7 +96080,7 @@ struct __c__DisplayClass1096_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass1104_0 : public Il2CppObject {
+struct __c__DisplayClass1132_0 : public Il2CppObject {
     void* downloadAllFilesCallback; // Offset: UNKNOWN (object)
     void* loadAllBytesCallback; // Offset: UNKNOWN (object)
 };
@@ -96036,49 +96088,49 @@ struct __c__DisplayClass1104_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass1107_0 : public Il2CppObject {
+struct __c__DisplayClass1135_0 : public Il2CppObject {
     void* callback; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass1108_0 : public Il2CppObject {
+struct __c__DisplayClass1136_0 : public Il2CppObject {
     void* callback; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass1112_0 : public Il2CppObject {
+struct __c__DisplayClass1140_0 : public Il2CppObject {
     void* luaCallback; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass1113_0 : public Il2CppObject {
+struct __c__DisplayClass1141_0 : public Il2CppObject {
     void* luaCallback; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass1116_0 : public Il2CppObject {
+struct __c__DisplayClass1144_0 : public Il2CppObject {
     void* playFinish; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass1117_0 : public Il2CppObject {
+struct __c__DisplayClass1145_0 : public Il2CppObject {
     void* eventname; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
 
 #pragma pack(push, 1)
-struct _WaitForUISoundEnd_d__1122 : public Il2CppObject {
+struct _WaitForUISoundEnd_d__1150 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
 };
@@ -96086,7 +96138,7 @@ struct _WaitForUISoundEnd_d__1122 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass1125_0 : public Il2CppObject {
+struct __c__DisplayClass1153_0 : public Il2CppObject {
     void* eventname; // Offset: UNKNOWN (object)
     void* endMsg; // Offset: UNKNOWN (object)
 };
@@ -96094,21 +96146,21 @@ struct __c__DisplayClass1125_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass1126_0 : public Il2CppObject {
+struct __c__DisplayClass1154_0 : public Il2CppObject {
     void* eventname; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass1131_0 : public Il2CppObject {
+struct __c__DisplayClass1159_0 : public Il2CppObject {
     void* playFinish; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass1133_0 : public Il2CppObject {
+struct __c__DisplayClass1161_0 : public Il2CppObject {
     void* playFinish; // Offset: UNKNOWN (object)
     void* markfunc; // Offset: UNKNOWN (object)
 };
@@ -96116,7 +96168,7 @@ struct __c__DisplayClass1133_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct _CoReport_d__1144 : public Il2CppObject {
+struct _CoReport_d__1172 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
     void* reportnName; // Offset: UNKNOWN (object)
@@ -96127,7 +96179,7 @@ struct _CoReport_d__1144 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass1147_0 : public Il2CppObject {
+struct __c__DisplayClass1175_0 : public Il2CppObject {
     void* maskName; // Offset: UNKNOWN (object)
     void* panelIndex; // Offset: UNKNOWN (object)
     void* uiSprite; // Offset: UNKNOWN (object)
@@ -96136,7 +96188,7 @@ struct __c__DisplayClass1147_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass1147_1 : public Il2CppObject {
+struct __c__DisplayClass1175_1 : public Il2CppObject {
     void* fileName; // Offset: UNKNOWN (object)
     void* _OnSetTexture; // Offset: UNKNOWN (object)
     void* CS___8__locals1; // Offset: UNKNOWN (object)
@@ -96145,14 +96197,14 @@ struct __c__DisplayClass1147_1 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass1165_0 : public Il2CppObject {
+struct __c__DisplayClass1193_0 : public Il2CppObject {
     void* callback; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
 
 #pragma pack(push, 1)
-struct _CoSetTexture_d__1205 : public Il2CppObject {
+struct _CoSetTexture_d__1233 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
     void* url; // Offset: UNKNOWN (object)
@@ -96163,28 +96215,28 @@ struct _CoSetTexture_d__1205 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass1214_0 : public Il2CppObject {
+struct __c__DisplayClass1242_0 : public Il2CppObject {
     void* luaFunc; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass1215_0 : public Il2CppObject {
+struct __c__DisplayClass1243_0 : public Il2CppObject {
     void* luaFunc; // Offset: UNKNOWN (object)
-};
-#pragma pack(pop)
-
-
-#pragma pack(push, 1)
-struct __c__DisplayClass1222_0 : public Il2CppObject {
-    void* luaOnFinish; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
 
 #pragma pack(push, 1)
 struct __c__DisplayClass1250_0 : public Il2CppObject {
+    void* luaOnFinish; // Offset: UNKNOWN (object)
+};
+#pragma pack(pop)
+
+
+#pragma pack(push, 1)
+struct __c__DisplayClass1278_0 : public Il2CppObject {
     void* mirrorReflectionPlaneRootName; // Offset: UNKNOWN (object)
     void* heromodelInfo; // Offset: UNKNOWN (object)
     void* camChara; // Offset: UNKNOWN (object)
@@ -96195,7 +96247,7 @@ struct __c__DisplayClass1250_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass1251_0 : public Il2CppObject {
+struct __c__DisplayClass1279_0 : public Il2CppObject {
     void* heroShowCtrl; // Offset: UNKNOWN (object)
     void* _heromodelInfo; // Offset: UNKNOWN (object)
 };
@@ -96203,7 +96255,7 @@ struct __c__DisplayClass1251_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass1254_0 : public Il2CppObject {
+struct __c__DisplayClass1282_0 : public Il2CppObject {
     void* luafuc; // Offset: UNKNOWN (object)
     void* _heromodelInfo; // Offset: UNKNOWN (object)
     void* objectHandler; // Offset: UNKNOWN (object)
@@ -96212,7 +96264,7 @@ struct __c__DisplayClass1254_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct _DoShock_d__1267 : public Il2CppObject {
+struct _DoShock_d__1295 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
     void* interval; // Offset: UNKNOWN (object)
@@ -96223,7 +96275,7 @@ struct _DoShock_d__1267 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass1281_0 : public Il2CppObject {
+struct __c__DisplayClass1309_0 : public Il2CppObject {
     void* sprite; // Offset: UNKNOWN (object)
     void* fillAmountFrom; // Offset: UNKNOWN (object)
     void* fillAmountTo; // Offset: UNKNOWN (object)
@@ -96236,7 +96288,7 @@ struct __c__DisplayClass1281_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass1283_0 : public Il2CppObject {
+struct __c__DisplayClass1311_0 : public Il2CppObject {
     void* success; // Offset: UNKNOWN (object)
     void* fail; // Offset: UNKNOWN (object)
 };
@@ -96244,28 +96296,28 @@ struct __c__DisplayClass1283_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass1296_0 : public Il2CppObject {
+struct __c__DisplayClass1324_0 : public Il2CppObject {
     void* luafuc; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass1297_0 : public Il2CppObject {
+struct __c__DisplayClass1325_0 : public Il2CppObject {
     void* luafuc; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass1298_0 : public Il2CppObject {
+struct __c__DisplayClass1326_0 : public Il2CppObject {
     void* luafuc; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass1302_0 : public Il2CppObject {
+struct __c__DisplayClass1330_0 : public Il2CppObject {
     void* func; // Offset: UNKNOWN (object)
     void* progress_func; // Offset: UNKNOWN (object)
 };
@@ -96273,7 +96325,7 @@ struct __c__DisplayClass1302_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass1305_0 : public Il2CppObject {
+struct __c__DisplayClass1333_0 : public Il2CppObject {
     void* _uiRoot; // Offset: UNKNOWN (object)
     void* layer; // Offset: UNKNOWN (object)
     void* depth; // Offset: UNKNOWN (object)
@@ -96286,7 +96338,7 @@ struct __c__DisplayClass1305_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct _DownloadAlphaVideoTimeoutCoroutine_d__1308 : public Il2CppObject {
+struct _DownloadAlphaVideoTimeoutCoroutine_d__1336 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
     void* timeoutSec; // Offset: UNKNOWN (object)
@@ -96299,7 +96351,7 @@ struct _DownloadAlphaVideoTimeoutCoroutine_d__1308 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass1317_0 : public Il2CppObject {
+struct __c__DisplayClass1345_0 : public Il2CppObject {
     void* luafuc; // Offset: UNKNOWN (object)
     void* objectHandler; // Offset: UNKNOWN (object)
 };
@@ -96307,7 +96359,7 @@ struct __c__DisplayClass1317_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass1318_0 : public Il2CppObject {
+struct __c__DisplayClass1346_0 : public Il2CppObject {
     void* luafuc; // Offset: UNKNOWN (object)
     void* objectHandler; // Offset: UNKNOWN (object)
 };
@@ -96315,7 +96367,7 @@ struct __c__DisplayClass1318_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass1353_0 : public Il2CppObject {
+struct __c__DisplayClass1381_0 : public Il2CppObject {
     void* luaTable; // Offset: UNKNOWN (object)
     void* func; // Offset: UNKNOWN (object)
 };
@@ -96323,7 +96375,7 @@ struct __c__DisplayClass1353_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass1355_0 : public Il2CppObject {
+struct __c__DisplayClass1383_0 : public Il2CppObject {
     void* luaTable; // Offset: UNKNOWN (object)
     void* func; // Offset: UNKNOWN (object)
 };
@@ -96331,14 +96383,14 @@ struct __c__DisplayClass1355_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass1370_0 : public Il2CppObject {
+struct __c__DisplayClass1398_0 : public Il2CppObject {
     void* func; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass1371_0 : public Il2CppObject {
+struct __c__DisplayClass1399_0 : public Il2CppObject {
     void* parObj; // Offset: UNKNOWN (object)
     void* zzpEffectCallback; // Offset: UNKNOWN (object)
 };
@@ -96346,7 +96398,7 @@ struct __c__DisplayClass1371_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass1372_0 : public Il2CppObject {
+struct __c__DisplayClass1400_0 : public Il2CppObject {
     void* parObj; // Offset: UNKNOWN (object)
     void* zzpEffectCallback; // Offset: UNKNOWN (object)
 };
@@ -96354,7 +96406,7 @@ struct __c__DisplayClass1372_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass1374_0 : public Il2CppObject {
+struct __c__DisplayClass1402_0 : public Il2CppObject {
     void* frameId; // Offset: UNKNOWN (object)
     void* parent; // Offset: UNKNOWN (object)
     void* rendq; // Offset: UNKNOWN (object)
@@ -96371,7 +96423,7 @@ struct __c__DisplayClass1374_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass1375_0 : public Il2CppObject {
+struct __c__DisplayClass1403_0 : public Il2CppObject {
     void* callbacklua; // Offset: UNKNOWN (object)
     void* LoadAllEffectBacklua; // Offset: UNKNOWN (object)
 };
@@ -96379,7 +96431,7 @@ struct __c__DisplayClass1375_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass1376_0 : public Il2CppObject {
+struct __c__DisplayClass1404_0 : public Il2CppObject {
     void* callbacklua; // Offset: UNKNOWN (object)
     void* LoadAllEffectBacklua; // Offset: UNKNOWN (object)
 };
@@ -96387,7 +96439,7 @@ struct __c__DisplayClass1376_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass1377_0 : public Il2CppObject {
+struct __c__DisplayClass1405_0 : public Il2CppObject {
     void* successBack; // Offset: UNKNOWN (object)
     void* failback; // Offset: UNKNOWN (object)
 };
@@ -96395,35 +96447,35 @@ struct __c__DisplayClass1377_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass1390_0 : public Il2CppObject {
+struct __c__DisplayClass1418_0 : public Il2CppObject {
     void* handler; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass1404_0 : public Il2CppObject {
+struct __c__DisplayClass1432_0 : public Il2CppObject {
     void* luaDel; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass1419_0 : public Il2CppObject {
+struct __c__DisplayClass1447_0 : public Il2CppObject {
     void* luaFunc; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass1427_0 : public Il2CppObject {
+struct __c__DisplayClass1455_0 : public Il2CppObject {
     void* completeCallback; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass1429_0 : public Il2CppObject {
+struct __c__DisplayClass1457_0 : public Il2CppObject {
     void* skipCallback; // Offset: UNKNOWN (object)
     void* completeCallback; // Offset: UNKNOWN (object)
 };
@@ -96431,7 +96483,7 @@ struct __c__DisplayClass1429_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass1499_0 : public Il2CppObject {
+struct __c__DisplayClass1527_0 : public Il2CppObject {
     void* onDownloadFinish; // Offset: UNKNOWN (object)
     void* objectHandler; // Offset: UNKNOWN (object)
     void* skinId; // Offset: UNKNOWN (object)
@@ -96441,7 +96493,7 @@ struct __c__DisplayClass1499_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass1500_0 : public Il2CppObject {
+struct __c__DisplayClass1528_0 : public Il2CppObject {
     void* onDownloadFinish; // Offset: UNKNOWN (object)
     void* objectHandler; // Offset: UNKNOWN (object)
     void* skinId; // Offset: UNKNOWN (object)
@@ -96451,14 +96503,14 @@ struct __c__DisplayClass1500_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass1501_0 : public Il2CppObject {
+struct __c__DisplayClass1529_0 : public Il2CppObject {
     void* onDownloadFinish; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass1520_0 : public Il2CppObject {
+struct __c__DisplayClass1548_0 : public Il2CppObject {
     void* luafuc; // Offset: UNKNOWN (object)
     void* objectHandler; // Offset: UNKNOWN (object)
 };
@@ -96466,14 +96518,14 @@ struct __c__DisplayClass1520_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass1526_0 : public Il2CppObject {
+struct __c__DisplayClass1554_0 : public Il2CppObject {
     void* luaOnFinish; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
 
 #pragma pack(push, 1)
-struct _PlaySkinVoiceSelectDelay_d__1548 : public Il2CppObject {
+struct _PlaySkinVoiceSelectDelay_d__1576 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
     void* strAudio; // Offset: UNKNOWN (object)
@@ -96483,7 +96535,7 @@ struct _PlaySkinVoiceSelectDelay_d__1548 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass1564_0 : public Il2CppObject {
+struct __c__DisplayClass1592_0 : public Il2CppObject {
     void* callback; // Offset: UNKNOWN (object)
     void* tweenPosition; // Offset: UNKNOWN (object)
 };
@@ -96491,7 +96543,7 @@ struct __c__DisplayClass1564_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass1564_1 : public Il2CppObject {
+struct __c__DisplayClass1592_1 : public Il2CppObject {
     void* del; // Offset: UNKNOWN (object)
     void* CS___8__locals1; // Offset: UNKNOWN (object)
 };
@@ -96499,7 +96551,7 @@ struct __c__DisplayClass1564_1 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass1566_0 : public Il2CppObject {
+struct __c__DisplayClass1594_0 : public Il2CppObject {
     void* luafuc; // Offset: UNKNOWN (object)
     void* objectHandler; // Offset: UNKNOWN (object)
 };
@@ -96507,7 +96559,7 @@ struct __c__DisplayClass1566_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass1568_0 : public Il2CppObject {
+struct __c__DisplayClass1596_0 : public Il2CppObject {
     void* luafuc; // Offset: UNKNOWN (object)
     void* objectHandler; // Offset: UNKNOWN (object)
 };
@@ -96515,14 +96567,14 @@ struct __c__DisplayClass1568_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass1573_0 : public Il2CppObject {
+struct __c__DisplayClass1601_0 : public Il2CppObject {
     void* onUpdate; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass1581_0 : public Il2CppObject {
+struct __c__DisplayClass1609_0 : public Il2CppObject {
     void* action; // Offset: UNKNOWN (object)
     void* failback; // Offset: UNKNOWN (object)
     void* actionBnk; // Offset: UNKNOWN (object)
@@ -96531,14 +96583,14 @@ struct __c__DisplayClass1581_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass1603_0 : public Il2CppObject {
+struct __c__DisplayClass1631_0 : public Il2CppObject {
     void* luaFuncs; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass1612_0 : public Il2CppObject {
+struct __c__DisplayClass1640_0 : public Il2CppObject {
     void* callback; // Offset: UNKNOWN (object)
     void* objectHandler; // Offset: UNKNOWN (object)
 };
@@ -96546,42 +96598,42 @@ struct __c__DisplayClass1612_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass1613_0 : public Il2CppObject {
+struct __c__DisplayClass1641_0 : public Il2CppObject {
     void* luaFunc; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass1614_0 : public Il2CppObject {
+struct __c__DisplayClass1642_0 : public Il2CppObject {
     void* luaFunc; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass1615_0 : public Il2CppObject {
+struct __c__DisplayClass1643_0 : public Il2CppObject {
     void* luaFunc; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass1617_0 : public Il2CppObject {
+struct __c__DisplayClass1645_0 : public Il2CppObject {
     void* callback; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass1619_0 : public Il2CppObject {
+struct __c__DisplayClass1647_0 : public Il2CppObject {
     void* luaFuncs; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass1624_0 : public Il2CppObject {
+struct __c__DisplayClass1652_0 : public Il2CppObject {
     void* func; // Offset: UNKNOWN (object)
     void* obj; // Offset: UNKNOWN (object)
 };
@@ -96589,7 +96641,7 @@ struct __c__DisplayClass1624_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass1625_0 : public Il2CppObject {
+struct __c__DisplayClass1653_0 : public Il2CppObject {
     void* func; // Offset: UNKNOWN (object)
     void* obj; // Offset: UNKNOWN (object)
 };
@@ -96597,14 +96649,14 @@ struct __c__DisplayClass1625_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass1627_0 : public Il2CppObject {
+struct __c__DisplayClass1655_0 : public Il2CppObject {
     void* func; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass1644_0 : public Il2CppObject {
+struct __c__DisplayClass1672_0 : public Il2CppObject {
     void* url; // Offset: UNKNOWN (object)
     void* uiTexture; // Offset: UNKNOWN (object)
     void* loop; // Offset: UNKNOWN (object)
@@ -96617,7 +96669,7 @@ struct __c__DisplayClass1644_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass1644_1 : public Il2CppObject {
+struct __c__DisplayClass1672_1 : public Il2CppObject {
     void* isLocalPath; // Offset: UNKNOWN (object)
     void* rawW; // Offset: UNKNOWN (object)
     void* rawH; // Offset: UNKNOWN (object)
@@ -96631,7 +96683,7 @@ struct __c__DisplayClass1644_1 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass1646_0 : public Il2CppObject {
+struct __c__DisplayClass1674_0 : public Il2CppObject {
     void* url; // Offset: UNKNOWN (object)
     void* uiTexture; // Offset: UNKNOWN (object)
     void* loop; // Offset: UNKNOWN (object)
@@ -96643,7 +96695,7 @@ struct __c__DisplayClass1646_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass1646_1 : public Il2CppObject {
+struct __c__DisplayClass1674_1 : public Il2CppObject {
     void* isLocalPath; // Offset: UNKNOWN (object)
     void* finalWidth; // Offset: UNKNOWN (object)
     void* finalHeight; // Offset: UNKNOWN (object)
@@ -96655,7 +96707,7 @@ struct __c__DisplayClass1646_1 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass1650_0 : public Il2CppObject {
+struct __c__DisplayClass1678_0 : public Il2CppObject {
     void* func; // Offset: UNKNOWN (object)
     void* hideFullScreenButton; // Offset: UNKNOWN (object)
     void* closeTimeInterval; // Offset: UNKNOWN (object)
@@ -96676,21 +96728,21 @@ struct __PlayFloatingVideo_g__DoDelayCloseVideo_2_d : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass1686_0 : public Il2CppObject {
+struct __c__DisplayClass1714_0 : public Il2CppObject {
     void* luaFunc; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass1687_0 : public Il2CppObject {
+struct __c__DisplayClass1715_0 : public Il2CppObject {
     void* luaFunc; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass1695_0 : public Il2CppObject {
+struct __c__DisplayClass1723_0 : public Il2CppObject {
     void* luaOnFinish; // Offset: UNKNOWN (object)
     void* tween; // Offset: UNKNOWN (object)
 };
@@ -96698,7 +96750,7 @@ struct __c__DisplayClass1695_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass1713_0 : public Il2CppObject {
+struct __c__DisplayClass1741_0 : public Il2CppObject {
     void* luafuc; // Offset: UNKNOWN (object)
     void* objectHandler; // Offset: UNKNOWN (object)
     void* go; // Offset: UNKNOWN (object)
@@ -96707,7 +96759,7 @@ struct __c__DisplayClass1713_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass1726_0 : public Il2CppObject {
+struct __c__DisplayClass1754_0 : public Il2CppObject {
     void* successCallback; // Offset: UNKNOWN (object)
     void* failBack; // Offset: UNKNOWN (object)
 };
@@ -96715,7 +96767,7 @@ struct __c__DisplayClass1726_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct _RoomLinkPost_d__1765 : public Il2CppObject {
+struct _RoomLinkPost_d__1793 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
     void* url; // Offset: UNKNOWN (object)
@@ -96725,14 +96777,14 @@ struct _RoomLinkPost_d__1765 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass1776_0 : public Il2CppObject {
+struct __c__DisplayClass1804_0 : public Il2CppObject {
     void* func; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass1793_0 : public Il2CppObject {
+struct __c__DisplayClass1821_0 : public Il2CppObject {
     void* modelLoadedLuaFunc; // Offset: UNKNOWN (object)
     void* objectHandler; // Offset: UNKNOWN (object)
     void* timelinePlayEndLuaFunc; // Offset: UNKNOWN (object)
@@ -96741,21 +96793,21 @@ struct __c__DisplayClass1793_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass1817_0 : public Il2CppObject {
+struct __c__DisplayClass1845_0 : public Il2CppObject {
     void* func; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass1821_0 : public Il2CppObject {
+struct __c__DisplayClass1849_0 : public Il2CppObject {
     void* onGoTo; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
 
 #pragma pack(push, 1)
-struct _CoDelayCallLua_d__1861 : public Il2CppObject {
+struct _CoDelayCallLua_d__1889 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
     void* seconds; // Offset: UNKNOWN (object)
@@ -96765,7 +96817,7 @@ struct _CoDelayCallLua_d__1861 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct _CoDoTweenLua_d__1863 : public Il2CppObject {
+struct _CoDoTweenLua_d__1891 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
     void* startValue; // Offset: UNKNOWN (object)
@@ -96778,7 +96830,7 @@ struct _CoDoTweenLua_d__1863 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass1869_0 : public Il2CppObject {
+struct __c__DisplayClass1897_0 : public Il2CppObject {
     void* go; // Offset: UNKNOWN (object)
     void* baseRenderQueue; // Offset: UNKNOWN (object)
     void* diffMat; // Offset: UNKNOWN (object)
@@ -96788,28 +96840,28 @@ struct __c__DisplayClass1869_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass1879_0 : public Il2CppObject {
+struct __c__DisplayClass1907_0 : public Il2CppObject {
     void* luaFunction; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass1880_0 : public Il2CppObject {
+struct __c__DisplayClass1908_0 : public Il2CppObject {
     void* luaFunction; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass1903_0 : public Il2CppObject {
+struct __c__DisplayClass1931_0 : public Il2CppObject {
     void* luaFuncs; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass1939_0 : public Il2CppObject {
+struct __c__DisplayClass1967_0 : public Il2CppObject {
     void* sprite; // Offset: UNKNOWN (object)
     void* showCfg; // Offset: UNKNOWN (object)
 };
@@ -96817,14 +96869,14 @@ struct __c__DisplayClass1939_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass1974_0 : public Il2CppObject {
+struct __c__DisplayClass2002_0 : public Il2CppObject {
     void* luaFuncs; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass1977_0 : public Il2CppObject {
+struct __c__DisplayClass2005_0 : public Il2CppObject {
     void* luaFuncs; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
@@ -97765,6 +97817,7 @@ struct UIMessageName : public Il2CppObject {
     void* eGameEvent_Task_RefreshSilverBox; // Offset: UNKNOWN (object)
     void* eGameEvent_InspireItemChange; // Offset: UNKNOWN (object)
     void* eGameEvent_ChatClose; // Offset: UNKNOWN (object)
+    void* eGameEvent_LobbyChatChannelStateChanged; // Offset: UNKNOWN (object)
     void* eGameEvent_EmblemV4_ChangeEmblemInPopUp; // Offset: UNKNOWN (object)
     void* eBattlePlan_UsePlan; // Offset: UNKNOWN (object)
     void* eBattlePlanReplaceFinish; // Offset: UNKNOWN (object)
@@ -97834,6 +97887,8 @@ struct UIMessageName : public Il2CppObject {
     void* eGameEvent_AppealGetBattleDetail; // Offset: UNKNOWN (object)
     void* eGameEvent_On_Account_MPass_GetAuthSession_SC; // Offset: UNKNOWN (object)
     void* eGameEvent_CmdId_NamePlate_Info_SC; // Offset: UNKNOWN (object)
+    void* eGameEvent_CmdId_TeachingPush_Trigger_SC; // Offset: UNKNOWN (object)
+    void* eGameEvent_CmdId_Notify_TeachingPush_Recommend; // Offset: UNKNOWN (object)
     void* eGameEvent_ResCheckTotalSizeOk; // Offset: UNKNOWN (object)
     void* eGameEvent_RefreshFriendList; // Offset: UNKNOWN (object)
     void* eGameEvent_ShowRoomChat; // Offset: UNKNOWN (object)
@@ -97857,6 +97912,11 @@ struct UIMessageName : public Il2CppObject {
     void* eGameEvent_ReadySelect; // Offset: UNKNOWN (object)
     void* eGameEvent_BattleStartFailed; // Offset: UNKNOWN (object)
     void* eGameEvent_PlayMatchigAni; // Offset: UNKNOWN (object)
+    void* eGameEvent_OnIntroVideoClose; // Offset: UNKNOWN (object)
+    void* eGameEvent_OnIntroVideoOpen; // Offset: UNKNOWN (object)
+    void* eGameEvent_OnIntroVideoProgress; // Offset: UNKNOWN (object)
+    void* eGameEvent_OnIntroVideoHeroKDA; // Offset: UNKNOWN (object)
+    void* eGameEvent_OnIntroVideoEvent; // Offset: UNKNOWN (object)
     void* eGameEvent_VeryHighChangeResDotChange; // Offset: UNKNOWN (object)
     void* eGameEvent_BattleChooseSkin; // Offset: UNKNOWN (object)
     void* eGameEvent_NotifyUseChuoChuo; // Offset: UNKNOWN (object)
@@ -99049,6 +99109,11 @@ struct GuideInfo_Battle : public Il2CppObject {
     void* battleUIClickRecorder; // Offset: UNKNOWN (object)
     void* sfc; // Offset: UNKNOWN (object)
     void* serverMsgId; // Offset: UNKNOWN (object)
+    void* WAIT_VOICE_END_MAX_TIME; // Offset: UNKNOWN (object)
+    void* m_bWaitingVoiceEnd; // Offset: UNKNOWN (object)
+    void* m_bSkipVoiceWaitOnce; // Offset: UNKNOWN (object)
+    void* m_fWaitVoiceElapsed; // Offset: UNKNOWN (object)
+    void* m_PendingFinishCondition; // Offset: UNKNOWN (object)
     void* bEnd; // Offset: UNKNOWN (object)
     void* bReadyToNextStep; // Offset: UNKNOWN (object)
     void* frameObjectCache; // Offset: UNKNOWN (object)
@@ -101278,6 +101343,7 @@ struct RoadGuideCompNew : public Il2CppObject {
     void* bHideArrowByRank; // Offset: UNKNOWN (object)
     void* bEndGuideOnInBattle; // Offset: UNKNOWN (object)
     void* redirectDis; // Offset: UNKNOWN (object)
+    void* bDisabledByAICoach; // Offset: UNKNOWN (object)
     void* par; // Offset: UNKNOWN (object)
     void* zzpPar; // Offset: UNKNOWN (object)
     void* jiantouPar; // Offset: UNKNOWN (object)
@@ -101308,7 +101374,7 @@ struct RoadGuideCompNew : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct _YieldStart_d__74 : public Il2CppObject {
+struct _YieldStart_d__76 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
     void* __4__this; // Offset: UNKNOWN (object)
@@ -104228,6 +104294,8 @@ struct VoiceManager : public Il2CppObject {
     void* m_isJoiningChannel; // Offset: UNKNOWN (object)
     void* m_isLeavingChannel; // Offset: UNKNOWN (object)
     void* m_waitingJoinDoneLeaveChannel; // Offset: UNKNOWN (object)
+    void* m_JoiningChannelCallbacks; // Offset: UNKNOWN (object)
+    void* m_JoiningChannelLock; // Offset: UNKNOWN (object)
     void* bListenSelfTeamVoice; // Offset: UNKNOWN (object)
     void* bTalkToSelfTeamVoice; // Offset: UNKNOWN (object)
     void* m_bIsInLiveChannel; // Offset: UNKNOWN (object)
@@ -104264,6 +104332,7 @@ struct VoiceManager : public Il2CppObject {
     void* m_bPlayerCloseVoice; // Offset: UNKNOWN (object)
     void* wfs; // Offset: UNKNOWN (object)
     void* _voiceBannedList; // Offset: UNKNOWN (object)
+    void* _youngVoiceBannedList; // Offset: UNKNOWN (object)
     void* _bSinglePlayerShowOpenVoiceOrMicTips; // Offset: UNKNOWN (object)
     void* _bIsShowFastInviteMicTips; // Offset: UNKNOWN (object)
     void* _InitRtcEngineKey; // Offset: UNKNOWN (object)
@@ -104292,24 +104361,24 @@ struct IVoiceManagerBridge : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass67_0 : public Il2CppObject {
+struct __c__DisplayClass70_0 : public Il2CppObject {
     void* callback; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass68_0 : public Il2CppObject {
+struct __c__DisplayClass71_0 : public Il2CppObject {
     void* __4__this; // Offset: UNKNOWN (object)
+    void* joinRoomId; // Offset: UNKNOWN (object)
     void* roomType; // Offset: UNKNOWN (object)
-    void* callback; // Offset: UNKNOWN (object)
     void* tChannelName; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
 
 #pragma pack(push, 1)
-struct _CheckLeaveChannel_d__69 : public Il2CppObject {
+struct _CheckLeaveChannel_d__76 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
     void* __4__this; // Offset: UNKNOWN (object)
@@ -104318,23 +104387,22 @@ struct _CheckLeaveChannel_d__69 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass72_0 : public Il2CppObject {
+struct __c__DisplayClass80_0 : public Il2CppObject {
     void* callback; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass73_0 : public Il2CppObject {
-    void* callback; // Offset: UNKNOWN (object)
+struct __c__DisplayClass81_0 : public Il2CppObject {
     void* __4__this; // Offset: UNKNOWN (object)
-    void* _callback; // Offset: UNKNOWN (object)
+    void* callback; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
 
 #pragma pack(push, 1)
-struct _EditorTestJoinChannel_d__74 : public Il2CppObject {
+struct _EditorTestJoinChannel_d__82 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
     void* callback; // Offset: UNKNOWN (object)
@@ -104343,7 +104411,7 @@ struct _EditorTestJoinChannel_d__74 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct _EditorTestLeaveAllChannel_d__75 : public Il2CppObject {
+struct _EditorTestLeaveAllChannel_d__83 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
     void* callback; // Offset: UNKNOWN (object)
@@ -104352,37 +104420,37 @@ struct _EditorTestLeaveAllChannel_d__75 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass76_0 : public Il2CppObject {
+struct __c__DisplayClass84_0 : public Il2CppObject {
     void* callback; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass78_0 : public Il2CppObject {
+struct __c__DisplayClass86_0 : public Il2CppObject {
     void* callback; // Offset: UNKNOWN (object)
-};
-#pragma pack(pop)
-
-
-#pragma pack(push, 1)
-struct __c__DisplayClass82_0 : public Il2CppObject {
-    void* callback; // Offset: UNKNOWN (object)
-};
-#pragma pack(pop)
-
-
-#pragma pack(push, 1)
-struct _CheckVoiceBannedList_d__85 : public Il2CppObject {
-    void* __1__state; // Offset: UNKNOWN (object)
-    void* __2__current; // Offset: UNKNOWN (object)
-    void* __4__this; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
 
 #pragma pack(push, 1)
 struct __c__DisplayClass90_0 : public Il2CppObject {
+    void* callback; // Offset: UNKNOWN (object)
+};
+#pragma pack(pop)
+
+
+#pragma pack(push, 1)
+struct _CheckVoiceBannedList_d__94 : public Il2CppObject {
+    void* __1__state; // Offset: UNKNOWN (object)
+    void* __2__current; // Offset: UNKNOWN (object)
+    void* __4__this; // Offset: UNKNOWN (object)
+};
+#pragma pack(pop)
+
+
+#pragma pack(push, 1)
+struct __c__DisplayClass101_0 : public Il2CppObject {
     void* __4__this; // Offset: UNKNOWN (object)
     void* tSelfUId; // Offset: UNKNOWN (object)
     void* tSelfZoneId; // Offset: UNKNOWN (object)
@@ -104392,7 +104460,7 @@ struct __c__DisplayClass90_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass125_0 : public Il2CppObject {
+struct __c__DisplayClass136_0 : public Il2CppObject {
     void* key; // Offset: UNKNOWN (object)
     void* saveValue; // Offset: UNKNOWN (object)
 };
@@ -104400,7 +104468,7 @@ struct __c__DisplayClass125_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass131_0 : public Il2CppObject {
+struct __c__DisplayClass142_0 : public Il2CppObject {
     void* __4__this; // Offset: UNKNOWN (object)
     void* battleRtc; // Offset: UNKNOWN (object)
 };
@@ -104408,14 +104476,14 @@ struct __c__DisplayClass131_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass142_0 : public Il2CppObject {
+struct __c__DisplayClass155_0 : public Il2CppObject {
     void* callback; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass144_0 : public Il2CppObject {
+struct __c__DisplayClass157_0 : public Il2CppObject {
     void* callback; // Offset: UNKNOWN (object)
     void* bShowFailedTip; // Offset: UNKNOWN (object)
     void* __9__5; // Offset: UNKNOWN (object)
@@ -104425,7 +104493,7 @@ struct __c__DisplayClass144_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass144_1 : public Il2CppObject {
+struct __c__DisplayClass157_1 : public Il2CppObject {
     void* GetPermission; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
@@ -104434,14 +104502,14 @@ struct __c__DisplayClass144_1 : public Il2CppObject {
 #pragma pack(push, 1)
 struct __c : public Il2CppObject {
     void* __9; // Offset: UNKNOWN (object)
-    void* __9__144_3; // Offset: UNKNOWN (object)
-    void* __9__192_1; // Offset: UNKNOWN (object)
+    void* __9__157_3; // Offset: UNKNOWN (object)
+    void* __9__205_1; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
 
 #pragma pack(push, 1)
-struct _AutoHideTips_d__147 : public Il2CppObject {
+struct _AutoHideTips_d__160 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
     void* __4__this; // Offset: UNKNOWN (object)
@@ -104452,14 +104520,14 @@ struct _AutoHideTips_d__147 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass148_0 : public Il2CppObject {
+struct __c__DisplayClass161_0 : public Il2CppObject {
     void* callback; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass183_0 : public Il2CppObject {
+struct __c__DisplayClass196_0 : public Il2CppObject {
     void* callback; // Offset: UNKNOWN (object)
     void* __4__this; // Offset: UNKNOWN (object)
     void* userType; // Offset: UNKNOWN (object)
@@ -104469,7 +104537,7 @@ struct __c__DisplayClass183_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass183_1 : public Il2CppObject {
+struct __c__DisplayClass196_1 : public Il2CppObject {
     void* tChannelName; // Offset: UNKNOWN (object)
     void* tSelfUId; // Offset: UNKNOWN (object)
     void* tSelfZoneId; // Offset: UNKNOWN (object)
@@ -104479,7 +104547,7 @@ struct __c__DisplayClass183_1 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass184_0 : public Il2CppObject {
+struct __c__DisplayClass197_0 : public Il2CppObject {
     void* __4__this; // Offset: UNKNOWN (object)
     void* userType; // Offset: UNKNOWN (object)
     void* callback; // Offset: UNKNOWN (object)
@@ -104488,7 +104556,7 @@ struct __c__DisplayClass184_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass184_1 : public Il2CppObject {
+struct __c__DisplayClass197_1 : public Il2CppObject {
     void* tChannelName; // Offset: UNKNOWN (object)
     void* tSelfUId; // Offset: UNKNOWN (object)
     void* tSelfZoneId; // Offset: UNKNOWN (object)
@@ -104498,7 +104566,7 @@ struct __c__DisplayClass184_1 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass185_0 : public Il2CppObject {
+struct __c__DisplayClass198_0 : public Il2CppObject {
     void* __4__this; // Offset: UNKNOWN (object)
     void* userType; // Offset: UNKNOWN (object)
     void* tChannelName; // Offset: UNKNOWN (object)
@@ -104512,28 +104580,28 @@ struct __c__DisplayClass185_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass187_0 : public Il2CppObject {
+struct __c__DisplayClass200_0 : public Il2CppObject {
     void* callback; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass192_0 : public Il2CppObject {
+struct __c__DisplayClass205_0 : public Il2CppObject {
     void* callback; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass196_0 : public Il2CppObject {
+struct __c__DisplayClass209_0 : public Il2CppObject {
     void* callback; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass197_0 : public Il2CppObject {
+struct __c__DisplayClass210_0 : public Il2CppObject {
     void* __4__this; // Offset: UNKNOWN (object)
     void* callback; // Offset: UNKNOWN (object)
 };
@@ -104541,14 +104609,14 @@ struct __c__DisplayClass197_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass198_0 : public Il2CppObject {
+struct __c__DisplayClass211_0 : public Il2CppObject {
     void* callback; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass199_0 : public Il2CppObject {
+struct __c__DisplayClass212_0 : public Il2CppObject {
     void* __4__this; // Offset: UNKNOWN (object)
     void* callback; // Offset: UNKNOWN (object)
 };
@@ -109377,12 +109445,13 @@ struct UIBattleLoading : public Il2CppObject {
     void* _startIndex; // Offset: UNKNOWN (object)
     void* _lastUpdateMclTime; // Offset: UNKNOWN (object)
     void* m_MclTipsOffset; // Offset: UNKNOWN (object)
+    void* mCurrentUIIntroVideo; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
 
 #pragma pack(push, 1)
-struct _DelayStartLoading_d__45 : public Il2CppObject {
+struct _DelayStartLoading_d__46 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
     void* __4__this; // Offset: UNKNOWN (object)
@@ -109394,7 +109463,7 @@ struct _DelayStartLoading_d__45 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct _PreAnimDelayCloseIE_d__49 : public Il2CppObject {
+struct _PreAnimDelayCloseIE_d__50 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
     void* __4__this; // Offset: UNKNOWN (object)
@@ -109403,7 +109472,7 @@ struct _PreAnimDelayCloseIE_d__49 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct _AutoPlayAITipsSound_d__68 : public Il2CppObject {
+struct _AutoPlayAITipsSound_d__69 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
     void* __4__this; // Offset: UNKNOWN (object)
@@ -109412,7 +109481,7 @@ struct _AutoPlayAITipsSound_d__68 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct _TipsRollTextReset_d__75 : public Il2CppObject {
+struct _TipsRollTextReset_d__76 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
     void* __4__this; // Offset: UNKNOWN (object)
@@ -109421,7 +109490,7 @@ struct _TipsRollTextReset_d__75 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct _AddNameRollText_d__77 : public Il2CppObject {
+struct _AddNameRollText_d__78 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
     void* loadCardItem; // Offset: UNKNOWN (object)
@@ -109432,7 +109501,7 @@ struct _AddNameRollText_d__77 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass81_0 : public Il2CppObject {
+struct __c__DisplayClass82_0 : public Il2CppObject {
     void* __4__this; // Offset: UNKNOWN (object)
     void* playerdata; // Offset: UNKNOWN (object)
     void* loadCardItem; // Offset: UNKNOWN (object)
@@ -109441,7 +109510,7 @@ struct __c__DisplayClass81_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass81_1 : public Il2CppObject {
+struct __c__DisplayClass82_1 : public Il2CppObject {
     void* honorInfo; // Offset: UNKNOWN (object)
     void* CS___8__locals1; // Offset: UNKNOWN (object)
 };
@@ -109451,23 +109520,24 @@ struct __c__DisplayClass81_1 : public Il2CppObject {
 #pragma pack(push, 1)
 struct __c : public Il2CppObject {
     void* __9; // Offset: UNKNOWN (object)
-    void* __9__275_0; // Offset: UNKNOWN (object)
-    void* __9__281_1; // Offset: UNKNOWN (object)
-    void* __9__314_2; // Offset: UNKNOWN (object)
-    void* __9__324_3; // Offset: UNKNOWN (object)
+    void* __9__86_0; // Offset: UNKNOWN (object)
+    void* __9__276_0; // Offset: UNKNOWN (object)
+    void* __9__282_1; // Offset: UNKNOWN (object)
+    void* __9__315_2; // Offset: UNKNOWN (object)
+    void* __9__325_3; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass89_0 : public Il2CppObject {
+struct __c__DisplayClass90_0 : public Il2CppObject {
     void* loadCardItem; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass96_0 : public Il2CppObject {
+struct __c__DisplayClass97_0 : public Il2CppObject {
     void* __4__this; // Offset: UNKNOWN (object)
     void* playerdata; // Offset: UNKNOWN (object)
     void* loadCardItem; // Offset: UNKNOWN (object)
@@ -109478,7 +109548,7 @@ struct __c__DisplayClass96_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass97_0 : public Il2CppObject {
+struct __c__DisplayClass98_0 : public Il2CppObject {
     void* loadCardItem; // Offset: UNKNOWN (object)
     void* tipsObj; // Offset: UNKNOWN (object)
     void* __4__this; // Offset: UNKNOWN (object)
@@ -109489,7 +109559,7 @@ struct __c__DisplayClass97_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass97_1 : public Il2CppObject {
+struct __c__DisplayClass98_1 : public Il2CppObject {
     void* skinSortLikeSp; // Offset: UNKNOWN (object)
     void* dianzanBeforeEff; // Offset: UNKNOWN (object)
     void* CS___8__locals1; // Offset: UNKNOWN (object)
@@ -109498,7 +109568,7 @@ struct __c__DisplayClass97_1 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct _IEOptimizationChooseHeroOrRankHero1_d__208 : public Il2CppObject {
+struct _IEOptimizationChooseHeroOrRankHero1_d__209 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
     void* __4__this; // Offset: UNKNOWN (object)
@@ -109507,7 +109577,7 @@ struct _IEOptimizationChooseHeroOrRankHero1_d__208 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct _IEOptimizationChooseHeroOrRankHero2_d__211 : public Il2CppObject {
+struct _IEOptimizationChooseHeroOrRankHero2_d__212 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
     void* __4__this; // Offset: UNKNOWN (object)
@@ -109516,7 +109586,7 @@ struct _IEOptimizationChooseHeroOrRankHero2_d__211 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct _CheckTeamIcon_d__252 : public Il2CppObject {
+struct _CheckTeamIcon_d__253 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
     void* __4__this; // Offset: UNKNOWN (object)
@@ -109548,7 +109618,7 @@ struct _CheckTeamIcon_d__252 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct _CoPlayTween_d__257 : public Il2CppObject {
+struct _CoPlayTween_d__258 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
     void* __4__this; // Offset: UNKNOWN (object)
@@ -109558,7 +109628,7 @@ struct _CoPlayTween_d__257 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass273_0 : public Il2CppObject {
+struct __c__DisplayClass274_0 : public Il2CppObject {
     void* ac; // Offset: UNKNOWN (object)
     void* ani; // Offset: UNKNOWN (object)
 };
@@ -109566,7 +109636,7 @@ struct __c__DisplayClass273_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass281_0 : public Il2CppObject {
+struct __c__DisplayClass282_0 : public Il2CppObject {
     void* __4__this; // Offset: UNKNOWN (object)
     void* effname; // Offset: UNKNOWN (object)
     void* skinItemInfo; // Offset: UNKNOWN (object)
@@ -109575,7 +109645,7 @@ struct __c__DisplayClass281_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass300_0 : public Il2CppObject {
+struct __c__DisplayClass301_0 : public Il2CppObject {
     void* __4__this; // Offset: UNKNOWN (object)
     void* playerdata; // Offset: UNKNOWN (object)
     void* loadCardItem; // Offset: UNKNOWN (object)
@@ -109584,7 +109654,7 @@ struct __c__DisplayClass300_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass300_1 : public Il2CppObject {
+struct __c__DisplayClass301_1 : public Il2CppObject {
     void* showTip; // Offset: UNKNOWN (object)
     void* info; // Offset: UNKNOWN (object)
     void* CS___8__locals1; // Offset: UNKNOWN (object)
@@ -109593,7 +109663,7 @@ struct __c__DisplayClass300_1 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass300_2 : public Il2CppObject {
+struct __c__DisplayClass301_2 : public Il2CppObject {
     void* isCanUse; // Offset: UNKNOWN (object)
     void* itemUI2025; // Offset: UNKNOWN (object)
     void* CS___8__locals2; // Offset: UNKNOWN (object)
@@ -109602,7 +109672,7 @@ struct __c__DisplayClass300_2 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass300_3 : public Il2CppObject {
+struct __c__DisplayClass301_3 : public Il2CppObject {
     void* ranklevel; // Offset: UNKNOWN (object)
     void* CS___8__locals3; // Offset: UNKNOWN (object)
 };
@@ -109610,7 +109680,7 @@ struct __c__DisplayClass300_3 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass300_4 : public Il2CppObject {
+struct __c__DisplayClass301_4 : public Il2CppObject {
     void* idx; // Offset: UNKNOWN (object)
     void* titleTipLocation; // Offset: UNKNOWN (object)
     void* CS___8__locals4; // Offset: UNKNOWN (object)
@@ -109619,7 +109689,7 @@ struct __c__DisplayClass300_4 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass300_5 : public Il2CppObject {
+struct __c__DisplayClass301_5 : public Il2CppObject {
     void* item2025; // Offset: UNKNOWN (object)
     void* CS___8__locals5; // Offset: UNKNOWN (object)
 };
@@ -109627,7 +109697,7 @@ struct __c__DisplayClass300_5 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass314_0 : public Il2CppObject {
+struct __c__DisplayClass315_0 : public Il2CppObject {
     void* __4__this; // Offset: UNKNOWN (object)
     void* bNew2; // Offset: UNKNOWN (object)
 };
@@ -109635,7 +109705,7 @@ struct __c__DisplayClass314_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass314_1 : public Il2CppObject {
+struct __c__DisplayClass315_1 : public Il2CppObject {
     void* objSpine; // Offset: UNKNOWN (object)
     void* objEft; // Offset: UNKNOWN (object)
     void* CS___8__locals1; // Offset: UNKNOWN (object)
@@ -109644,7 +109714,7 @@ struct __c__DisplayClass314_1 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass324_0 : public Il2CppObject {
+struct __c__DisplayClass325_0 : public Il2CppObject {
     void* spriteEffectCD; // Offset: UNKNOWN (object)
     void* __4__this; // Offset: UNKNOWN (object)
     void* cfg; // Offset: UNKNOWN (object)
@@ -109655,7 +109725,7 @@ struct __c__DisplayClass324_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass324_1 : public Il2CppObject {
+struct __c__DisplayClass325_1 : public Il2CppObject {
     void* renderObj; // Offset: UNKNOWN (object)
     void* CS___8__locals1; // Offset: UNKNOWN (object)
 };
@@ -109663,7 +109733,7 @@ struct __c__DisplayClass324_1 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass324_2 : public Il2CppObject {
+struct __c__DisplayClass325_2 : public Il2CppObject {
     void* renderObj; // Offset: UNKNOWN (object)
     void* CS___8__locals2; // Offset: UNKNOWN (object)
 };
@@ -109671,7 +109741,7 @@ struct __c__DisplayClass324_2 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass333_0 : public Il2CppObject {
+struct __c__DisplayClass334_0 : public Il2CppObject {
     void* loadCardItem; // Offset: UNKNOWN (object)
     void* __4__this; // Offset: UNKNOWN (object)
     void* playerdata; // Offset: UNKNOWN (object)
@@ -109682,7 +109752,7 @@ struct __c__DisplayClass333_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass336_0 : public Il2CppObject {
+struct __c__DisplayClass337_0 : public Il2CppObject {
     void* loadCardItem; // Offset: UNKNOWN (object)
     void* __4__this; // Offset: UNKNOWN (object)
     void* playerdata; // Offset: UNKNOWN (object)
@@ -109691,7 +109761,7 @@ struct __c__DisplayClass336_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass345_0 : public Il2CppObject {
+struct __c__DisplayClass346_0 : public Il2CppObject {
     void* __4__this; // Offset: UNKNOWN (object)
     void* spineParent; // Offset: UNKNOWN (object)
     void* skinSpineCfg; // Offset: UNKNOWN (object)
@@ -109701,7 +109771,7 @@ struct __c__DisplayClass345_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass345_1 : public Il2CppObject {
+struct __c__DisplayClass346_1 : public Il2CppObject {
     void* objScale; // Offset: UNKNOWN (object)
     void* CS___8__locals1; // Offset: UNKNOWN (object)
 };
@@ -109709,7 +109779,7 @@ struct __c__DisplayClass345_1 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass349_0 : public Il2CppObject {
+struct __c__DisplayClass350_0 : public Il2CppObject {
     void* skillData; // Offset: UNKNOWN (object)
     void* loadCardItem; // Offset: UNKNOWN (object)
     void* bInitView; // Offset: UNKNOWN (object)
@@ -109721,7 +109791,7 @@ struct __c__DisplayClass349_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass356_0 : public Il2CppObject {
+struct __c__DisplayClass357_0 : public Il2CppObject {
     void* loaded; // Offset: UNKNOWN (object)
     void* __4__this; // Offset: UNKNOWN (object)
 };
@@ -109729,7 +109799,7 @@ struct __c__DisplayClass356_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct _CardDisOrderEffectLoop_d__356 : public Il2CppObject {
+struct _CardDisOrderEffectLoop_d__357 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
     void* __4__this; // Offset: UNKNOWN (object)
@@ -109747,7 +109817,7 @@ struct _CardDisOrderEffectLoop_d__356 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct _DayBreakLoopChangeBackgroud_d__358 : public Il2CppObject {
+struct _DayBreakLoopChangeBackgroud_d__359 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
     void* _keyList_5__2; // Offset: UNKNOWN (object)
@@ -109757,7 +109827,7 @@ struct _DayBreakLoopChangeBackgroud_d__358 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct _DelayHideEffect_d__362 : public Il2CppObject {
+struct _DelayHideEffect_d__363 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
     void* __4__this; // Offset: UNKNOWN (object)
@@ -109766,7 +109836,7 @@ struct _DelayHideEffect_d__362 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass414_0 : public Il2CppObject {
+struct __c__DisplayClass415_0 : public Il2CppObject {
     void* __4__this; // Offset: UNKNOWN (object)
     void* filename; // Offset: UNKNOWN (object)
 };
@@ -109774,11 +109844,20 @@ struct __c__DisplayClass414_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass436_0 : public Il2CppObject {
+struct __c__DisplayClass437_0 : public Il2CppObject {
     void* tw; // Offset: UNKNOWN (object)
     void* __4__this; // Offset: UNKNOWN (object)
     void* playerData; // Offset: UNKNOWN (object)
     void* idx; // Offset: UNKNOWN (object)
+};
+#pragma pack(pop)
+
+
+#pragma pack(push, 1)
+struct __c__DisplayClass449_0 : public Il2CppObject {
+    void* __4__this; // Offset: UNKNOWN (object)
+    void* itemUI; // Offset: UNKNOWN (object)
+    void* playerdata; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
@@ -111405,6 +111484,8 @@ struct GameReceiveMessage : public Il2CppObject {
     void* s_cachedModeVersionNew; // Offset: UNKNOWN (object)
     void* s_validGameModeIds; // Offset: UNKNOWN (object)
     void* Monotonic_Login_connect_end_time; // Offset: UNKNOWN (object)
+    void* s_ulPendingRequestId; // Offset: UNKNOWN (object)
+    void* s_lastMatchedRecommend; // Offset: UNKNOWN (object)
     void* m_bOptNotchangeLocal; // Offset: UNKNOWN (object)
     void* _reportbattleid; // Offset: UNKNOWN (object)
     void* m_iLastNotifyEnterBattleFrameCount; // Offset: UNKNOWN (object)
@@ -111514,7 +111595,7 @@ struct SBattleServerProxyItem : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass79_0 : public Il2CppObject {
+struct __c__DisplayClass89_0 : public Il2CppObject {
     void* __4__this; // Offset: UNKNOWN (object)
     void* ack; // Offset: UNKNOWN (object)
 };
@@ -111522,7 +111603,7 @@ struct __c__DisplayClass79_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass87_0 : public Il2CppObject {
+struct __c__DisplayClass97_0 : public Il2CppObject {
     void* __4__this; // Offset: UNKNOWN (object)
     void* notify; // Offset: UNKNOWN (object)
 };
@@ -111530,7 +111611,7 @@ struct __c__DisplayClass87_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct _bigReconnecting_d__100 : public Il2CppObject {
+struct _bigReconnecting_d__110 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
     void* __4__this; // Offset: UNKNOWN (object)
@@ -111539,7 +111620,7 @@ struct _bigReconnecting_d__100 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct _PingBattleConnectReport_d__106 : public Il2CppObject {
+struct _PingBattleConnectReport_d__116 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
     void* __4__this; // Offset: UNKNOWN (object)
@@ -111555,36 +111636,36 @@ struct _PingBattleConnectReport_d__106 : public Il2CppObject {
 #pragma pack(push, 1)
 struct __c : public Il2CppObject {
     void* __9; // Offset: UNKNOWN (object)
-    void* __9__245_0; // Offset: UNKNOWN (object)
-    void* __9__272_0; // Offset: UNKNOWN (object)
-    void* __9__272_2; // Offset: UNKNOWN (object)
-    void* __9__272_3; // Offset: UNKNOWN (object)
-    void* __9__272_4; // Offset: UNKNOWN (object)
-    void* __9__295_0; // Offset: UNKNOWN (object)
-    void* __9__295_1; // Offset: UNKNOWN (object)
-    void* __9__621_1; // Offset: UNKNOWN (object)
-    void* __9__621_2; // Offset: UNKNOWN (object)
-    void* __9__621_3; // Offset: UNKNOWN (object)
-    void* __9__621_0; // Offset: UNKNOWN (object)
-    void* __9__634_0; // Offset: UNKNOWN (object)
-    void* __9__634_1; // Offset: UNKNOWN (object)
-    void* __9__634_2; // Offset: UNKNOWN (object)
-    void* __9__698_0; // Offset: UNKNOWN (object)
-    void* __9__698_1; // Offset: UNKNOWN (object)
-    void* __9__709_0; // Offset: UNKNOWN (object)
+    void* __9__255_0; // Offset: UNKNOWN (object)
+    void* __9__282_0; // Offset: UNKNOWN (object)
+    void* __9__282_2; // Offset: UNKNOWN (object)
+    void* __9__282_3; // Offset: UNKNOWN (object)
+    void* __9__282_4; // Offset: UNKNOWN (object)
+    void* __9__305_0; // Offset: UNKNOWN (object)
+    void* __9__305_1; // Offset: UNKNOWN (object)
+    void* __9__631_1; // Offset: UNKNOWN (object)
+    void* __9__631_2; // Offset: UNKNOWN (object)
+    void* __9__631_3; // Offset: UNKNOWN (object)
+    void* __9__631_0; // Offset: UNKNOWN (object)
+    void* __9__644_0; // Offset: UNKNOWN (object)
+    void* __9__644_1; // Offset: UNKNOWN (object)
+    void* __9__644_2; // Offset: UNKNOWN (object)
+    void* __9__708_0; // Offset: UNKNOWN (object)
+    void* __9__708_1; // Offset: UNKNOWN (object)
+    void* __9__719_0; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass272_0 : public Il2CppObject {
+struct __c__DisplayClass282_0 : public Il2CppObject {
     void* downloadModuleTipConfirm; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
 
 #pragma pack(push, 1)
-struct _OnWaitForResLoadingDone_d__272 : public Il2CppObject {
+struct _OnWaitForResLoadingDone_d__282 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
     void* __8__1; // Offset: UNKNOWN (object)
@@ -111597,7 +111678,7 @@ struct _OnWaitForResLoadingDone_d__272 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct _AccountGetAccountSCChecking_d__275 : public Il2CppObject {
+struct _AccountGetAccountSCChecking_d__285 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
     void* __4__this; // Offset: UNKNOWN (object)
@@ -111606,14 +111687,14 @@ struct _AccountGetAccountSCChecking_d__275 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass283_0 : public Il2CppObject {
+struct __c__DisplayClass293_0 : public Il2CppObject {
     void* linkUrl; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass300_0 : public Il2CppObject {
+struct __c__DisplayClass310_0 : public Il2CppObject {
     void* strResPathName; // Offset: UNKNOWN (object)
     void* __4__this; // Offset: UNKNOWN (object)
 };
@@ -111621,7 +111702,7 @@ struct __c__DisplayClass300_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct _CoCheckInstall2019Apk_d__300 : public Il2CppObject {
+struct _CoCheckInstall2019Apk_d__310 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
     void* __4__this; // Offset: UNKNOWN (object)
@@ -111630,14 +111711,14 @@ struct _CoCheckInstall2019Apk_d__300 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass365_0 : public Il2CppObject {
+struct __c__DisplayClass375_0 : public Il2CppObject {
     void* data; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
 
 #pragma pack(push, 1)
-struct _RefreshBagSecond_d__434 : public Il2CppObject {
+struct _RefreshBagSecond_d__444 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
     void* ack; // Offset: UNKNOWN (object)
@@ -111646,7 +111727,7 @@ struct _RefreshBagSecond_d__434 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct _ShowSeanResetUI_d__499 : public Il2CppObject {
+struct _ShowSeanResetUI_d__509 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
     void* isShowSeasonReport; // Offset: UNKNOWN (object)
@@ -111656,7 +111737,7 @@ struct _ShowSeanResetUI_d__499 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct _ShowMCSeanResetUI_d__500 : public Il2CppObject {
+struct _ShowMCSeanResetUI_d__510 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
 };
@@ -111664,7 +111745,7 @@ struct _ShowMCSeanResetUI_d__500 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct _ShowSurvivalSeanResetUI_d__501 : public Il2CppObject {
+struct _ShowSurvivalSeanResetUI_d__511 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
 };
@@ -111672,14 +111753,14 @@ struct _ShowSurvivalSeanResetUI_d__501 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass507_0 : public Il2CppObject {
+struct __c__DisplayClass517_0 : public Il2CppObject {
     void* filterArray; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
 
 #pragma pack(push, 1)
-struct _DelayDealActs_d__533 : public Il2CppObject {
+struct _DelayDealActs_d__543 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
     void* ack; // Offset: UNKNOWN (object)
@@ -111690,7 +111771,7 @@ struct _DelayDealActs_d__533 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct _DelayRoleShopInit_d__550 : public Il2CppObject {
+struct _DelayRoleShopInit_d__560 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
     void* __4__this; // Offset: UNKNOWN (object)
@@ -111700,7 +111781,7 @@ struct _DelayRoleShopInit_d__550 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct _PingMtrActiveData_d__696 : public Il2CppObject {
+struct _PingMtrActiveData_d__706 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
     void* _durPingTime_5__2; // Offset: UNKNOWN (object)
@@ -111712,7 +111793,7 @@ struct _PingMtrActiveData_d__696 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct _DelayActiveCardAwardAr_d__711 : public Il2CppObject {
+struct _DelayActiveCardAwardAr_d__721 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
 };
@@ -111720,7 +111801,7 @@ struct _DelayActiveCardAwardAr_d__711 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass728_0 : public Il2CppObject {
+struct __c__DisplayClass738_0 : public Il2CppObject {
     void* reportdata; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
@@ -113695,14 +113776,14 @@ struct HistroyChatRecord : public Il2CppObject {
 #pragma pack(push, 1)
 struct __c : public Il2CppObject {
     void* __9; // Offset: UNKNOWN (object)
-    void* __9__26_0; // Offset: UNKNOWN (object)
-    void* __9__26_1; // Offset: UNKNOWN (object)
+    void* __9__29_0; // Offset: UNKNOWN (object)
+    void* __9__29_1; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
 
 #pragma pack(push, 1)
-struct _DelayAddChatInfo_d__66 : public Il2CppObject {
+struct _DelayAddChatInfo_d__69 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
     void* delayTime; // Offset: UNKNOWN (object)
@@ -113987,7 +114068,7 @@ struct ComboboxItem : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass22_0 : public Il2CppObject {
+struct __c__DisplayClass24_0 : public Il2CppObject {
     void* channel; // Offset: UNKNOWN (object)
     void* __4__this; // Offset: UNKNOWN (object)
 };
@@ -117076,6 +117157,8 @@ struct UIGuide_Battle : public Il2CppObject {
     void* defaultBgLayer; // Offset: UNKNOWN (object)
     void* ignoreClickListener; // Offset: UNKNOWN (object)
     void* curGuideVoice; // Offset: UNKNOWN (object)
+    void* m_WaitVoiceStepData; // Offset: UNKNOWN (object)
+    void* m_WaitVoiceQueue; // Offset: UNKNOWN (object)
     void* hideList; // Offset: UNKNOWN (object)
     void* m_achievementEffect; // Offset: UNKNOWN (object)
     void* _stepData; // Offset: UNKNOWN (object)
@@ -117095,6 +117178,16 @@ struct UIGuide_Battle : public Il2CppObject {
 struct GuideVoice : public Il2CppObject {
     void* voiceName; // Offset: UNKNOWN (object)
     void* iTime; // Offset: UNKNOWN (object)
+    void* fDuration; // Offset: UNKNOWN (object)
+};
+#pragma pack(pop)
+
+
+#pragma pack(push, 1)
+struct PlayedGuideVoice : public Il2CppObject {
+    void* playingId; // Offset: UNKNOWN (object)
+    void* fStartTime; // Offset: UNKNOWN (object)
+    void* fDuration; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
@@ -117105,12 +117198,13 @@ struct GuideVoiceQueue : public Il2CppObject {
     void* iTime; // Offset: UNKNOWN (object)
     void* bUpdate; // Offset: UNKNOWN (object)
     void* info; // Offset: UNKNOWN (object)
+    void* m_PlayedVoices; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
 
 #pragma pack(push, 1)
-struct _FindGuideObjLoop_d__67 : public Il2CppObject {
+struct _FindGuideObjLoop_d__69 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
     void* __4__this; // Offset: UNKNOWN (object)
@@ -117125,7 +117219,7 @@ struct _FindGuideObjLoop_d__67 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct _OnShowClickGoOn_d__115 : public Il2CppObject {
+struct _OnShowClickGoOn_d__120 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
     void* data; // Offset: UNKNOWN (object)
@@ -117138,7 +117232,7 @@ struct _OnShowClickGoOn_d__115 : public Il2CppObject {
 #pragma pack(push, 1)
 struct __c : public Il2CppObject {
     void* __9; // Offset: UNKNOWN (object)
-    void* __9__155_0; // Offset: UNKNOWN (object)
+    void* __9__161_0; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
@@ -152736,6 +152830,15 @@ struct ChannelFunc : public Il2CppObject {
     void* PlayDuration; // Offset: UNKNOWN (object)
     void* PlayTimeRange; // Offset: UNKNOWN (object)
     void* ParentAuth; // Offset: UNKNOWN (object)
+    void* ChatInBattleAll; // Offset: UNKNOWN (object)
+    void* MinorOffLinePush; // Offset: UNKNOWN (object)
+    void* WorldChatBlockAdult; // Offset: UNKNOWN (object)
+    void* FriendChatBlockStranger; // Offset: UNKNOWN (object)
+    void* TeamVoice; // Offset: UNKNOWN (object)
+    void* YoungShieldAdult; // Offset: UNKNOWN (object)
+    void* WorldChatChildDefaultEnter; // Offset: UNKNOWN (object)
+    void* WorldChatChildDefaultNotEnter; // Offset: UNKNOWN (object)
+    void* ChatLiveBlockAdult; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
@@ -163609,6 +163712,7 @@ struct UIHeroInformation : public Il2CppObject {
     void* m_bInitCamera; // Offset: UNKNOWN (object)
     void* m_bHeroCultivateOpen; // Offset: UNKNOWN (object)
     void* m_heroInformation; // Offset: UNKNOWN (object)
+    void* m_teachingPushComp; // Offset: UNKNOWN (object)
     void* m_StrategyEffect; // Offset: UNKNOWN (object)
     void* m_TopSkinBuyEffect; // Offset: UNKNOWN (object)
     void* m_skinUsView; // Offset: UNKNOWN (object)
@@ -163955,7 +164059,7 @@ struct __c__DisplayClass45_1 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass211_0 : public Il2CppObject {
+struct __c__DisplayClass212_0 : public Il2CppObject {
     void* atlasNum; // Offset: UNKNOWN (object)
     void* length; // Offset: UNKNOWN (object)
     void* __4__this; // Offset: UNKNOWN (object)
@@ -163965,7 +164069,7 @@ struct __c__DisplayClass211_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass230_0 : public Il2CppObject {
+struct __c__DisplayClass231_0 : public Il2CppObject {
     void* modelLoadedCallback; // Offset: UNKNOWN (object)
     void* __4__this; // Offset: UNKNOWN (object)
     void* modelLoadedCallbackTimeline; // Offset: UNKNOWN (object)
@@ -163974,7 +164078,7 @@ struct __c__DisplayClass230_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct _StartShowHolyStatue_d__236 : public Il2CppObject {
+struct _StartShowHolyStatue_d__237 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
     void* __4__this; // Offset: UNKNOWN (object)
@@ -163986,7 +164090,7 @@ struct _StartShowHolyStatue_d__236 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass253_0 : public Il2CppObject {
+struct __c__DisplayClass254_0 : public Il2CppObject {
     void* __4__this; // Offset: UNKNOWN (object)
     void* appendIdleFrameCount; // Offset: UNKNOWN (object)
     void* camera3d; // Offset: UNKNOWN (object)
@@ -164001,7 +164105,7 @@ struct __c__DisplayClass253_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass255_0 : public Il2CppObject {
+struct __c__DisplayClass256_0 : public Il2CppObject {
     void* fileFolder; // Offset: UNKNOWN (object)
     void* fileNamePrefix; // Offset: UNKNOWN (object)
     void* useSaveCache; // Offset: UNKNOWN (object)
@@ -164016,13 +164120,13 @@ struct __c__DisplayClass255_0 : public Il2CppObject {
 #pragma pack(push, 1)
 struct __c : public Il2CppObject {
     void* __9; // Offset: UNKNOWN (object)
-    void* __9__255_2; // Offset: UNKNOWN (object)
+    void* __9__256_2; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
 
 #pragma pack(push, 1)
-struct _CaptureCamera_d__255 : public Il2CppObject {
+struct _CaptureCamera_d__256 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
     void* fileFolder; // Offset: UNKNOWN (object)
@@ -164048,7 +164152,7 @@ struct _CaptureCamera_d__255 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct _CoOnCreateLiveWallpaperCompleted_d__256 : public Il2CppObject {
+struct _CoOnCreateLiveWallpaperCompleted_d__257 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
 };
@@ -164056,7 +164160,7 @@ struct _CoOnCreateLiveWallpaperCompleted_d__256 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass309_0 : public Il2CppObject {
+struct __c__DisplayClass310_0 : public Il2CppObject {
     void* __4__this; // Offset: UNKNOWN (object)
     void* obj; // Offset: UNKNOWN (object)
 };
@@ -164064,7 +164168,7 @@ struct __c__DisplayClass309_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass313_0 : public Il2CppObject {
+struct __c__DisplayClass314_0 : public Il2CppObject {
     void* isActivityOpen; // Offset: UNKNOWN (object)
     void* toPath; // Offset: UNKNOWN (object)
     void* __4__this; // Offset: UNKNOWN (object)
@@ -164073,7 +164177,7 @@ struct __c__DisplayClass313_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass313_1 : public Il2CppObject {
+struct __c__DisplayClass314_1 : public Il2CppObject {
     void* isActivityOpen; // Offset: UNKNOWN (object)
     void* toPath; // Offset: UNKNOWN (object)
     void* __4__this; // Offset: UNKNOWN (object)
@@ -164082,7 +164186,7 @@ struct __c__DisplayClass313_1 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass324_0 : public Il2CppObject {
+struct __c__DisplayClass325_0 : public Il2CppObject {
     void* skillsprite; // Offset: UNKNOWN (object)
     void* __4__this; // Offset: UNKNOWN (object)
 };
@@ -164090,7 +164194,7 @@ struct __c__DisplayClass324_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass324_1 : public Il2CppObject {
+struct __c__DisplayClass325_1 : public Il2CppObject {
     void* skillIcon; // Offset: UNKNOWN (object)
     void* CS___8__locals1; // Offset: UNKNOWN (object)
 };
@@ -164098,7 +164202,7 @@ struct __c__DisplayClass324_1 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass340_0 : public Il2CppObject {
+struct __c__DisplayClass341_0 : public Il2CppObject {
     void* __4__this; // Offset: UNKNOWN (object)
     void* layerMask; // Offset: UNKNOWN (object)
 };
@@ -164106,7 +164210,7 @@ struct __c__DisplayClass340_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct _DelayRefreshHeroTable_d__350 : public Il2CppObject {
+struct _DelayRefreshHeroTable_d__351 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
     void* __4__this; // Offset: UNKNOWN (object)
@@ -164117,7 +164221,7 @@ struct _DelayRefreshHeroTable_d__350 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct _ReportHeroAnimShow_d__351 : public Il2CppObject {
+struct _ReportHeroAnimShow_d__352 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
     void* __4__this; // Offset: UNKNOWN (object)
@@ -164126,7 +164230,7 @@ struct _ReportHeroAnimShow_d__351 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct _StopCvTween_d__406 : public Il2CppObject {
+struct _StopCvTween_d__407 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
     void* __4__this; // Offset: UNKNOWN (object)
@@ -164135,7 +164239,7 @@ struct _StopCvTween_d__406 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct _WaitAnimAndHideSpriteGood_d__448 : public Il2CppObject {
+struct _WaitAnimAndHideSpriteGood_d__449 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
     void* animLength; // Offset: UNKNOWN (object)
@@ -164145,7 +164249,7 @@ struct _WaitAnimAndHideSpriteGood_d__448 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass511_0 : public Il2CppObject {
+struct __c__DisplayClass512_0 : public Il2CppObject {
     void* bIsEscapeAvailable; // Offset: UNKNOWN (object)
     void* __4__this; // Offset: UNKNOWN (object)
 };
@@ -164153,7 +164257,7 @@ struct __c__DisplayClass511_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass530_0 : public Il2CppObject {
+struct __c__DisplayClass531_0 : public Il2CppObject {
     void* __4__this; // Offset: UNKNOWN (object)
     void* skinData; // Offset: UNKNOWN (object)
 };
@@ -164161,7 +164265,7 @@ struct __c__DisplayClass530_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct _DelayShowTopSkinCard_d__546 : public Il2CppObject {
+struct _DelayShowTopSkinCard_d__547 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
     void* time; // Offset: UNKNOWN (object)
@@ -164171,7 +164275,7 @@ struct _DelayShowTopSkinCard_d__546 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct _DelayShowFullScreenEffect_d__549 : public Il2CppObject {
+struct _DelayShowFullScreenEffect_d__550 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
     void* __4__this; // Offset: UNKNOWN (object)
@@ -164181,7 +164285,7 @@ struct _DelayShowFullScreenEffect_d__549 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass592_0 : public Il2CppObject {
+struct __c__DisplayClass593_0 : public Il2CppObject {
     void* __4__this; // Offset: UNKNOWN (object)
     void* heroId; // Offset: UNKNOWN (object)
     void* skinId; // Offset: UNKNOWN (object)
@@ -164193,7 +164297,7 @@ struct __c__DisplayClass592_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass594_0 : public Il2CppObject {
+struct __c__DisplayClass595_0 : public Il2CppObject {
     void* __4__this; // Offset: UNKNOWN (object)
     void* heroId; // Offset: UNKNOWN (object)
     void* skinId; // Offset: UNKNOWN (object)
@@ -164205,7 +164309,7 @@ struct __c__DisplayClass594_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass601_0 : public Il2CppObject {
+struct __c__DisplayClass602_0 : public Il2CppObject {
     void* __4__this; // Offset: UNKNOWN (object)
     void* skinId; // Offset: UNKNOWN (object)
     void* obj; // Offset: UNKNOWN (object)
@@ -164215,7 +164319,7 @@ struct __c__DisplayClass601_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass603_0 : public Il2CppObject {
+struct __c__DisplayClass604_0 : public Il2CppObject {
     void* __4__this; // Offset: UNKNOWN (object)
     void* skinId; // Offset: UNKNOWN (object)
     void* dragonCrystalId; // Offset: UNKNOWN (object)
@@ -164224,7 +164328,7 @@ struct __c__DisplayClass603_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass625_0 : public Il2CppObject {
+struct __c__DisplayClass626_0 : public Il2CppObject {
     void* __4__this; // Offset: UNKNOWN (object)
     void* obj; // Offset: UNKNOWN (object)
     void* skinData; // Offset: UNKNOWN (object)
@@ -164235,7 +164339,7 @@ struct __c__DisplayClass625_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct _DelayPlayAudioCor_d__627 : public Il2CppObject {
+struct _DelayPlayAudioCor_d__628 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
     void* milliseconds; // Offset: UNKNOWN (object)
@@ -164245,7 +164349,7 @@ struct _DelayPlayAudioCor_d__627 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass644_0 : public Il2CppObject {
+struct __c__DisplayClass645_0 : public Il2CppObject {
     void* material; // Offset: UNKNOWN (object)
     void* property; // Offset: UNKNOWN (object)
 };
@@ -164253,7 +164357,7 @@ struct __c__DisplayClass644_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct _PlayTeachVideoAnim_d__663 : public Il2CppObject {
+struct _PlayTeachVideoAnim_d__664 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
     void* __4__this; // Offset: UNKNOWN (object)
@@ -164263,7 +164367,7 @@ struct _PlayTeachVideoAnim_d__663 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass665_0 : public Il2CppObject {
+struct __c__DisplayClass666_0 : public Il2CppObject {
     void* showGuideUnplayed; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
@@ -164462,6 +164566,140 @@ struct __WaitForSeconds_d__12 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
+struct TeachVideoPushOp : public Il2CppObject {
+    void* value__; // Offset: UNKNOWN (object)
+    void* Loading; // Offset: UNKNOWN (object)
+    void* Play; // Offset: UNKNOWN (object)
+    void* Minimize; // Offset: UNKNOWN (object)
+    void* Maximize; // Offset: UNKNOWN (object)
+    void* Pause; // Offset: UNKNOWN (object)
+    void* Close; // Offset: UNKNOWN (object)
+    void* Replay; // Offset: UNKNOWN (object)
+    void* Evaluate; // Offset: UNKNOWN (object)
+    void* AutoClose; // Offset: UNKNOWN (object)
+    void* Received; // Offset: UNKNOWN (object)
+    void* NotReceived; // Offset: UNKNOWN (object)
+};
+#pragma pack(pop)
+
+
+#pragma pack(push, 1)
+struct TeachVideoPushReport : public Il2CppObject {
+    void* TableName; // Offset: UNKNOWN (object)
+    void* s_protocolScene; // Offset: UNKNOWN (object)
+    void* s_scene; // Offset: UNKNOWN (object)
+    void* s_heroId; // Offset: UNKNOWN (object)
+    void* s_pushId; // Offset: UNKNOWN (object)
+    void* s_videoId; // Offset: UNKNOWN (object)
+    void* s_enterSceneTs; // Offset: UNKNOWN (object)
+    void* s_uiOpenTs; // Offset: UNKNOWN (object)
+};
+#pragma pack(pop)
+
+
+#pragma pack(push, 1)
+struct UIIntroVideo : public Il2CppObject {
+    void* PopVideoFrameId; // Offset: UNKNOWN (object)
+    void* bShowLog; // Offset: UNKNOWN (object)
+    void* fStartTime; // Offset: UNKNOWN (object)
+    void* m_EnableDownload; // Offset: UNKNOWN (object)
+    void* m_SmallPosAnchor; // Offset: UNKNOWN (object)
+    void* m_PushId; // Offset: UNKNOWN (object)
+    void* _coverReady; // Offset: UNKNOWN (object)
+    void* _refreshHidingSelf; // Offset: UNKNOWN (object)
+    void* _teardown; // Offset: UNKNOWN (object)
+    void* _skipDownloadTip; // Offset: UNKNOWN (object)
+    void* m_Title; // Offset: UNKNOWN (object)
+    void* m_TitleLabel; // Offset: UNKNOWN (object)
+};
+#pragma pack(pop)
+
+
+#pragma pack(push, 1)
+struct UIIntroduceVideo : public Il2CppObject {
+    void* EVALUATE_YES; // Offset: UNKNOWN (object)
+    void* EVALUATE_NO; // Offset: UNKNOWN (object)
+    void* EVALUATE_NOT_SURE; // Offset: UNKNOWN (object)
+    void* BattleLoadingPanelDepth; // Offset: UNKNOWN (object)
+    void* AutoCloseSeconds; // Offset: UNKNOWN (object)
+    void* AnimIn; // Offset: UNKNOWN (object)
+    void* AnimOut; // Offset: UNKNOWN (object)
+    void* onEvaluate; // Offset: UNKNOWN (object)
+    void* m_ExportVideoPlayer; // Offset: UNKNOWN (object)
+    void* s_keepPlaying; // Offset: UNKNOWN (object)
+    void* s_handoffPlayEnded; // Offset: UNKNOWN (object)
+    void* s_handoffPaused; // Offset: UNKNOWN (object)
+    void* s_handoffFrame; // Offset: UNKNOWN (object)
+    void* m_FrameUI; // Offset: UNKNOWN (object)
+    void* m_gsdkPlayer; // Offset: UNKNOWN (object)
+    void* m_avProPlayer; // Offset: UNKNOWN (object)
+    void* m_sliderChangeDelegate; // Offset: UNKNOWN (object)
+    void* m_heroId; // Offset: UNKNOWN (object)
+    void* m_videoUrl; // Offset: UNKNOWN (object)
+    void* m_resumeProgress; // Offset: UNKNOWN (object)
+    void* m_fromSmall; // Offset: UNKNOWN (object)
+    void* m_evaluateVisible; // Offset: UNKNOWN (object)
+    void* m_useGsdk; // Offset: UNKNOWN (object)
+    void* m_readyPlay; // Offset: UNKNOWN (object)
+    void* m_paused; // Offset: UNKNOWN (object)
+    void* m_startDrag; // Offset: UNKNOWN (object)
+    void* m_playEnded; // Offset: UNKNOWN (object)
+    void* m_playUiState; // Offset: UNKNOWN (object)
+    void* m_autoClosePending; // Offset: UNKNOWN (object)
+    void* m_autoCloseElapsed; // Offset: UNKNOWN (object)
+    void* m_lastCloseCountdownSec; // Offset: UNKNOWN (object)
+    void* m_leaveForFloat; // Offset: UNKNOWN (object)
+    void* m_sliderBound; // Offset: UNKNOWN (object)
+    void* m_lastTimeSec; // Offset: UNKNOWN (object)
+    void* m_lastTotalSec; // Offset: UNKNOWN (object)
+    void* m_closeAnimPending; // Offset: UNKNOWN (object)
+    void* m_closeAnimElapsed; // Offset: UNKNOWN (object)
+    void* m_closeAnimDuration; // Offset: UNKNOWN (object)
+    void* m_cachedAnimInLen; // Offset: UNKNOWN (object)
+    void* m_cachedAnimOutLen; // Offset: UNKNOWN (object)
+    void* m_pendingSmallArg; // Offset: UNKNOWN (object)
+    void* m_Meta; // Offset: UNKNOWN (object)
+};
+#pragma pack(pop)
+
+
+#pragma pack(push, 1)
+struct PlayUiState : public Il2CppObject {
+    void* value__; // Offset: UNKNOWN (object)
+    void* None; // Offset: UNKNOWN (object)
+    void* Playing; // Offset: UNKNOWN (object)
+    void* Paused; // Offset: UNKNOWN (object)
+    void* Ended; // Offset: UNKNOWN (object)
+};
+#pragma pack(pop)
+
+
+#pragma pack(push, 1)
+struct UIIntroduceVideoSmall : public Il2CppObject {
+    void* onClosed; // Offset: UNKNOWN (object)
+    void* s_posSceneId; // Offset: UNKNOWN (object)
+    void* s_savedLocalPosByScene; // Offset: UNKNOWN (object)
+    void* s_hasDefaultPos; // Offset: UNKNOWN (object)
+    void* s_defaultWorldPos; // Offset: UNKNOWN (object)
+    void* m_FrameUI; // Offset: UNKNOWN (object)
+    void* m_uiVideo; // Offset: UNKNOWN (object)
+    void* m_heroId; // Offset: UNKNOWN (object)
+    void* m_videoUrl; // Offset: UNKNOWN (object)
+    void* m_resumeProgress; // Offset: UNKNOWN (object)
+    void* m_resumePlay; // Offset: UNKNOWN (object)
+    void* m_playEnded; // Offset: UNKNOWN (object)
+    void* m_leaveForFull; // Offset: UNKNOWN (object)
+    void* m_suppressAutoCloseUntilRestart; // Offset: UNKNOWN (object)
+    void* m_autoClosePending; // Offset: UNKNOWN (object)
+    void* m_autoCloseElapsed; // Offset: UNKNOWN (object)
+    void* m_lastCloseCountdownSec; // Offset: UNKNOWN (object)
+    void* AutoCloseSeconds; // Offset: UNKNOWN (object)
+    void* m_Meta; // Offset: UNKNOWN (object)
+};
+#pragma pack(pop)
+
+
+#pragma pack(push, 1)
 struct UIVideo : public Il2CppObject {
     void* PopVideoFrameId; // Offset: UNKNOWN (object)
     void* instanceId; // Offset: UNKNOWN (object)
@@ -164481,6 +164719,7 @@ struct UIVideo : public Il2CppObject {
     void* m_InstanceId; // Offset: UNKNOWN (object)
     void* m_Id; // Offset: UNKNOWN (object)
     void* m_FrameId; // Offset: UNKNOWN (object)
+    void* m_SceneId; // Offset: UNKNOWN (object)
     void* m_AutoPlay; // Offset: UNKNOWN (object)
     void* m_ForceDownload; // Offset: UNKNOWN (object)
     void* m_ForcePlay; // Offset: UNKNOWN (object)
@@ -164488,6 +164727,7 @@ struct UIVideo : public Il2CppObject {
     void* m_Pauseable; // Offset: UNKNOWN (object)
     void* m_PlayWaitDownload; // Offset: UNKNOWN (object)
     void* m_PlayInDownloading; // Offset: UNKNOWN (object)
+    void* m_BlockClickWhenSmallWndActive; // Offset: UNKNOWN (object)
     void* m_PlayPopVideo; // Offset: UNKNOWN (object)
     void* m_UrlVideo; // Offset: UNKNOWN (object)
     void* m_VideoMd5; // Offset: UNKNOWN (object)
@@ -164499,12 +164739,15 @@ struct UIVideo : public Il2CppObject {
     void* m_ShowDownloadProgress; // Offset: UNKNOWN (object)
     void* _startDragSlider; // Offset: UNKNOWN (object)
     void* coverDownloadTask; // Offset: UNKNOWN (object)
+    void* m_coverPrepareEpoch; // Offset: UNKNOWN (object)
     void* videoDownloadTask; // Offset: UNKNOWN (object)
     void* _mediaPlayer; // Offset: UNKNOWN (object)
     void* _state; // Offset: UNKNOWN (object)
     void* m_VideoDowloadTasks; // Offset: UNKNOWN (object)
     void* playQueue; // Offset: UNKNOWN (object)
     void* _startTime; // Offset: UNKNOWN (object)
+    void* DefaultIntroduceFloatWidth; // Offset: UNKNOWN (object)
+    void* DefaultIntroduceFloatHeight; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
@@ -164537,7 +164780,7 @@ struct VideoState : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass69_0 : public Il2CppObject {
+struct __c__DisplayClass73_0 : public Il2CppObject {
     void* __4__this; // Offset: UNKNOWN (object)
     void* go; // Offset: UNKNOWN (object)
 };
@@ -164545,15 +164788,17 @@ struct __c__DisplayClass69_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass79_0 : public Il2CppObject {
+struct __c__DisplayClass85_0 : public Il2CppObject {
+    void* epoch; // Offset: UNKNOWN (object)
     void* __4__this; // Offset: UNKNOWN (object)
     void* coverUrl; // Offset: UNKNOWN (object)
+    void* __9__3; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass86_0 : public Il2CppObject {
+struct __c__DisplayClass93_0 : public Il2CppObject {
     void* progress; // Offset: UNKNOWN (object)
     void* __4__this; // Offset: UNKNOWN (object)
 };
@@ -164561,7 +164806,7 @@ struct __c__DisplayClass86_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass96_0 : public Il2CppObject {
+struct __c__DisplayClass106_0 : public Il2CppObject {
     void* showFullScreenButton; // Offset: UNKNOWN (object)
     void* seekTime; // Offset: UNKNOWN (object)
     void* coClose; // Offset: UNKNOWN (object)
@@ -164578,8 +164823,17 @@ struct __c__DisplayClass96_0 : public Il2CppObject {
 struct UIVideoPlayer : public Il2CppObject {
     void* _texture; // Offset: UNKNOWN (object)
     void* _luaFunc; // Offset: UNKNOWN (object)
+    void* _csFunc; // Offset: UNKNOWN (object)
     void* _seekTime; // Offset: UNKNOWN (object)
     void* state; // Offset: UNKNOWN (object)
+};
+#pragma pack(pop)
+
+
+#pragma pack(push, 1)
+struct __c__DisplayClass11_0 : public Il2CppObject {
+    void* __4__this; // Offset: UNKNOWN (object)
+    void* url; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
@@ -173297,6 +173551,53 @@ struct CData_TaskNew : public Il2CppObject {
 
 
 #pragma pack(push, 1)
+struct CData_TeachVideoPush_Element : public Il2CppObject {
+    void* nullObj; // Offset: UNKNOWN (object)
+    void* m_global_video_id; // Offset: UNKNOWN (object)
+    void* m_hero_id; // Offset: UNKNOWN (object)
+    void* m_content; // Offset: UNKNOWN (object)
+    void* m_content_tags; // Offset: UNKNOWN (object)
+    void* m_VideoUrl; // Offset: UNKNOWN (object)
+    void* m_CoverUrl; // Offset: UNKNOWN (object)
+    void* m_MultiLanguage; // Offset: UNKNOWN (object)
+    void* m_video_id; // Offset: UNKNOWN (object)
+    void* m_video_level; // Offset: UNKNOWN (object)
+    void* m_video_mastery; // Offset: UNKNOWN (object)
+    void* m_video_size; // Offset: UNKNOWN (object)
+};
+#pragma pack(pop)
+
+
+#pragma pack(push, 1)
+struct CData_TeachVideoPush : public Il2CppObject {
+    void* AfterParseHandler; // Offset: UNKNOWN (object)
+    void* m_Instance; // Offset: UNKNOWN (object)
+    void* OnGetValueById; // Offset: UNKNOWN (object)
+};
+#pragma pack(pop)
+
+
+#pragma pack(push, 1)
+struct CData_TeachVideoTagText_Element : public Il2CppObject {
+    void* nullObj; // Offset: UNKNOWN (object)
+    void* m_tag_id; // Offset: UNKNOWN (object)
+    void* m_content; // Offset: UNKNOWN (object)
+    void* m_content_tags; // Offset: UNKNOWN (object)
+    void* m_text; // Offset: UNKNOWN (object)
+};
+#pragma pack(pop)
+
+
+#pragma pack(push, 1)
+struct CData_TeachVideoTagText : public Il2CppObject {
+    void* AfterParseHandler; // Offset: UNKNOWN (object)
+    void* m_Instance; // Offset: UNKNOWN (object)
+    void* OnGetValueById; // Offset: UNKNOWN (object)
+};
+#pragma pack(pop)
+
+
+#pragma pack(push, 1)
 struct CData_TeamHead_Element : public Il2CppObject {
     void* nullObj; // Offset: UNKNOWN (object)
     void* m_ID; // Offset: UNKNOWN (object)
@@ -180320,6 +180621,18 @@ struct _CoOnUIMgrInitOKSimplePart2_d__63 : public Il2CppObject {
     void* _restartState_5__2; // Offset: UNKNOWN (object)
     void* _errorStateStart_5__3; // Offset: UNKNOWN (object)
     void* _timeTotal_5__4; // Offset: UNKNOWN (object)
+};
+#pragma pack(pop)
+
+
+#pragma pack(push, 1)
+struct TeachingPushVideoData : public Il2CppObject {
+    void* iPushId; // Offset: UNKNOWN (object)
+    void* iHeroId; // Offset: UNKNOWN (object)
+    void* iTag1; // Offset: UNKNOWN (object)
+    void* iTag2; // Offset: UNKNOWN (object)
+    void* sUrl; // Offset: UNKNOWN (object)
+    void* sCoverUrl; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
@@ -187513,6 +187826,19 @@ struct ReflectAxis : public Il2CppObject {
 
 
 #pragma pack(push, 1)
+struct eTeachingPushSceneType : public Il2CppObject {
+    void* value__; // Offset: UNKNOWN (object)
+    void* TeachingPushSceneId_NonBpPick; // Offset: UNKNOWN (object)
+    void* TeachingPushSceneId_BpPick; // Offset: UNKNOWN (object)
+    void* TeachingPushSceneId_Loading; // Offset: UNKNOWN (object)
+    void* TeachingPushSceneId_Settlement; // Offset: UNKNOWN (object)
+    void* TeachingPushSceneId_HeroGet; // Offset: UNKNOWN (object)
+    void* TeachingPushSceneId_Max; // Offset: UNKNOWN (object)
+};
+#pragma pack(pop)
+
+
+#pragma pack(push, 1)
 struct GameNetworkMessageStack : public Il2CppObject {
     void* mTime; // Offset: UNKNOWN (object)
     void* mStack; // Offset: UNKNOWN (object)
@@ -188689,6 +189015,7 @@ struct __c__DisplayClass18_0 : public Il2CppObject {
 #pragma pack(push, 1)
 struct GameRTCML : public Il2CppObject {
     void* m_ChannelDic; // Offset: UNKNOWN (object)
+    void* ChannelLeft; // Offset: UNKNOWN (object)
     void* m_PlayersMicrophone; // Offset: UNKNOWN (object)
     void* bSetWise; // Offset: UNKNOWN (object)
     void* kModuleName; // Offset: UNKNOWN (object)
@@ -188698,8 +189025,10 @@ struct GameRTCML : public Il2CppObject {
     void* _instance; // Offset: UNKNOWN (object)
     void* isRTCDownloaded; // Offset: UNKNOWN (object)
     void* roomInfos; // Offset: UNKNOWN (object)
-    void* callbackToken; // Offset: UNKNOWN (object)
     void* callbackLeaveAll; // Offset: UNKNOWN (object)
+    void* LeaveAllChannelTimeout; // Offset: UNKNOWN (object)
+    void* m_LeaveAllPendingRoomIds; // Offset: UNKNOWN (object)
+    void* m_LeaveAllTimeoutCoroutine; // Offset: UNKNOWN (object)
     void* _iSpeakTo; // Offset: UNKNOWN (object)
     void* _iListenTo; // Offset: UNKNOWN (object)
     void* APP_ID; // Offset: UNKNOWN (object)
@@ -188735,20 +189064,11 @@ struct RoomInfo : public Il2CppObject {
     void* audioEnabled; // Offset: UNKNOWN (object)
     void* elapsed; // Offset: UNKNOWN (object)
     void* callback; // Offset: UNKNOWN (object)
-    void* callbackJoinRoom; // Offset: UNKNOWN (object)
+    void* callbackJoinRoomList; // Offset: UNKNOWN (object)
+    void* m_JoinRoomLock; // Offset: UNKNOWN (object)
+    void* isJoining; // Offset: UNKNOWN (object)
     void* isJoined; // Offset: UNKNOWN (object)
     void* token; // Offset: UNKNOWN (object)
-};
-#pragma pack(pop)
-
-
-#pragma pack(push, 1)
-struct __c__DisplayClass16_0 : public Il2CppObject {
-    void* callback; // Offset: UNKNOWN (object)
-    void* __4__this; // Offset: UNKNOWN (object)
-    void* iUpdateTimeIndication; // Offset: UNKNOWN (object)
-    void* iRoomType; // Offset: UNKNOWN (object)
-    void* sceneType; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
@@ -188780,6 +189100,13 @@ struct __c__DisplayClass15_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
+struct __c__DisplayClass19_0 : public Il2CppObject {
+    void* isPause; // Offset: UNKNOWN (object)
+};
+#pragma pack(pop)
+
+
+#pragma pack(push, 1)
 struct __c__DisplayClass20_0 : public Il2CppObject {
     void* isPause; // Offset: UNKNOWN (object)
 };
@@ -188787,8 +189114,10 @@ struct __c__DisplayClass20_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass21_0 : public Il2CppObject {
-    void* isPause; // Offset: UNKNOWN (object)
+struct _WaitLeaveAllChannelTimeout_d__54 : public Il2CppObject {
+    void* __1__state; // Offset: UNKNOWN (object)
+    void* __2__current; // Offset: UNKNOWN (object)
+    void* __4__this; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
@@ -188983,6 +189312,12 @@ struct InAppPurchase : public Il2CppObject {
     void* _existSendPurchaseReport; // Offset: UNKNOWN (object)
     void* _existSendPurchases; // Offset: UNKNOWN (object)
     void* _lastRefreshInventoryTime; // Offset: UNKNOWN (object)
+    void* REFRESH_IAP_INFO_STATE_NONE; // Offset: UNKNOWN (object)
+    void* REFRESH_IAP_INFO_STATE_READY; // Offset: UNKNOWN (object)
+    void* REFRESH_IAP_INFO_STATE_DISCONNECTED; // Offset: UNKNOWN (object)
+    void* REFRESH_IAP_INFO_STATE_SENDING; // Offset: UNKNOWN (object)
+    void* REFRESH_IAP_INFO_STATE_COMPLETED; // Offset: UNKNOWN (object)
+    void* mRefreshIAPInfoStats; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
@@ -189179,16 +189514,18 @@ struct __c__DisplayClass128_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct _LaterRefreshIAPInfo_d__144 : public Il2CppObject {
+struct _LaterRefreshIAPInfo_d__151 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
     void* __4__this; // Offset: UNKNOWN (object)
+    void* _waitingFrameCount_5__2; // Offset: UNKNOWN (object)
+    void* _retryCount_5__3; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
 
 #pragma pack(push, 1)
-struct _CDelayToShowTip_d__148 : public Il2CppObject {
+struct _CDelayToShowTip_d__156 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
     void* time; // Offset: UNKNOWN (object)
@@ -195155,6 +195492,15 @@ struct ChatViewType : public Il2CppObject {
 
 
 #pragma pack(push, 1)
+struct ChatLobbyChannelState : public Il2CppObject {
+    void* value__; // Offset: UNKNOWN (object)
+    void* Normal; // Offset: UNKNOWN (object)
+    void* Minor; // Offset: UNKNOWN (object)
+};
+#pragma pack(pop)
+
+
+#pragma pack(push, 1)
 struct ChatNormalFilter : public Il2CppObject {
     void* iRepeatTimes; // Offset: UNKNOWN (object)
     void* sContent; // Offset: UNKNOWN (object)
@@ -195205,6 +195551,8 @@ struct ChatMsg : public Il2CppObject {
     void* cellHeight; // Offset: UNKNOWN (object)
     void* stNameDisplay; // Offset: UNKNOWN (object)
     void* stWearInfo; // Offset: UNKNOWN (object)
+    void* bSenderIsYoung; // Offset: UNKNOWN (object)
+    void* iChannelType; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
@@ -196372,7 +196720,7 @@ struct _DoHideTeachVideo_d__65 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass72_0 : public Il2CppObject {
+struct __c__DisplayClass74_0 : public Il2CppObject {
     void* offset; // Offset: UNKNOWN (object)
     void* __4__this; // Offset: UNKNOWN (object)
 };
@@ -196380,7 +196728,7 @@ struct __c__DisplayClass72_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass133_0 : public Il2CppObject {
+struct __c__DisplayClass135_0 : public Il2CppObject {
     void* battleEventEffcObj; // Offset: UNKNOWN (object)
     void* battleEventEffc; // Offset: UNKNOWN (object)
     void* __4__this; // Offset: UNKNOWN (object)
@@ -196389,7 +196737,7 @@ struct __c__DisplayClass133_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass133_1 : public Il2CppObject {
+struct __c__DisplayClass135_1 : public Il2CppObject {
     void* go; // Offset: UNKNOWN (object)
     void* clearEffectFunc; // Offset: UNKNOWN (object)
     void* CS___8__locals1; // Offset: UNKNOWN (object)
@@ -198054,6 +198402,17 @@ struct UIChooseHero : public Il2CppObject {
     void* lisSelectConfirmEfx; // Offset: UNKNOWN (object)
     void* _changeHeroSelfEfx; // Offset: UNKNOWN (object)
     void* m_curPressPlayers; // Offset: UNKNOWN (object)
+    void* m_heroInfoTipUid; // Offset: UNKNOWN (object)
+    void* m_heroInfoTipTarget; // Offset: UNKNOWN (object)
+    void* m_heroInfoTipPinned; // Offset: UNKNOWN (object)
+    void* m_tipIntroVideo; // Offset: UNKNOWN (object)
+    void* m_teachingPushWaitToken; // Offset: UNKNOWN (object)
+    void* m_teachingPushWaitCor; // Offset: UNKNOWN (object)
+    void* m_bHeroInfoTipNewPosSaved; // Offset: UNKNOWN (object)
+    void* m_heroInfoTipNewOrigPosName; // Offset: UNKNOWN (object)
+    void* m_heroInfoTipNewOrigPosTip01; // Offset: UNKNOWN (object)
+    void* m_heroInfoTipNewOrigPosTip02; // Offset: UNKNOWN (object)
+    void* m_heroInfoTipNewOrigPosHead; // Offset: UNKNOWN (object)
     void* m_laneEffMap; // Offset: UNKNOWN (object)
     void* dyeingGroup; // Offset: UNKNOWN (object)
     void* m_VoiceData; // Offset: UNKNOWN (object)
@@ -198256,7 +198615,7 @@ struct SkinTagType : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct _FakeTeamChat_d__231 : public Il2CppObject {
+struct _FakeTeamChat_d__242 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
     void* bFirstGame; // Offset: UNKNOWN (object)
@@ -198266,7 +198625,7 @@ struct _FakeTeamChat_d__231 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct _FrameCheckModelRes_d__236 : public Il2CppObject {
+struct _FrameCheckModelRes_d__247 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
     void* all; // Offset: UNKNOWN (object)
@@ -198277,7 +198636,7 @@ struct _FrameCheckModelRes_d__236 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct _DisorderWarmSelect_d__242 : public Il2CppObject {
+struct _DisorderWarmSelect_d__253 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
     void* playerList; // Offset: UNKNOWN (object)
@@ -198300,7 +198659,7 @@ struct _DisorderWarmSelect_d__242 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct _RandomAISelect_d__244 : public Il2CppObject {
+struct _RandomAISelect_d__255 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
     void* n; // Offset: UNKNOWN (object)
@@ -198323,7 +198682,7 @@ struct _RandomAISelect_d__244 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct _NormalWarmSelect_d__249 : public Il2CppObject {
+struct _NormalWarmSelect_d__260 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
     void* __4__this; // Offset: UNKNOWN (object)
@@ -198348,7 +198707,7 @@ struct _NormalWarmSelect_d__249 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct _AIChooseHero2_d__252 : public Il2CppObject {
+struct _AIChooseHero2_d__263 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
     void* playerList; // Offset: UNKNOWN (object)
@@ -198358,7 +198717,7 @@ struct _AIChooseHero2_d__252 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct _AIChat_d__269 : public Il2CppObject {
+struct _AIChat_d__280 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
     void* playerList; // Offset: UNKNOWN (object)
@@ -198371,7 +198730,7 @@ struct _AIChat_d__269 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct _AutoChooseSelfHero_d__276 : public Il2CppObject {
+struct _AutoChooseSelfHero_d__287 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
     void* __4__this; // Offset: UNKNOWN (object)
@@ -198380,7 +198739,7 @@ struct _AutoChooseSelfHero_d__276 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct _ChooseHeroForAutoRobot_d__277 : public Il2CppObject {
+struct _ChooseHeroForAutoRobot_d__288 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
     void* __4__this; // Offset: UNKNOWN (object)
@@ -198389,7 +198748,7 @@ struct _ChooseHeroForAutoRobot_d__277 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct _ChooseHeroForAutoRobot_d__278 : public Il2CppObject {
+struct _ChooseHeroForAutoRobot_d__289 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
     void* selRoad; // Offset: UNKNOWN (object)
@@ -198405,7 +198764,7 @@ struct _ChooseHeroForAutoRobot_d__278 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass294_0 : public Il2CppObject {
+struct __c__DisplayClass305_0 : public Il2CppObject {
     void* __4__this; // Offset: UNKNOWN (object)
     void* heroid; // Offset: UNKNOWN (object)
 };
@@ -198413,7 +198772,7 @@ struct __c__DisplayClass294_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct _CloseMatchUI_d__300 : public Il2CppObject {
+struct _CloseMatchUI_d__311 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
     void* __4__this; // Offset: UNKNOWN (object)
@@ -198422,7 +198781,7 @@ struct _CloseMatchUI_d__300 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct _RunCompleteCor_d__306 : public Il2CppObject {
+struct _RunCompleteCor_d__317 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
     void* _lastTime_5__2; // Offset: UNKNOWN (object)
@@ -198431,7 +198790,7 @@ struct _RunCompleteCor_d__306 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct _CheckAutoOpenNewChooseLanCor_d__313 : public Il2CppObject {
+struct _CheckAutoOpenNewChooseLanCor_d__324 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
     void* __4__this; // Offset: UNKNOWN (object)
@@ -198442,18 +198801,18 @@ struct _CheckAutoOpenNewChooseLanCor_d__313 : public Il2CppObject {
 #pragma pack(push, 1)
 struct __c : public Il2CppObject {
     void* __9; // Offset: UNKNOWN (object)
-    void* __9__321_0; // Offset: UNKNOWN (object)
-    void* __9__342_0; // Offset: UNKNOWN (object)
-    void* __9__554_0; // Offset: UNKNOWN (object)
-    void* __9__805_1; // Offset: UNKNOWN (object)
-    void* __9__810_2; // Offset: UNKNOWN (object)
-    void* __9__810_3; // Offset: UNKNOWN (object)
+    void* __9__332_0; // Offset: UNKNOWN (object)
+    void* __9__353_0; // Offset: UNKNOWN (object)
+    void* __9__574_0; // Offset: UNKNOWN (object)
+    void* __9__825_1; // Offset: UNKNOWN (object)
+    void* __9__830_2; // Offset: UNKNOWN (object)
+    void* __9__830_3; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
 
 #pragma pack(push, 1)
-struct _DelayShowBpEffect_d__321 : public Il2CppObject {
+struct _DelayShowBpEffect_d__332 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
     void* __4__this; // Offset: UNKNOWN (object)
@@ -198465,7 +198824,7 @@ struct _DelayShowBpEffect_d__321 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct _bMainThreadLuaResume_d__322 : public Il2CppObject {
+struct _bMainThreadLuaResume_d__333 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
     void* __4__this; // Offset: UNKNOWN (object)
@@ -198474,7 +198833,7 @@ struct _bMainThreadLuaResume_d__322 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct _GmServerChooseHero_d__331 : public Il2CppObject {
+struct _GmServerChooseHero_d__342 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
 };
@@ -198482,7 +198841,7 @@ struct _GmServerChooseHero_d__331 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct _GetContestPingServer_d__336 : public Il2CppObject {
+struct _GetContestPingServer_d__347 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
     void* __4__this; // Offset: UNKNOWN (object)
@@ -198492,7 +198851,19 @@ struct _GetContestPingServer_d__336 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct _TryShowFakeTeamRecommandHeroGuideArrowCor_d__470 : public Il2CppObject {
+struct _WaitTeachingPushThenRefreshTipVideo_d__461 : public Il2CppObject {
+    void* __1__state; // Offset: UNKNOWN (object)
+    void* __2__current; // Offset: UNKNOWN (object)
+    void* __4__this; // Offset: UNKNOWN (object)
+    void* waitToken; // Offset: UNKNOWN (object)
+    void* heroId; // Offset: UNKNOWN (object)
+    void* _elapsed_5__2; // Offset: UNKNOWN (object)
+};
+#pragma pack(pop)
+
+
+#pragma pack(push, 1)
+struct _TryShowFakeTeamRecommandHeroGuideArrowCor_d__490 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
     void* __4__this; // Offset: UNKNOWN (object)
@@ -198501,7 +198872,7 @@ struct _TryShowFakeTeamRecommandHeroGuideArrowCor_d__470 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct _RoadProficiencyAutoSelectHero_d__493 : public Il2CppObject {
+struct _RoadProficiencyAutoSelectHero_d__513 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
     void* __4__this; // Offset: UNKNOWN (object)
@@ -198510,14 +198881,14 @@ struct _RoadProficiencyAutoSelectHero_d__493 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass497_0 : public Il2CppObject {
+struct __c__DisplayClass517_0 : public Il2CppObject {
     void* skinValue; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
 
 #pragma pack(push, 1)
-struct _DelayRepositionSkinGrid_d__499 : public Il2CppObject {
+struct _DelayRepositionSkinGrid_d__519 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
     void* __4__this; // Offset: UNKNOWN (object)
@@ -198526,7 +198897,7 @@ struct _DelayRepositionSkinGrid_d__499 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass570_0 : public Il2CppObject {
+struct __c__DisplayClass590_0 : public Il2CppObject {
     void* __4__this; // Offset: UNKNOWN (object)
     void* heroId; // Offset: UNKNOWN (object)
 };
@@ -198534,7 +198905,7 @@ struct __c__DisplayClass570_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct _ShowPrepareState_d__574 : public Il2CppObject {
+struct _ShowPrepareState_d__594 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
     void* __4__this; // Offset: UNKNOWN (object)
@@ -198543,28 +198914,28 @@ struct _ShowPrepareState_d__574 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass581_0 : public Il2CppObject {
+struct __c__DisplayClass601_0 : public Il2CppObject {
     void* obj; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass582_0 : public Il2CppObject {
+struct __c__DisplayClass602_0 : public Il2CppObject {
     void* obj; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass583_0 : public Il2CppObject {
+struct __c__DisplayClass603_0 : public Il2CppObject {
     void* obj; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass599_0 : public Il2CppObject {
+struct __c__DisplayClass619_0 : public Il2CppObject {
     void* __4__this; // Offset: UNKNOWN (object)
     void* str; // Offset: UNKNOWN (object)
     void* bFakeTeamChat; // Offset: UNKNOWN (object)
@@ -198573,7 +198944,7 @@ struct __c__DisplayClass599_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass599_1 : public Il2CppObject {
+struct __c__DisplayClass619_1 : public Il2CppObject {
     void* roomData; // Offset: UNKNOWN (object)
     void* CS___8__locals1; // Offset: UNKNOWN (object)
 };
@@ -198581,7 +198952,7 @@ struct __c__DisplayClass599_1 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass618_0 : public Il2CppObject {
+struct __c__DisplayClass638_0 : public Il2CppObject {
     void* level; // Offset: UNKNOWN (object)
     void* __4__this; // Offset: UNKNOWN (object)
 };
@@ -198589,7 +198960,7 @@ struct __c__DisplayClass618_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass618_1 : public Il2CppObject {
+struct __c__DisplayClass638_1 : public Il2CppObject {
     void* laneIndex; // Offset: UNKNOWN (object)
     void* CS___8__locals1; // Offset: UNKNOWN (object)
 };
@@ -198597,7 +198968,7 @@ struct __c__DisplayClass618_1 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass623_0 : public Il2CppObject {
+struct __c__DisplayClass643_0 : public Il2CppObject {
     void* emojiId; // Offset: UNKNOWN (object)
     void* emojiSprite3d; // Offset: UNKNOWN (object)
     void* effParent; // Offset: UNKNOWN (object)
@@ -198606,7 +198977,7 @@ struct __c__DisplayClass623_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass634_0 : public Il2CppObject {
+struct __c__DisplayClass654_0 : public Il2CppObject {
     void* __4__this; // Offset: UNKNOWN (object)
     void* applyInfo; // Offset: UNKNOWN (object)
 };
@@ -198614,7 +198985,7 @@ struct __c__DisplayClass634_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct _ProtectAniDisApperer_d__673 : public Il2CppObject {
+struct _ProtectAniDisApperer_d__693 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
     void* ani; // Offset: UNKNOWN (object)
@@ -198628,7 +198999,7 @@ struct _ProtectAniDisApperer_d__673 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct _ProtectAniApperer_d__674 : public Il2CppObject {
+struct _ProtectAniApperer_d__694 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
     void* ani; // Offset: UNKNOWN (object)
@@ -198642,14 +199013,14 @@ struct _ProtectAniApperer_d__674 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass728_0 : public Il2CppObject {
+struct __c__DisplayClass748_0 : public Il2CppObject {
     void* voiceInSpeech; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
 
 #pragma pack(push, 1)
-struct _DelayShowGuideArrow_d__745 : public Il2CppObject {
+struct _DelayShowGuideArrow_d__765 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
     void* __4__this; // Offset: UNKNOWN (object)
@@ -198658,7 +199029,7 @@ struct _DelayShowGuideArrow_d__745 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct _DelayCheckCommandHeroGuideArrow_d__752 : public Il2CppObject {
+struct _DelayCheckCommandHeroGuideArrow_d__772 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
     void* __4__this; // Offset: UNKNOWN (object)
@@ -198667,7 +199038,7 @@ struct _DelayCheckCommandHeroGuideArrow_d__752 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct _DelayCheckGuideArrow_d__756 : public Il2CppObject {
+struct _DelayCheckGuideArrow_d__776 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
     void* __4__this; // Offset: UNKNOWN (object)
@@ -198676,7 +199047,7 @@ struct _DelayCheckGuideArrow_d__756 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass774_0 : public Il2CppObject {
+struct __c__DisplayClass794_0 : public Il2CppObject {
     void* __4__this; // Offset: UNKNOWN (object)
     void* repeats; // Offset: UNKNOWN (object)
 };
@@ -198684,7 +199055,7 @@ struct __c__DisplayClass774_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct _ShowNewRoadRepeatWeakGuide_d__779 : public Il2CppObject {
+struct _ShowNewRoadRepeatWeakGuide_d__799 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
     void* __4__this; // Offset: UNKNOWN (object)
@@ -198693,7 +199064,7 @@ struct _ShowNewRoadRepeatWeakGuide_d__779 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct _ShowStudyHeroGuide_d__797 : public Il2CppObject {
+struct _ShowStudyHeroGuide_d__817 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
     void* __4__this; // Offset: UNKNOWN (object)
@@ -198703,7 +199074,7 @@ struct _ShowStudyHeroGuide_d__797 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass805_0 : public Il2CppObject {
+struct __c__DisplayClass825_0 : public Il2CppObject {
     void* __4__this; // Offset: UNKNOWN (object)
     void* selfUI; // Offset: UNKNOWN (object)
     void* __9__3; // Offset: UNKNOWN (object)
@@ -198712,7 +199083,7 @@ struct __c__DisplayClass805_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass810_0 : public Il2CppObject {
+struct __c__DisplayClass830_0 : public Il2CppObject {
     void* __4__this; // Offset: UNKNOWN (object)
     void* playerList; // Offset: UNKNOWN (object)
     void* midPos; // Offset: UNKNOWN (object)
@@ -198721,7 +199092,7 @@ struct __c__DisplayClass810_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct _ShowShareSkinEffectCoroutine_d__810 : public Il2CppObject {
+struct _ShowShareSkinEffectCoroutine_d__830 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
     void* __4__this; // Offset: UNKNOWN (object)
@@ -198732,7 +199103,7 @@ struct _ShowShareSkinEffectCoroutine_d__810 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct _CoShowThankShareSkinTip_d__815 : public Il2CppObject {
+struct _CoShowThankShareSkinTip_d__835 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
 };
@@ -198740,7 +199111,7 @@ struct _CoShowThankShareSkinTip_d__815 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct _CoDisplayShareSkinTip_d__819 : public Il2CppObject {
+struct _CoDisplayShareSkinTip_d__839 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
     void* playerObj; // Offset: UNKNOWN (object)
@@ -198749,7 +199120,7 @@ struct _CoDisplayShareSkinTip_d__819 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct _TryShowRoadBlanceHeroInfoWeakGuideStep1_d__821 : public Il2CppObject {
+struct _TryShowRoadBlanceHeroInfoWeakGuideStep1_d__841 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
     void* __4__this; // Offset: UNKNOWN (object)
@@ -198759,7 +199130,7 @@ struct _TryShowRoadBlanceHeroInfoWeakGuideStep1_d__821 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct _TryShowRoadBlanceHeroInfoWeakGuideStep2_d__822 : public Il2CppObject {
+struct _TryShowRoadBlanceHeroInfoWeakGuideStep2_d__842 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
     void* __4__this; // Offset: UNKNOWN (object)
@@ -198768,7 +199139,7 @@ struct _TryShowRoadBlanceHeroInfoWeakGuideStep2_d__822 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct _Choose_AllNew_UpDown_d__827 : public Il2CppObject {
+struct _Choose_AllNew_UpDown_d__847 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
     void* delay; // Offset: UNKNOWN (object)
@@ -198779,7 +199150,7 @@ struct _Choose_AllNew_UpDown_d__827 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct _TryShowNewUIExpandGuide_d__828 : public Il2CppObject {
+struct _TryShowNewUIExpandGuide_d__848 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
     void* __4__this; // Offset: UNKNOWN (object)
@@ -198788,7 +199159,7 @@ struct _TryShowNewUIExpandGuide_d__828 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct _DelayPlayAudioCor_d__840 : public Il2CppObject {
+struct _DelayPlayAudioCor_d__860 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
     void* milliseconds; // Offset: UNKNOWN (object)
@@ -199041,6 +199412,14 @@ struct UIRankHero : public Il2CppObject {
     void* m_DelayShowHeroListShow; // Offset: UNKNOWN (object)
     void* m_VoiceData; // Offset: UNKNOWN (object)
     void* m_bStartExchangeReceived; // Offset: UNKNOWN (object)
+    void* m_tipIntroVideo; // Offset: UNKNOWN (object)
+    void* m_teachingPushWaitToken; // Offset: UNKNOWN (object)
+    void* m_teachingPushWaitCor; // Offset: UNKNOWN (object)
+    void* m_bHeroInfoTipNewPosSaved; // Offset: UNKNOWN (object)
+    void* m_heroInfoTipNewOrigPosName; // Offset: UNKNOWN (object)
+    void* m_heroInfoTipNewOrigPosTip01; // Offset: UNKNOWN (object)
+    void* m_heroInfoTipNewOrigPosTip02; // Offset: UNKNOWN (object)
+    void* m_heroInfoTipNewOrigPosHead; // Offset: UNKNOWN (object)
     void* _skillIcon; // Offset: UNKNOWN (object)
     void* _skillISelectcon; // Offset: UNKNOWN (object)
     void* _skillSpriteList; // Offset: UNKNOWN (object)
@@ -200038,10 +200417,10 @@ struct __c__DisplayClass27_0 : public Il2CppObject {
 struct __c : public Il2CppObject {
     void* __9; // Offset: UNKNOWN (object)
     void* __9__29_0; // Offset: UNKNOWN (object)
-    void* __9__102_1; // Offset: UNKNOWN (object)
-    void* __9__137_2; // Offset: UNKNOWN (object)
-    void* __9__137_3; // Offset: UNKNOWN (object)
-    void* __9__138_1; // Offset: UNKNOWN (object)
+    void* __9__103_1; // Offset: UNKNOWN (object)
+    void* __9__138_2; // Offset: UNKNOWN (object)
+    void* __9__138_3; // Offset: UNKNOWN (object)
+    void* __9__139_1; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
@@ -200091,7 +200470,7 @@ struct __c__DisplayClass66_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass76_0 : public Il2CppObject {
+struct __c__DisplayClass77_0 : public Il2CppObject {
     void* __4__this; // Offset: UNKNOWN (object)
     void* roomData; // Offset: UNKNOWN (object)
     void* chooserUI; // Offset: UNKNOWN (object)
@@ -200100,7 +200479,7 @@ struct __c__DisplayClass76_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass102_0 : public Il2CppObject {
+struct __c__DisplayClass103_0 : public Il2CppObject {
     void* emojiId; // Offset: UNKNOWN (object)
     void* uiInfo; // Offset: UNKNOWN (object)
 };
@@ -200108,7 +200487,7 @@ struct __c__DisplayClass102_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass111_0 : public Il2CppObject {
+struct __c__DisplayClass112_0 : public Il2CppObject {
     void* __4__this; // Offset: UNKNOWN (object)
     void* iTargetUid; // Offset: UNKNOWN (object)
     void* req; // Offset: UNKNOWN (object)
@@ -200119,7 +200498,7 @@ struct __c__DisplayClass111_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass111_1 : public Il2CppObject {
+struct __c__DisplayClass112_1 : public Il2CppObject {
     void* uiInfo; // Offset: UNKNOWN (object)
     void* otherInfo; // Offset: UNKNOWN (object)
     void* CS___8__locals1; // Offset: UNKNOWN (object)
@@ -200128,7 +200507,7 @@ struct __c__DisplayClass111_1 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass111_2 : public Il2CppObject {
+struct __c__DisplayClass112_2 : public Il2CppObject {
     void* laneIdx; // Offset: UNKNOWN (object)
     void* levelStyle; // Offset: UNKNOWN (object)
     void* CS___8__locals2; // Offset: UNKNOWN (object)
@@ -200137,7 +200516,7 @@ struct __c__DisplayClass111_2 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass111_3 : public Il2CppObject {
+struct __c__DisplayClass112_3 : public Il2CppObject {
     void* remaingSlider; // Offset: UNKNOWN (object)
     void* CS___8__locals3; // Offset: UNKNOWN (object)
 };
@@ -200145,7 +200524,7 @@ struct __c__DisplayClass111_3 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass112_0 : public Il2CppObject {
+struct __c__DisplayClass113_0 : public Il2CppObject {
     void* reqInfo; // Offset: UNKNOWN (object)
     void* __4__this; // Offset: UNKNOWN (object)
     void* lUid; // Offset: UNKNOWN (object)
@@ -200154,7 +200533,7 @@ struct __c__DisplayClass112_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass137_0 : public Il2CppObject {
+struct __c__DisplayClass138_0 : public Il2CppObject {
     void* __4__this; // Offset: UNKNOWN (object)
     void* playerList; // Offset: UNKNOWN (object)
     void* midPos; // Offset: UNKNOWN (object)
@@ -200163,7 +200542,7 @@ struct __c__DisplayClass137_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass138_0 : public Il2CppObject {
+struct __c__DisplayClass139_0 : public Il2CppObject {
     void* skinId; // Offset: UNKNOWN (object)
     void* chooserUI; // Offset: UNKNOWN (object)
     void* __4__this; // Offset: UNKNOWN (object)
@@ -200303,27 +200682,6 @@ struct SdpSaveData : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass138_0 : public Il2CppObject {
-    void* iPos; // Offset: UNKNOWN (object)
-};
-#pragma pack(pop)
-
-
-#pragma pack(push, 1)
-struct __c__DisplayClass140_0 : public Il2CppObject {
-    void* lUid; // Offset: UNKNOWN (object)
-};
-#pragma pack(pop)
-
-
-#pragma pack(push, 1)
-struct __c__DisplayClass141_0 : public Il2CppObject {
-    void* lUid; // Offset: UNKNOWN (object)
-};
-#pragma pack(pop)
-
-
-#pragma pack(push, 1)
 struct __c__DisplayClass146_0 : public Il2CppObject {
     void* iPos; // Offset: UNKNOWN (object)
 };
@@ -200331,14 +200689,35 @@ struct __c__DisplayClass146_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass151_0 : public Il2CppObject {
+struct __c__DisplayClass148_0 : public Il2CppObject {
+    void* lUid; // Offset: UNKNOWN (object)
+};
+#pragma pack(pop)
+
+
+#pragma pack(push, 1)
+struct __c__DisplayClass149_0 : public Il2CppObject {
+    void* lUid; // Offset: UNKNOWN (object)
+};
+#pragma pack(pop)
+
+
+#pragma pack(push, 1)
+struct __c__DisplayClass154_0 : public Il2CppObject {
     void* iPos; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
 
 #pragma pack(push, 1)
-struct _HideFristSelect_d__165 : public Il2CppObject {
+struct __c__DisplayClass159_0 : public Il2CppObject {
+    void* iPos; // Offset: UNKNOWN (object)
+};
+#pragma pack(pop)
+
+
+#pragma pack(push, 1)
+struct _HideFristSelect_d__173 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
     void* tips; // Offset: UNKNOWN (object)
@@ -200347,7 +200726,7 @@ struct _HideFristSelect_d__165 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct _CloseMatchUI_d__174 : public Il2CppObject {
+struct _CloseMatchUI_d__182 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
     void* __4__this; // Offset: UNKNOWN (object)
@@ -200356,7 +200735,7 @@ struct _CloseMatchUI_d__174 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct _ClosePlayMatchigAni_d__176 : public Il2CppObject {
+struct _ClosePlayMatchigAni_d__184 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
 };
@@ -200364,7 +200743,7 @@ struct _ClosePlayMatchigAni_d__176 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass193_0 : public Il2CppObject {
+struct __c__DisplayClass201_0 : public Il2CppObject {
     void* __4__this; // Offset: UNKNOWN (object)
     void* myUid; // Offset: UNKNOWN (object)
     void* roomData; // Offset: UNKNOWN (object)
@@ -200375,13 +200754,13 @@ struct __c__DisplayClass193_0 : public Il2CppObject {
 #pragma pack(push, 1)
 struct __c : public Il2CppObject {
     void* __9; // Offset: UNKNOWN (object)
-    void* __9__200_0; // Offset: UNKNOWN (object)
+    void* __9__208_0; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
 
 #pragma pack(push, 1)
-struct _DelayShowBpEffect_d__200 : public Il2CppObject {
+struct _DelayShowBpEffect_d__208 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
     void* __4__this; // Offset: UNKNOWN (object)
@@ -200391,7 +200770,7 @@ struct _DelayShowBpEffect_d__200 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct _bMainThreadLuaResume_d__201 : public Il2CppObject {
+struct _bMainThreadLuaResume_d__209 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
     void* __4__this; // Offset: UNKNOWN (object)
@@ -200400,7 +200779,7 @@ struct _bMainThreadLuaResume_d__201 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct _UpdateSeasonalRotationGameplayAnimation_d__211 : public Il2CppObject {
+struct _UpdateSeasonalRotationGameplayAnimation_d__219 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
     void* clip; // Offset: UNKNOWN (object)
@@ -200412,7 +200791,7 @@ struct _UpdateSeasonalRotationGameplayAnimation_d__211 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct _ActiveUIShowCor_d__225 : public Il2CppObject {
+struct _ActiveUIShowCor_d__233 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
     void* __4__this; // Offset: UNKNOWN (object)
@@ -200425,7 +200804,7 @@ struct _ActiveUIShowCor_d__225 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct _PlayHeroNameSound_d__264 : public Il2CppObject {
+struct _PlayHeroNameSound_d__272 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
     void* time; // Offset: UNKNOWN (object)
@@ -200435,7 +200814,7 @@ struct _PlayHeroNameSound_d__264 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __CoDelayAIShortcutsSend_d__276 : public Il2CppObject {
+struct __CoDelayAIShortcutsSend_d__284 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
     void* delay; // Offset: UNKNOWN (object)
@@ -200446,7 +200825,7 @@ struct __CoDelayAIShortcutsSend_d__276 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass281_0 : public Il2CppObject {
+struct __c__DisplayClass289_0 : public Il2CppObject {
     void* key; // Offset: UNKNOWN (object)
     void* __4__this; // Offset: UNKNOWN (object)
 };
@@ -200454,7 +200833,7 @@ struct __c__DisplayClass281_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct _ActiveChooseLanCor_d__315 : public Il2CppObject {
+struct _ActiveChooseLanCor_d__323 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
     void* __4__this; // Offset: UNKNOWN (object)
@@ -200464,7 +200843,7 @@ struct _ActiveChooseLanCor_d__315 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct _CloseLaneCoroutine_d__319 : public Il2CppObject {
+struct _CloseLaneCoroutine_d__327 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
     void* __4__this; // Offset: UNKNOWN (object)
@@ -200473,7 +200852,7 @@ struct _CloseLaneCoroutine_d__319 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct _ToBanTogetherCoroutine_d__320 : public Il2CppObject {
+struct _ToBanTogetherCoroutine_d__328 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
     void* __4__this; // Offset: UNKNOWN (object)
@@ -200482,7 +200861,7 @@ struct _ToBanTogetherCoroutine_d__320 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct _PlayBanTogetherToPickEffect_d__323 : public Il2CppObject {
+struct _PlayBanTogetherToPickEffect_d__331 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
     void* isDelay; // Offset: UNKNOWN (object)
@@ -200493,7 +200872,7 @@ struct _PlayBanTogetherToPickEffect_d__323 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct _DelayCloseLane_d__336 : public Il2CppObject {
+struct _DelayCloseLane_d__344 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
 };
@@ -200501,7 +200880,7 @@ struct _DelayCloseLane_d__336 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct _RefreshEnemyBanInfo_d__341 : public Il2CppObject {
+struct _RefreshEnemyBanInfo_d__349 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
     void* __4__this; // Offset: UNKNOWN (object)
@@ -200515,7 +200894,7 @@ struct _RefreshEnemyBanInfo_d__341 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass409_0 : public Il2CppObject {
+struct __c__DisplayClass417_0 : public Il2CppObject {
     void* parent; // Offset: UNKNOWN (object)
     void* req; // Offset: UNKNOWN (object)
 };
@@ -200523,21 +200902,21 @@ struct __c__DisplayClass409_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass415_0 : public Il2CppObject {
+struct __c__DisplayClass423_0 : public Il2CppObject {
     void* iPos; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass424_0 : public Il2CppObject {
+struct __c__DisplayClass432_0 : public Il2CppObject {
     void* iPos; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass437_0 : public Il2CppObject {
+struct __c__DisplayClass445_0 : public Il2CppObject {
     void* __4__this; // Offset: UNKNOWN (object)
     void* str; // Offset: UNKNOWN (object)
 };
@@ -200545,7 +200924,7 @@ struct __c__DisplayClass437_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass437_1 : public Il2CppObject {
+struct __c__DisplayClass445_1 : public Il2CppObject {
     void* roomData; // Offset: UNKNOWN (object)
     void* CS___8__locals1; // Offset: UNKNOWN (object)
 };
@@ -200553,7 +200932,7 @@ struct __c__DisplayClass437_1 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass448_0 : public Il2CppObject {
+struct __c__DisplayClass456_0 : public Il2CppObject {
     void* uid; // Offset: UNKNOWN (object)
     void* __4__this; // Offset: UNKNOWN (object)
 };
@@ -200561,7 +200940,7 @@ struct __c__DisplayClass448_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass454_0 : public Il2CppObject {
+struct __c__DisplayClass462_0 : public Il2CppObject {
     void* __4__this; // Offset: UNKNOWN (object)
     void* roadIndex; // Offset: UNKNOWN (object)
 };
@@ -200569,21 +200948,21 @@ struct __c__DisplayClass454_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass472_0 : public Il2CppObject {
+struct __c__DisplayClass480_0 : public Il2CppObject {
     void* uid; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass472_1 : public Il2CppObject {
+struct __c__DisplayClass480_1 : public Il2CppObject {
     void* uid; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass476_0 : public Il2CppObject {
+struct __c__DisplayClass484_0 : public Il2CppObject {
     void* ulReqUid; // Offset: UNKNOWN (object)
     void* ulAckUid; // Offset: UNKNOWN (object)
 };
@@ -200591,7 +200970,7 @@ struct __c__DisplayClass476_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct _RobotAutoBan_d__498 : public Il2CppObject {
+struct _RobotAutoBan_d__506 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
 };
@@ -200599,20 +200978,7 @@ struct _RobotAutoBan_d__498 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct _ShowBanningEnumEX_d__500 : public Il2CppObject {
-    void* __1__state; // Offset: UNKNOWN (object)
-    void* __2__current; // Offset: UNKNOWN (object)
-    void* leaderList; // Offset: UNKNOWN (object)
-    void* __4__this; // Offset: UNKNOWN (object)
-    void* iTime; // Offset: UNKNOWN (object)
-    void* _bSame_5__2; // Offset: UNKNOWN (object)
-    void* _stateLabel_5__3; // Offset: UNKNOWN (object)
-};
-#pragma pack(pop)
-
-
-#pragma pack(push, 1)
-struct _ShowBanningEnum_d__501 : public Il2CppObject {
+struct _ShowBanningEnumEX_d__508 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
     void* leaderList; // Offset: UNKNOWN (object)
@@ -200625,7 +200991,20 @@ struct _ShowBanningEnum_d__501 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct _ShowTogetherBanningEnum_d__503 : public Il2CppObject {
+struct _ShowBanningEnum_d__509 : public Il2CppObject {
+    void* __1__state; // Offset: UNKNOWN (object)
+    void* __2__current; // Offset: UNKNOWN (object)
+    void* leaderList; // Offset: UNKNOWN (object)
+    void* __4__this; // Offset: UNKNOWN (object)
+    void* iTime; // Offset: UNKNOWN (object)
+    void* _bSame_5__2; // Offset: UNKNOWN (object)
+    void* _stateLabel_5__3; // Offset: UNKNOWN (object)
+};
+#pragma pack(pop)
+
+
+#pragma pack(push, 1)
+struct _ShowTogetherBanningEnum_d__511 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
     void* __4__this; // Offset: UNKNOWN (object)
@@ -200635,7 +201014,7 @@ struct _ShowTogetherBanningEnum_d__503 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct _RobotAutoPick_d__509 : public Il2CppObject {
+struct _RobotAutoPick_d__517 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
 };
@@ -200643,7 +201022,7 @@ struct _RobotAutoPick_d__509 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct _ShowTogetherPickingEnum_d__512 : public Il2CppObject {
+struct _ShowTogetherPickingEnum_d__520 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
     void* leaderList; // Offset: UNKNOWN (object)
@@ -200654,7 +201033,7 @@ struct _ShowTogetherPickingEnum_d__512 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct _ShowPickingEnumEx_d__514 : public Il2CppObject {
+struct _ShowPickingEnumEx_d__522 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
     void* leaderList; // Offset: UNKNOWN (object)
@@ -200666,7 +201045,7 @@ struct _ShowPickingEnumEx_d__514 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct _ShowPickingEnum_d__515 : public Il2CppObject {
+struct _ShowPickingEnum_d__523 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
     void* leaderList; // Offset: UNKNOWN (object)
@@ -200678,7 +201057,7 @@ struct _ShowPickingEnum_d__515 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass521_0 : public Il2CppObject {
+struct __c__DisplayClass529_0 : public Il2CppObject {
     void* bSame; // Offset: UNKNOWN (object)
     void* __4__this; // Offset: UNKNOWN (object)
     void* pare; // Offset: UNKNOWN (object)
@@ -200688,7 +201067,7 @@ struct __c__DisplayClass521_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct _ShowChangeHeroEnum_d__528 : public Il2CppObject {
+struct _ShowChangeHeroEnum_d__536 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
     void* __4__this; // Offset: UNKNOWN (object)
@@ -200697,7 +201076,7 @@ struct _ShowChangeHeroEnum_d__528 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct _WaitCustomEnd_d__563 : public Il2CppObject {
+struct _WaitCustomEnd_d__571 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
     void* __4__this; // Offset: UNKNOWN (object)
@@ -200706,7 +201085,7 @@ struct _WaitCustomEnd_d__563 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct _AutoBanHero_d__564 : public Il2CppObject {
+struct _AutoBanHero_d__572 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
     void* __4__this; // Offset: UNKNOWN (object)
@@ -200715,7 +201094,7 @@ struct _AutoBanHero_d__564 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct _AutoPickSelfHero_d__565 : public Il2CppObject {
+struct _AutoPickSelfHero_d__573 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
     void* __4__this; // Offset: UNKNOWN (object)
@@ -200724,7 +201103,7 @@ struct _AutoPickSelfHero_d__565 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass597_0 : public Il2CppObject {
+struct __c__DisplayClass605_0 : public Il2CppObject {
     void* __4__this; // Offset: UNKNOWN (object)
     void* repeats; // Offset: UNKNOWN (object)
 };
@@ -200732,7 +201111,7 @@ struct __c__DisplayClass597_0 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct _CoShowThankShareSkinTip_d__619 : public Il2CppObject {
+struct _CoShowThankShareSkinTip_d__627 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
     void* __4__this; // Offset: UNKNOWN (object)
@@ -200741,11 +201120,23 @@ struct _CoShowThankShareSkinTip_d__619 : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct _CoDisplayShareSkinTip_d__624 : public Il2CppObject {
+struct _CoDisplayShareSkinTip_d__632 : public Il2CppObject {
     void* __1__state; // Offset: UNKNOWN (object)
     void* __2__current; // Offset: UNKNOWN (object)
     void* __4__this; // Offset: UNKNOWN (object)
     void* playerInfo; // Offset: UNKNOWN (object)
+};
+#pragma pack(pop)
+
+
+#pragma pack(push, 1)
+struct _WaitTeachingPushThenRefreshTipVideo_d__637 : public Il2CppObject {
+    void* __1__state; // Offset: UNKNOWN (object)
+    void* __2__current; // Offset: UNKNOWN (object)
+    void* __4__this; // Offset: UNKNOWN (object)
+    void* waitToken; // Offset: UNKNOWN (object)
+    void* heroId; // Offset: UNKNOWN (object)
+    void* _elapsed_5__2; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
@@ -206722,7 +207113,7 @@ struct UISystemSetupPrivacyPage : public Il2CppObject {
 #pragma pack(push, 1)
 struct __c : public Il2CppObject {
     void* __9; // Offset: UNKNOWN (object)
-    void* __9__105_0; // Offset: UNKNOWN (object)
+    void* __9__107_0; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
@@ -208540,6 +208931,30 @@ struct UpdateWidget : public Il2CppObject {
     void* _widget; // Offset: UNKNOWN (object)
     void* _anim; // Offset: UNKNOWN (object)
     void* _expandBtn; // Offset: UNKNOWN (object)
+};
+#pragma pack(pop)
+
+
+#pragma pack(push, 1)
+struct UIHeroInformationTeachingPushComp : public Il2CppObject {
+    void* m_host; // Offset: UNKNOWN (object)
+    void* m_uiVideo; // Offset: UNKNOWN (object)
+    void* m_waitCoroutine; // Offset: UNKNOWN (object)
+    void* m_waitToken; // Offset: UNKNOWN (object)
+    void* m_lastHeroId; // Offset: UNKNOWN (object)
+    void* m_bRequestSentForCurrentHero; // Offset: UNKNOWN (object)
+};
+#pragma pack(pop)
+
+
+#pragma pack(push, 1)
+struct _WaitRecommendThenApply_d__9 : public Il2CppObject {
+    void* __1__state; // Offset: UNKNOWN (object)
+    void* __2__current; // Offset: UNKNOWN (object)
+    void* waitToken; // Offset: UNKNOWN (object)
+    void* __4__this; // Offset: UNKNOWN (object)
+    void* heroId; // Offset: UNKNOWN (object)
+    void* _elapsed_5__2; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
@@ -214340,6 +214755,8 @@ struct UI_BattleLoadingItem_2025UI : public Il2CppObject {
     void* m_Sprite_Opponent_Finish; // Offset: UNKNOWN (object)
     void* m_Button_ChuoChuo; // Offset: UNKNOWN (object)
     void* m_ChuoChuoDisplayNode; // Offset: UNKNOWN (object)
+    void* m_Button_HeroTutorial; // Offset: UNKNOWN (object)
+    void* m_Button_HeroDianji; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
@@ -214497,6 +214914,7 @@ struct UI_BattleLoadingUI : public Il2CppObject {
     void* m_DeepSea_TipsPos; // Offset: UNKNOWN (object)
     void* m_DeepSeaBg; // Offset: UNKNOWN (object)
     void* m_DisOrderBG; // Offset: UNKNOWN (object)
+    void* m_IntroduceVideo_SmallPos; // Offset: UNKNOWN (object)
     void* m_NewSurvivalModeLoading; // Offset: UNKNOWN (object)
     void* m_NewRougeLoading; // Offset: UNKNOWN (object)
     void* m_GuideLoading; // Offset: UNKNOWN (object)
@@ -215643,6 +216061,7 @@ struct UI_ChatUI : public Il2CppObject {
     void* m_Button_Tips; // Offset: UNKNOWN (object)
     void* m_Button_Lang; // Offset: UNKNOWN (object)
     void* m_Label_YourLang; // Offset: UNKNOWN (object)
+    void* m_PPTUNAS_Tag; // Offset: UNKNOWN (object)
     void* m_UnreadShow; // Offset: UNKNOWN (object)
     void* m_Button_UnreadShow; // Offset: UNKNOWN (object)
     void* m_Label_MessageNum; // Offset: UNKNOWN (object)
@@ -216377,6 +216796,7 @@ struct UI_ChooseHeroBPUI : public Il2CppObject {
     void* m_Sprite_BanIcon09_race; // Offset: UNKNOWN (object)
     void* m_Sprite_BanHero09Lock_race; // Offset: UNKNOWN (object)
     void* m_Sprite_BanDone09_race; // Offset: UNKNOWN (object)
+    void* m_IntroduceVideo_SmallPos; // Offset: UNKNOWN (object)
     void* m_TeamName01; // Offset: UNKNOWN (object)
     void* m_TeamName02; // Offset: UNKNOWN (object)
     void* m_BPSuspend; // Offset: UNKNOWN (object)
@@ -216541,8 +216961,9 @@ struct UI_ChooseHeroBPUI : public Il2CppObject {
     void* m_Label_HeroSeasonalPoolPopupInfo; // Offset: UNKNOWN (object)
     void* m_Label_HeroSeasonalPoolPopupInfo_2; // Offset: UNKNOWN (object)
     void* m_Reward_SeasonalHeroPool; // Offset: UNKNOWN (object)
-    void* m_Sprite_HeroSeasonal_Icon1; // Offset: UNKNOWN (object)
     void* m_Label_HeroSeasonal_Icon1; // Offset: UNKNOWN (object)
+    void* m_Sprite_HeroSeasonal_Icon1; // Offset: UNKNOWN (object)
+    void* m_Quality_Item; // Offset: UNKNOWN (object)
     void* m_Grid_Reward_SeasonalHeroPool; // Offset: UNKNOWN (object)
     void* m_zLabel_HeroSeasonalPoolPopupInfo; // Offset: UNKNOWN (object)
     void* m_PrepareWar; // Offset: UNKNOWN (object)
@@ -216830,6 +217251,7 @@ struct UI_ChooseHeroBPUI : public Il2CppObject {
     void* m_Button_ShareSkinBP; // Offset: UNKNOWN (object)
     void* m_Button_ShareThankBP; // Offset: UNKNOWN (object)
     void* m_Tag; // Offset: UNKNOWN (object)
+    void* m_Mutual; // Offset: UNKNOWN (object)
     void* m_Grid_Team01; // Offset: UNKNOWN (object)
     void* m_BanList01_race; // Offset: UNKNOWN (object)
     void* m_BanHero01_race; // Offset: UNKNOWN (object)
@@ -217180,6 +217602,7 @@ struct UI_ChooseHeroUI : public Il2CppObject {
     void* m_Sprite_LightPackShow; // Offset: UNKNOWN (object)
     void* m_Sprite_BigMapBgBlack; // Offset: UNKNOWN (object)
     void* m_Table_SkinLayout; // Offset: UNKNOWN (object)
+    void* m_IntroduceVideo_SmallPos; // Offset: UNKNOWN (object)
     void* m_LEFT; // Offset: UNKNOWN (object)
     void* m_ViewVictory; // Offset: UNKNOWN (object)
     void* m_CountDown; // Offset: UNKNOWN (object)
@@ -218026,7 +218449,7 @@ struct UI_ChooseHeroUI : public Il2CppObject {
 #pragma pack(push, 1)
 struct __c : public Il2CppObject {
     void* __9; // Offset: UNKNOWN (object)
-    void* __9__897_0; // Offset: UNKNOWN (object)
+    void* __9__943_0; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
@@ -221002,6 +221425,21 @@ struct UI_HeroInformationUI : public Il2CppObject {
     void* m_Label_TipsInfor01; // Offset: UNKNOWN (object)
     void* m_VideoTips02; // Offset: UNKNOWN (object)
     void* m_Label_TipsInfor02; // Offset: UNKNOWN (object)
+    void* m_IntroduceVideo_HeroInformation; // Offset: UNKNOWN (object)
+    void* m_Sprite_IntroduceVideo_cover; // Offset: UNKNOWN (object)
+    void* m_Sprite_IntroduceVideoMask; // Offset: UNKNOWN (object)
+    void* m_Button_PlayIntroduceVideo; // Offset: UNKNOWN (object)
+    void* m_Button_Stop_IntroduceVideo; // Offset: UNKNOWN (object)
+    void* m_Button_PlayDownload_IntroduceVideo; // Offset: UNKNOWN (object)
+    void* m_Label_ProgressNum_IntroduceVideo; // Offset: UNKNOWN (object)
+    void* m_Texture_IntroduceVideo; // Offset: UNKNOWN (object)
+    void* m_Button_Zoom_IntroduceVideo; // Offset: UNKNOWN (object)
+    void* m_Label_NewVideo_IntroduceVideo; // Offset: UNKNOWN (object)
+    void* m_Button_Progress_IntroduceVideo; // Offset: UNKNOWN (object)
+    void* m_Label_IntroduceVideo_Time; // Offset: UNKNOWN (object)
+    void* m_zLabel_IntroduceVideo_Loading; // Offset: UNKNOWN (object)
+    void* m_IntroduceVideo_SkillNew_Title; // Offset: UNKNOWN (object)
+    void* m_Label_IntroduceVideo_SkillNew_Title; // Offset: UNKNOWN (object)
     void* m_WishList; // Offset: UNKNOWN (object)
     void* m_Sprite_wish; // Offset: UNKNOWN (object)
     void* m_Label_numbers; // Offset: UNKNOWN (object)
@@ -221160,6 +221598,7 @@ struct UI_HeroInformationUI : public Il2CppObject {
     void* m_GuideText; // Offset: UNKNOWN (object)
     void* m_button_video_play; // Offset: UNKNOWN (object)
     void* m_Sprite_play; // Offset: UNKNOWN (object)
+    void* m_IntroduceVideo_SmallPos; // Offset: UNKNOWN (object)
     void* m_AddDownloadTip; // Offset: UNKNOWN (object)
     void* m_Label_AddDownloadTip; // Offset: UNKNOWN (object)
     void* m_TL_Group; // Offset: UNKNOWN (object)
@@ -221372,6 +221811,72 @@ struct UI_HolyBgUI : public Il2CppObject {
     void* m_Sprite_LeftBg; // Offset: UNKNOWN (object)
     void* m_Sprite_RightBg; // Offset: UNKNOWN (object)
     void* m_Sprite_ButtomBg; // Offset: UNKNOWN (object)
+};
+#pragma pack(pop)
+
+
+#pragma pack(push, 1)
+struct UI_IntroduceVideo_Small_addUI : public Il2CppObject {
+    void* m_view; // Offset: UNKNOWN (object)
+    void* m_sprite_skill; // Offset: UNKNOWN (object)
+    void* m_button_video_play; // Offset: UNKNOWN (object)
+    void* m_Sprite_play; // Offset: UNKNOWN (object)
+    void* m_Button_WindowFull; // Offset: UNKNOWN (object)
+    void* m_Btn_WindowClose; // Offset: UNKNOWN (object)
+    void* m_skill_video_Info; // Offset: UNKNOWN (object)
+    void* m_Button_Play; // Offset: UNKNOWN (object)
+    void* m_Button_Play01; // Offset: UNKNOWN (object)
+    void* m_Progress; // Offset: UNKNOWN (object)
+    void* m_Time; // Offset: UNKNOWN (object)
+    void* m_Label_Time; // Offset: UNKNOWN (object)
+    void* m_Label_Time02; // Offset: UNKNOWN (object)
+    void* m_movie; // Offset: UNKNOWN (object)
+    void* m_Button_Replay; // Offset: UNKNOWN (object)
+    void* m_Label_Replay; // Offset: UNKNOWN (object)
+    void* m_movie_cover; // Offset: UNKNOWN (object)
+    void* m_sprite_movie_cover; // Offset: UNKNOWN (object)
+};
+#pragma pack(pop)
+
+
+#pragma pack(push, 1)
+struct UI_IntroduceVideo_addUI : public Il2CppObject {
+    void* m_View; // Offset: UNKNOWN (object)
+    void* m_Video_Play; // Offset: UNKNOWN (object)
+    void* m_PopUp_Bg_Level1; // Offset: UNKNOWN (object)
+    void* m_Button_Touch; // Offset: UNKNOWN (object)
+    void* m_STATIC_Sprite_Stop; // Offset: UNKNOWN (object)
+    void* m_STATIC_Sprite_Play; // Offset: UNKNOWN (object)
+    void* m_Texture_Video; // Offset: UNKNOWN (object)
+    void* m_Slider; // Offset: UNKNOWN (object)
+    void* m_Button_Close; // Offset: UNKNOWN (object)
+    void* m_Label_VideoTime; // Offset: UNKNOWN (object)
+    void* m_Button_Zoom; // Offset: UNKNOWN (object)
+    void* m_LoadingVideo; // Offset: UNKNOWN (object)
+    void* m_STATIC_Sprite_Mask02; // Offset: UNKNOWN (object)
+    void* m_Sprite_VideoShow; // Offset: UNKNOWN (object)
+    void* m_Button_PlayNewBig; // Offset: UNKNOWN (object)
+    void* m_Button_Stop; // Offset: UNKNOWN (object)
+    void* m_Button_PlayDownload; // Offset: UNKNOWN (object)
+    void* m_Label_NewVideo; // Offset: UNKNOWN (object)
+    void* m_Button_small; // Offset: UNKNOWN (object)
+    void* m_DemonstrationEvaluatePop; // Offset: UNKNOWN (object)
+    void* m_STATIC_Sprite_Mask; // Offset: UNKNOWN (object)
+    void* m_Grid_Button; // Offset: UNKNOWN (object)
+    void* m_Button_Replay; // Offset: UNKNOWN (object)
+    void* m_Label_Replay; // Offset: UNKNOWN (object)
+    void* m_Button_Practice; // Offset: UNKNOWN (object)
+    void* m_GroupEvaluate; // Offset: UNKNOWN (object)
+    void* m_STATIC_Sprite_Bg; // Offset: UNKNOWN (object)
+    void* m_Button_No; // Offset: UNKNOWN (object)
+    void* m_Button_NotSure; // Offset: UNKNOWN (object)
+    void* m_Button_Yes; // Offset: UNKNOWN (object)
+    void* m_Button_OpenClose; // Offset: UNKNOWN (object)
+    void* m_Button_close; // Offset: UNKNOWN (object)
+    void* m_Button_open; // Offset: UNKNOWN (object)
+    void* m_Sprite_Bg_ButtonCloseOpen; // Offset: UNKNOWN (object)
+    void* m_Waiting; // Offset: UNKNOWN (object)
+    void* m_CommonBg; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
@@ -225124,6 +225629,7 @@ struct UI_SystemSetup_PrivacyUI : public Il2CppObject {
     void* m_Button_ChatOpen; // Offset: UNKNOWN (object)
     void* m_Button_ChatClose; // Offset: UNKNOWN (object)
     void* m_Sprite_Chat; // Offset: UNKNOWN (object)
+    void* m_Sprite_ChatDisable; // Offset: UNKNOWN (object)
     void* m_PrivacyTeacher; // Offset: UNKNOWN (object)
     void* m_zLabel_Teacher; // Offset: UNKNOWN (object)
     void* m_Button_TeacherOpen; // Offset: UNKNOWN (object)
@@ -225174,6 +225680,16 @@ struct UI_SystemSetup_PrivacyUI : public Il2CppObject {
     void* m_Button_PrivacyTeamupGroupOpen; // Offset: UNKNOWN (object)
     void* m_Button_PrivacyTeamupGroupClose; // Offset: UNKNOWN (object)
     void* m_Sprite_PrivacyTeamupGroup; // Offset: UNKNOWN (object)
+    void* m_PrivacyRecommend_AddFriend; // Offset: UNKNOWN (object)
+    void* m_zLabel_AddFriend; // Offset: UNKNOWN (object)
+    void* m_Button_AddFriendOpen; // Offset: UNKNOWN (object)
+    void* m_Button_AddFriendClose; // Offset: UNKNOWN (object)
+    void* m_Sprite_AddFriend; // Offset: UNKNOWN (object)
+    void* m_PrivacyRecommendPlayerFollow; // Offset: UNKNOWN (object)
+    void* m_zLabel_RecommendPlayerFollow; // Offset: UNKNOWN (object)
+    void* m_Button_RecommendPlayerFollowOpen; // Offset: UNKNOWN (object)
+    void* m_Button_RecommendPlayerFollowClose; // Offset: UNKNOWN (object)
+    void* m_Sprite_RecommendPlayerFollow; // Offset: UNKNOWN (object)
     void* m_PrivacyGroup; // Offset: UNKNOWN (object)
     void* m_Button_PrivacyGroup; // Offset: UNKNOWN (object)
     void* m_zLabel_PrivacyGroup; // Offset: UNKNOWN (object)
@@ -225223,21 +225739,11 @@ struct UI_SystemSetup_PrivacyUI : public Il2CppObject {
     void* m_Button_FriendPushClose; // Offset: UNKNOWN (object)
     void* m_Sprite_FriendPushShow; // Offset: UNKNOWN (object)
     void* m_Sprite_NewSetting; // Offset: UNKNOWN (object)
-    void* m_PrivacyRecommendPlayerFollow; // Offset: UNKNOWN (object)
-    void* m_zLabel_RecommendPlayerFollow; // Offset: UNKNOWN (object)
-    void* m_Button_RecommendPlayerFollowOpen; // Offset: UNKNOWN (object)
-    void* m_Button_RecommendPlayerFollowClose; // Offset: UNKNOWN (object)
-    void* m_Sprite_RecommendPlayerFollow; // Offset: UNKNOWN (object)
     void* m_PrivacyFriendListTop; // Offset: UNKNOWN (object)
     void* m_zLabel_FriendListTop; // Offset: UNKNOWN (object)
     void* m_Button_FriendListTopOpen; // Offset: UNKNOWN (object)
     void* m_Button_FriendListTopClose; // Offset: UNKNOWN (object)
     void* m_Sprite_FriendListTop; // Offset: UNKNOWN (object)
-    void* m_PrivacyRecommend_AddFriend; // Offset: UNKNOWN (object)
-    void* m_zLabel_AddFriend; // Offset: UNKNOWN (object)
-    void* m_Button_AddFriendOpen; // Offset: UNKNOWN (object)
-    void* m_Button_AddFriendClose; // Offset: UNKNOWN (object)
-    void* m_Sprite_AddFriend; // Offset: UNKNOWN (object)
     void* m_PrivacyHideVipTag; // Offset: UNKNOWN (object)
     void* m_zLabel_HideVipTag; // Offset: UNKNOWN (object)
     void* m_Button_HideVipTagOpen; // Offset: UNKNOWN (object)
@@ -229708,7 +230214,7 @@ struct OreintationChangedDelegate : public Il2CppObject {
 
 
 #pragma pack(push, 1)
-struct __c__DisplayClass131_0 : public Il2CppObject {
+struct __c__DisplayClass132_0 : public Il2CppObject {
     void* handler; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
@@ -229718,6 +230224,14 @@ struct __c__DisplayClass131_0 : public Il2CppObject {
 struct com_onevcat_uniwebview3_UniWebViewInterface : public Il2CppObject {
     void* plugin; // Offset: UNKNOWN (object)
     void* correctPlatform; // Offset: UNKNOWN (object)
+};
+#pragma pack(pop)
+
+
+#pragma pack(push, 1)
+struct __c__DisplayClass69_0 : public Il2CppObject {
+    void* dialogName; // Offset: UNKNOWN (object)
+    void* argColor; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
@@ -249284,6 +249798,7 @@ struct MTTDProto_BattlePlayerInfo : public Il2CppObject {
     void* bHeroCollectAllSkin; // Offset: UNKNOWN (object)
     void* bCanUseGm; // Offset: UNKNOWN (object)
     void* sBehavicTreeId; // Offset: UNKNOWN (object)
+    void* bIsYoung; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
@@ -249519,6 +250034,7 @@ struct MTTDProto_BattlePlayerInfo4BP : public Il2CppObject {
     void* stWearInfo; // Offset: UNKNOWN (object)
     void* bRoadAchieveStyleFirst; // Offset: UNKNOWN (object)
     void* bRoadAchieveStyleRelative; // Offset: UNKNOWN (object)
+    void* bIsYoung; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
@@ -259999,6 +260515,8 @@ struct MTTDProto_CmdId_Game : public Il2CppObject {
     void* CmdId_Set_BanTeamInvite_SC; // Offset: UNKNOWN (object)
     void* CmdId_Net_UpdateMNetConfig_CS; // Offset: UNKNOWN (object)
     void* CmdId_Net_UpdateMNetConfig_SC; // Offset: UNKNOWN (object)
+    void* CmdId_TeachingPush_Trigger_CS; // Offset: UNKNOWN (object)
+    void* CmdId_TeachingPush_Trigger_SC; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
@@ -260361,6 +260879,37 @@ struct MTTDProto_ChuochuoUseScene : public Il2CppObject {
     void* ChuochuoUseScene_Room; // Offset: UNKNOWN (object)
     void* ChuochuoUseScene_BattleBP; // Offset: UNKNOWN (object)
     void* ChuochuoUseScene_BattleLoading; // Offset: UNKNOWN (object)
+};
+#pragma pack(pop)
+
+
+#pragma pack(push, 1)
+struct MTTDProto_TeachingPushClickTargetRole : public Il2CppObject {
+    void* value__; // Offset: UNKNOWN (object)
+    void* TeachingPushClickTargetRole_None; // Offset: UNKNOWN (object)
+    void* TeachingPushClickTargetRole_Self; // Offset: UNKNOWN (object)
+    void* TeachingPushClickTargetRole_Teammate; // Offset: UNKNOWN (object)
+    void* TeachingPushClickTargetRole_Enemy; // Offset: UNKNOWN (object)
+};
+#pragma pack(pop)
+
+
+#pragma pack(push, 1)
+struct MTTDProto_TeachingPushPickingHeroState : public Il2CppObject {
+    void* value__; // Offset: UNKNOWN (object)
+    void* TeachingPushPickingHeroState_Locked; // Offset: UNKNOWN (object)
+    void* TeachingPushPickingHeroState_Picking; // Offset: UNKNOWN (object)
+};
+#pragma pack(pop)
+
+
+#pragma pack(push, 1)
+struct MTTDProto_TeachingPushNetworkType : public Il2CppObject {
+    void* value__; // Offset: UNKNOWN (object)
+    void* TeachingPushNetworkType_Unknown; // Offset: UNKNOWN (object)
+    void* TeachingPushNetworkType_Wifi; // Offset: UNKNOWN (object)
+    void* TeachingPushNetworkType_4G; // Offset: UNKNOWN (object)
+    void* TeachingPushNetworkType_5G; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
@@ -261903,6 +262452,7 @@ struct MTTDProto_Cmd_Chat_ReportBadMessage_CS : public Il2CppObject {
 #pragma pack(push, 1)
 struct MTTDProto_Cmd_Chat_SetLanguage_CS : public Il2CppObject {
     void* iChatLanguage; // Offset: UNKNOWN (object)
+    void* iChannelType; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
@@ -261911,6 +262461,8 @@ struct MTTDProto_Cmd_Chat_SetLanguage_CS : public Il2CppObject {
 struct MTTDProto_Cmd_Chat_SetLanguage_SC : public Il2CppObject {
     void* iChatLanguage; // Offset: UNKNOWN (object)
     void* sRoomKey; // Offset: UNKNOWN (object)
+    void* iChannelType; // Offset: UNKNOWN (object)
+    void* iErrorCode; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
@@ -264206,6 +264758,7 @@ struct MTTDProto_Cmd_Broadcast_AddBarrage_CS : public Il2CppObject {
     void* ulUid; // Offset: UNKNOWN (object)
     void* uiType; // Offset: UNKNOWN (object)
     void* iDataVersion; // Offset: UNKNOWN (object)
+    void* bQuickMessage; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
@@ -264233,6 +264786,9 @@ struct MTTDProto_BroadcastBarrage : public Il2CppObject {
     void* iFanLightLvel; // Offset: UNKNOWN (object)
     void* iFanlightVip; // Offset: UNKNOWN (object)
     void* iDataVersion; // Offset: UNKNOWN (object)
+    void* stWearInfo; // Offset: UNKNOWN (object)
+    void* bSenderIsYoung; // Offset: UNKNOWN (object)
+    void* bQuickMessage; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
@@ -266020,6 +266576,51 @@ struct MTTDProto_Cmd_Room_SettleRecomTeam_SC : public Il2CppObject {
 
 
 #pragma pack(push, 1)
+struct MTTDProto_TeachingPushClientCommonCtx : public Il2CppObject {
+    void* iSceneDwellSec; // Offset: UNKNOWN (object)
+    void* iNetworkType; // Offset: UNKNOWN (object)
+};
+#pragma pack(pop)
+
+
+#pragma pack(push, 1)
+struct MTTDProto_TeachingPushPickClientCtx : public Il2CppObject {
+    void* iClickTargetRole; // Offset: UNKNOWN (object)
+    void* iTargetHeroId; // Offset: UNKNOWN (object)
+    void* iIsPickingHero; // Offset: UNKNOWN (object)
+    void* iCurrentLane; // Offset: UNKNOWN (object)
+    void* iUserHeroId; // Offset: UNKNOWN (object)
+};
+#pragma pack(pop)
+
+
+#pragma pack(push, 1)
+struct MTTDProto_TeachingPushHeroAcquireClientCtx : public Il2CppObject {
+    void* iViewedHeroId; // Offset: UNKNOWN (object)
+};
+#pragma pack(pop)
+
+
+#pragma pack(push, 1)
+struct MTTDProto_Cmd_TeachingPush_Trigger_CS : public Il2CppObject {
+    void* iCurrentSceneId; // Offset: UNKNOWN (object)
+    void* stCommon; // Offset: UNKNOWN (object)
+    void* stPick; // Offset: UNKNOWN (object)
+    void* stHeroAcquire; // Offset: UNKNOWN (object)
+};
+#pragma pack(pop)
+
+
+#pragma pack(push, 1)
+struct MTTDProto_Cmd_TeachingPush_Trigger_SC : public Il2CppObject {
+    void* iCode; // Offset: UNKNOWN (object)
+    void* ulRequestId; // Offset: UNKNOWN (object)
+    void* iHeroId; // Offset: UNKNOWN (object)
+};
+#pragma pack(pop)
+
+
+#pragma pack(push, 1)
 struct MTTDProto_EYoungDisabledFunc : public Il2CppObject {
     void* value__; // Offset: UNKNOWN (object)
     void* EYoungDisabledFunc_None; // Offset: UNKNOWN (object)
@@ -266051,6 +266652,15 @@ struct MTTDProto_EYoungDisabledFunc : public Il2CppObject {
     void* EYoungDisabledFunc_PlayDuration; // Offset: UNKNOWN (object)
     void* EYoungDisabledFunc_PlayTimeRange; // Offset: UNKNOWN (object)
     void* EYoungDisabledFunc_ParentAuth; // Offset: UNKNOWN (object)
+    void* EYoungDisabledFunc_MinorOffLinePush; // Offset: UNKNOWN (object)
+    void* EYoungDisabledFunc_WorldChatBlockAdult; // Offset: UNKNOWN (object)
+    void* EYoungDisabledFunc_FriendChatBlockStranger; // Offset: UNKNOWN (object)
+    void* EYoungDisabledFunc_ChatInBattleAll; // Offset: UNKNOWN (object)
+    void* EYoungDisabledFunc_TeamVoice; // Offset: UNKNOWN (object)
+    void* EYoungDisabledFunc_WorldChatChildDefaultEnter; // Offset: UNKNOWN (object)
+    void* EYoungDisabledFunc_WorldChatChildDefaultNotEnter; // Offset: UNKNOWN (object)
+    void* EYoungDisabledFunc_ChatInBattleBlockAdult; // Offset: UNKNOWN (object)
+    void* EYoungDisabledFunc_ChatLiveBlockAdult; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
@@ -266633,6 +267243,7 @@ struct MTTDProto_CmdId_Notify : public Il2CppObject {
     void* CmdId_Notify_YoungPlayControl; // Offset: UNKNOWN (object)
     void* CmdId_Notify_NewPerfScore; // Offset: UNKNOWN (object)
     void* CmdId_Notify_Act_AuctionHouseFollowItemPuton; // Offset: UNKNOWN (object)
+    void* CmdId_Notify_TeachingPush_Recommend; // Offset: UNKNOWN (object)
     void* CmdId_Notify_Max; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
@@ -267095,6 +267706,8 @@ struct MTTDProto_Cmd_Notify_Chat : public Il2CppObject {
     void* iNameShowType; // Offset: UNKNOWN (object)
     void* bIsMCClient; // Offset: UNKNOWN (object)
     void* stNameDisplay; // Offset: UNKNOWN (object)
+    void* bSenderIsYoung; // Offset: UNKNOWN (object)
+    void* iSenderChannelType; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
@@ -268470,6 +269083,16 @@ struct MTTDProto_Cmd_Notify_NewbieActReward : public Il2CppObject {
 #pragma pack(push, 1)
 struct MTTDProto_Cmd_Notify_YoungPlayControl : public Il2CppObject {
     void* iReason; // Offset: UNKNOWN (object)
+};
+#pragma pack(pop)
+
+
+#pragma pack(push, 1)
+struct MTTDProto_Cmd_Notify_TeachingPush_Recommend : public Il2CppObject {
+    void* ulRequestId; // Offset: UNKNOWN (object)
+    void* iCurrentSceneId; // Offset: UNKNOWN (object)
+    void* iContextHeroId; // Offset: UNKNOWN (object)
+    void* iVideoId; // Offset: UNKNOWN (object)
 };
 #pragma pack(pop)
 
@@ -288197,6 +288820,7 @@ struct Battle_FightPlayerData : public Il2CppObject {
     void* uiAircraftIDChooose; // Offset: UNKNOWN (object)
     void* vSkinAction; // Offset: UNKNOWN (object)
     void* bBanChat; // Offset: UNKNOWN (object)
+    void* isYoung; // Offset: UNKNOWN (object)
     void* iChatBanFinishTime; // Offset: UNKNOWN (object)
     void* iChatBanBattleNum; // Offset: UNKNOWN (object)
     void* vFastChat; // Offset: UNKNOWN (object)

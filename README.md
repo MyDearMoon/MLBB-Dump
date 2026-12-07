@@ -11,7 +11,7 @@ Generated using [Il2CppDumper](https://github.com/MyDearMoon/il2cpp-Dumper) with
 | Metric | Value |
 | :--- | :--- |
 | **Package ID** | `com.mobile.legends` |
-| **Game Version** | `v2.2.16.12322` (Build `211812322`) |
+| **Game Version** | `v2.2.23.12351` (Build `211812351`) |
 | **Engine / Runtime** | Unity 2019.4.33f1 (Moonton / MLBB HybridCLR) |
 | **Target Architecture** | ARM64 (`arm64-v8a`) |
 | **Binary Format** | ELF (`libcsharp.so`, `libfirst.so`, `liblogic.so`) |
@@ -21,7 +21,7 @@ Generated using [Il2CppDumper](https://github.com/MyDearMoon/il2cpp-Dumper) with
 | **Total Methods** | 204,374 |
 | **Total Fields** | 190,387 |
 | **Total String Literals** | 88,303 |
-| **Dump Date** | 2026-11-18 |
+| **Dump Date** | 2026-12-07 |
 
 ---
 
