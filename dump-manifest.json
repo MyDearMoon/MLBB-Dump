@@ -1,6 +1,6 @@
 {
   "ToolVersion": "1.4.0",
-  "Timestamp": "2026-12-07T07:16:43.3885255Z",
+  "Timestamp": "2026-12-20T04:16:14.8912425Z",
   "MetadataVersion": 24.3,
   "UnityVersion": "2019.4.33f1 (Moonton / MLBB HybridCLR)",
   "Architecture": "Arm64",
@@ -13,7 +13,7 @@
   "InputBinaryPath": "libil2cpp.so",
   "InputBinarySha256": "a6a8768ea5d45ceabc7ab6520e7d6aa205d6d53d5f8add48544fe6104bfdd6e2",
   "InputMetadataPath": "global-metadata.dat",
-  "InputMetadataSha256": "28ed14429467bad82d0f29d953e1be323e742a3d61c6981e488dca86bcf6b8cd",
+  "InputMetadataSha256": "f2c80de5811d5c892c5e945618d4236703ad8059e08623a9fbef1724ad730ebe",
   "GeneratedFiles": [
     "binja.py",
     "dump.cs",
